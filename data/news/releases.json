@@ -1,6 +1,36 @@
 {
  "items": [
   {
+   "date": "2026-11-30",
+   "title": "ChatGPT 안드로이드 업데이트: OpenAI, Gemini에 도전하기 위해 통화, SMS 및 화면 제어 기능 개발 계획",
+   "link": "https://bravenewcoin.com/ko/%ED%86%B5%EC%B0%B0%EB%A0%A5/chatgpt-%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8--OpenAI%EB%8A%94-Gemini%EC%97%90-%EB%8F%84%EC%A0%84%ED%95%98%EA%B8%B0-%EC%9C%84%ED%95%B4-%ED%86%B5%ED%99%94--%EB%AC%B8%EC%9E%90-%EB%A9%94%EC%8B%9C%EC%A7%80-%EB%B0%8F-%ED%99%94%EB%A9%B4-%EC%A0%9C%EC%96%B4-%EA%B8%B0%EB%8A%A5%EC%9D%84-%EA%B3%84%ED%9A%8D%ED%95%98%EA%B3%A0-%EC%9E%88%EC%8A%B5%EB%8B%88%EB%8B%A4.",
+   "source": "Brave New Coin",
+   "published": "2026-11-29T14:33:46.000Z",
+   "lines": [
+    "OpenAI는 안드로이드에서 ChatGPT의 역할을 더욱 확대할 준비를 하고 있는 것으로 보이며, 공개되지 않은 앱 코드에는 전화 통화, 문자 메시지 및 화면 인식 기능이 포함되어 있는 것으로 나타났습니다."
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Ollama v0.40.20-rc0, llama-server 업데이트",
+   "link": "https://www.remio.ai/ko/post/ollama-v0-40-20-rc0-updates-llama-server-ko",
+   "source": "remio",
+   "published": "2026-11-29T10:15:02.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "title": "ChatGPT 출시 4년 만에 사용자 수는 12억 명에 달했지만, Claude에 추월당하고 있습니다.",
+   "link": "https://www.vietnam.vn/ko/tron-4-nam-chatgpt-ra-doi-co-1-2-ti-nguoi-dung-nhung-dang-bi-claude-vuot-mat",
+   "source": "Vietnam.vn",
+   "published": "2026-11-29T03:19:05.000Z",
+   "lines": [
+    "ChatGPT는 4년 전 센세이션을 일으켰고, 여전히 매주 12억 명의 사용자를 보유하고 있지만, 인공지능 클로드(Claude)가 그 선두 자리를 위협하고 있습니다."
+   ]
+  },
+  {
    "date": "2026-11-29",
    "title": "[월드 프리즘] 北, 챗GPT 닮은 AI 챗봇 ‘지혜의 샘’ 공개…“정치 질문 금지, 책임은 사용자 몫”",
    "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102201",
@@ -173,27 +203,7 @@
    "lines": [
     "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
-  },
-  {
-   "date": "2026-11-26",
-   "title": "AI 탐지기 'GPT제로 5' 출시…\"사람 글 오판 5만건당 1건\"",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XcHlWblJGQnRMeGxXWi1DaWlraHp1cGJnMXJwWjhhWHQwd1ZKeUxTaHNhR1R4QkgyaW9PS1hreHlDSnNzT29KbUJQcndiMjZzVnFYWU9LRGdfYUFQclgxbVZkaEFDenhyc2c?oc=5",
-   "source": "AI타임스",
-   "published": "2026-11-24T05:42:57.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-11-26",
-   "title": "DXC, Claude Mythos 기반 Frontier Code Assurance 출시",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT0dZRDR1WXRERWZBTkZNMWVlM2NtUFJNTkg2Q3dycFZTMzhqeUFrQ3NsTjFwSnpCbEkzeDJMRXpSdmp6VE84a25kajBseEJyeXVOT1d6MnAyWEZWcHZqTmtXeWZicjVqTXZtZHRUb082M2Y4S1o2Tk4tVmF1bzlDRGJka3FBNVU?oc=5",
-   "source": "Unite.AI",
-   "published": "2026-11-24T05:21:03.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
   }
  ],
- "updated": "2026-11-29"
+ "updated": "2026-11-30"
 }
