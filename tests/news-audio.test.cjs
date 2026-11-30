@@ -16,4 +16,6 @@ ok(!V.inApp('Mozilla/5.0 (Linux; Android 14) Chrome/131.0 Mobile Safari/537.36')
 ok(V.chromeIntent('https://kate-young2026.github.io/on-ieum/listen.html?play=1') === 'intent://kate-young2026.github.io/on-ieum/listen.html?play=1#Intent;scheme=https;package=com.android.chrome;end', '크롬 intent');
 const seq = V.script(news, 'all');
 ok(seq.length === man.files.length, '대본 구간 수 = 음성 파일 수');
+ok(V.script({ date: '2026-12-01', items: [] }, 'all')[0].text.startsWith('12월 1일 '), '월이 바뀌는 날 인사말 날짜');
+ok(V.script({ date: '2026-11-30', items: [] }, 'all')[0].text.startsWith('11월 30일 '), '보통 날 인사말 날짜');
 console.log('news-audio tests passed:', n);

@@ -28,7 +28,9 @@
     var items = (news && news.items || []).map(function (n, i) { return { n: n, i: i }; })
       .filter(function (x) { return !cat || cat === 'all' || x.n.cat === cat; });
     var d = news && news.date ? new Date(news.date + 'T08:20:00+09:00') : null;
-    var day = d && !isNaN(d) ? (d.getUTCMonth() + 1) + '월 ' + new Date(d.getTime() + 9 * 36e5).getUTCDate() + '일 ' : '오늘 ';
+    // 한국 시간 기준 날짜(월·일을 같은 시각에서 읽어야 12월 1일이 11월 1일로 읽히지 않는다)
+    var kst = d && !isNaN(d) ? new Date(d.getTime() + 9 * 36e5) : null;
+    var day = kst ? (kst.getUTCMonth() + 1) + '월 ' + kst.getUTCDate() + '일 ' : '오늘 ';
     var out = [{ i: -1, text: day + '온이음 뉴스 브리핑입니다. ' + (cat && cat !== 'all' ? (CAT[cat] || cat) + ' 뉴스 ' : '뉴스 ') + items.length + '개를 읽어 드릴게요.' }];
     items.forEach(function (x, k) {
       var lines = (x.n.lines || []).filter(function (l) { return !/요약할 설명문이 없는 기사/.test(l); }).map(end).join(' ');
