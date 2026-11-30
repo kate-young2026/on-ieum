@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "generatedAt": "2026-11-30T23:26:30.573Z",
+ "generatedAt": "2026-11-30T23:27:57.345Z",
  "summary": "extract",
  "headline": "오늘 뉴스 10개가 도착했어요. AI 출시 3 · AI 2 · IT 1 · EDU 2 · 교육정책 2",
  "items": [
@@ -95,12 +95,13 @@
   },
   {
    "cat": "AI",
-   "title": "부울경 9개 대학·혁신기관, 산업 AI 대전환에 힘 모은다…초광역 산업협력 플랫폼 구축",
-   "link": "https://www.aitimes.kr/news/articleView.html?idxno=42956",
-   "source": "인공지능신문",
-   "published": "2026-11-30T18:01:37.000Z",
+   "title": "구글 검색 기록 'AI 학습 거부' 설정 추가, 전 세계 순차 적용",
+   "link": "https://www.digitalfocus.news/news/articleView.html?idxno=25642",
+   "source": "디지털포커스",
+   "published": "2026-11-30T23:04:14.000Z",
    "lines": [
-    "부산·울산·경남의 대학과 혁신기관 9곳이 지역별로 분산된 인공지능(AI) 연구 역량과 산업 현장의 기술 수요를 연결해 동남권 주력산업의 인공지능 전환(AX)을 추진한다.울산과학기술원(UNIST, 총장 박종래)은…"
+    "구글이 검색 서비스 기록(Search Services History)에 새로운 모델 학습 관리 설정을 도입한다.",
+    "이 설정을 쓰면 검색 기록은 그대로 두고, 앞으로"
    ]
   },
   {
@@ -157,7 +158,7 @@
    "name": "구글 뉴스 · AI 모델 출시",
    "cat": "출시",
    "ok": true,
-   "n": 31
+   "n": 46
   },
   {
    "name": "AI타임스",
@@ -181,7 +182,7 @@
    "name": "구글 뉴스 · 생성형 AI",
    "cat": "AI",
    "ok": true,
-   "n": 100
+   "n": 86
   },
   {
    "name": "ZDNet Korea",
@@ -229,7 +230,7 @@
    "name": "구글 뉴스 · 에듀테크",
    "cat": "EDU",
    "ok": true,
-   "n": 19
+   "n": 18
   },
   {
    "name": "한국교육신문",
