@@ -14,6 +14,7 @@ on:
     paths:
       - 'data/news/feeds.json'
       - 'scripts/news/**'
+      - 'js/news-voice.js'
       - '.github/workflows/news.yml'
   workflow_dispatch:
     inputs:
@@ -63,3 +64,26 @@ jobs:
           if git diff --cached --quiet; then echo "바뀐 것 없음"; exit 0; fi
           git commit -m "뉴스 라운지: $(date -u -d '+9 hours' +%Y-%m-%d) 오늘의 뉴스"
           for i in 1 2 3; do git pull --rebase -q origin main && git push && break; sleep 5; done
+      # 휴대폰 앱 안 브라우저(네이버·카카오톡 등)는 음성 합성이 없어 MP3로 듣게 한다.
+      # 저장소 기록이 커지지 않도록 main이 아니라 news-audio 브랜치에 오늘 것만(기록 없이) 덮어쓴다.
+      # 실패해도 뉴스 수집·알림에는 영향이 없고, 듣기 화면은 브라우저 음성으로만 동작한다.
+      - uses: actions/setup-python@v5
+        if: steps.collect.outcome == 'success'
+        with:
+          python-version: '3.12'
+      - name: 음성 파일 만들기 (news-audio 브랜치)
+        if: steps.collect.outcome == 'success'
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          pip install --quiet edge-tts
+          OUT="$RUNNER_TEMP/news-audio"
+          node scripts/news/voice.mjs "$OUT"
+          cd "$OUT"
+          git init -q -b news-audio
+          git config user.name "on-ieum-news-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "뉴스 음성 $(date -u -d '+9 hours' +%Y-%m-%d)"
+          git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" news-audio

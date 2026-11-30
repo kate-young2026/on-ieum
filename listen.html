@@ -35,6 +35,8 @@
   .bar select{padding:0 8px;font-weight:500}
   .now{max-width:640px;margin:0 auto 6px;font-size:13px;color:var(--ink-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .warn{background:var(--ember-soft);border-radius:12px;padding:10px 12px;font-size:14px}
+  .warn .open-chrome{display:inline-flex;align-items:center;min-height:44px;margin-top:8px;padding:0 16px;border-radius:12px;background:var(--ember);color:var(--on-accent);font-weight:700;text-decoration:none}
+  .bar button:disabled{opacity:.45;cursor:not-allowed}
 </style>
 </head>
 <body>
@@ -46,7 +48,7 @@
   <p class="warn" id="warn" hidden></p>
   <div class="chips" id="chips" role="group" aria-label="분야 골라 듣기"></div>
   <ol class="list" id="list"></ol>
-  <p class="head" style="margin-top:16px">기사를 누르면 그 기사부터 읽어요. 음성은 휴대폰·PC에 들어 있는 한국어 음성으로 읽고, 어디에도 보내지 않아요.</p>
+  <p class="head" style="margin-top:16px">기사를 누르면 그 기사부터 읽어요. <span id="how">음성은 휴대폰·PC에 들어 있는 한국어 음성으로 읽고, 어디에도 보내지 않아요.</span></p>
 </div>
 <div class="bar"><p class="now" id="now" aria-live="polite">▶를 누르면 오늘의 뉴스를 읽어 드려요.</p>
   <div class="in">
@@ -63,19 +65,41 @@
   var $ = function (id) { return document.getElementById(id); };
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (m) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]; }); }
   var V = window.NewsVoice, news = null, cat = 'all', seq = [];
-  var player = new V.Player({ onChange: function (state, seg) {
+  var engine = 'speech', manifest = null;
+  var opts = { onChange: function (state, seg) {
     $('play').textContent = state === 'playing' ? '❚❚ 잠깐 멈춤' : state === 'paused' ? '▶ 이어 듣기' : '▶ 듣기';
     document.querySelectorAll('#list li').forEach(function (li) { li.classList.toggle('on', state !== 'idle' && seg && +li.dataset.i === seg.i); });
     var on = document.querySelector('#list li.on'); if (on && state === 'playing') on.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
     $('now').textContent = state === 'idle' ? '▶를 누르면 오늘의 뉴스를 읽어 드려요.' : (state === 'paused' ? '멈춤 · ' : '읽는 중 · ') + (seg && seg.i >= 0 ? news.items[seg.i].title : '인사말');
-  }, onBlocked: function () { $('now').textContent = '휴대폰이 자동 재생을 막았어요. ▶ 듣기를 눌러 주세요.'; } });
+  }, onBlocked: function () { $('now').textContent = '휴대폰이 자동 재생을 막았어요. ▶ 듣기를 눌러 주세요.'; } };
+  var player = new V.Player(opts);
   try { var r = localStorage.getItem('onieum-voice-rate'); if (r) { $('rate').value = r; player.rate = +r; } } catch (e) {}
-  if (!V.Player.supported()) { $('warn').hidden = false; $('warn').textContent = '이 브라우저는 음성 읽기를 지원하지 않아요. 크롬·사파리·엣지에서 열어 주세요.'; }
+  // 어떤 방법으로 읽을지: 한국어 목소리가 있는 브라우저 음성 → 없으면 미리 만든 MP3 → 둘 다 없으면 크롬으로 열기 안내
+  function chooseEngine() {
+    var mf = fetch(V.AUDIO_BASE + 'manifest.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+    return Promise.all([V.speechReady(1500), mf]).then(function (r) {
+      manifest = r[1];
+      var hasAudio = !!V.audioSeq(manifest, news, 'all');
+      engine = r[0] === 'ko' ? 'speech' : hasAudio ? 'audio' : r[0] ? 'speech' : 'none';
+      if (engine === 'audio') { player.stop(); player = new V.AudioPlayer(opts); player.rate = +$('rate').value || 1; }
+      $('how').textContent = engine === 'audio'
+        ? '이 브라우저에는 읽어 주는 목소리가 없어서, 미리 녹음해 둔 오늘의 뉴스 음성으로 들려드려요.'
+        : '음성은 휴대폰·PC에 들어 있는 한국어 음성으로 읽고, 어디에도 보내지 않아요.';
+      if (engine === 'none') {
+        var android = /Android/i.test(navigator.userAgent);
+        $('warn').hidden = false;
+        $('warn').innerHTML = '이 브라우저는 음성 읽기를 지원하지 않고, 오늘 음성 파일도 아직 준비되지 않았어요.' +
+          (android ? '<br><a class="open-chrome" href="' + esc(V.chromeIntent(location.href)) + '">크롬으로 열어서 듣기</a>'
+                   : '<br>오른쪽 아래(또는 위) 메뉴에서 <b>Safari로 열기</b>를 눌러 주세요.');
+        $('play').disabled = true;
+      }
+    });
+  }
   var CH = [['all', '전체'], ['출시', 'AI 출시'], ['AI', 'AI'], ['IT', 'IT'], ['EDU', '교육'], ['정책', '교육정책']];
   function render() {
     var has = {}; news.items.forEach(function (n) { has[n.cat] = 1; });
     $('chips').innerHTML = CH.filter(function (c) { return c[0] === 'all' || has[c[0]]; }).map(function (c) { return '<button data-c="' + c[0] + '" aria-pressed="' + (c[0] === cat) + '">' + c[1] + '</button>'; }).join('');
-    seq = V.script(news, cat); player.load(seq);
+    seq = engine === 'audio' ? (V.audioSeq(manifest, news, cat) || []) : V.script(news, cat); player.load(seq);
     $('list').innerHTML = news.items.map(function (n, i) {
       if (cat !== 'all' && n.cat !== cat) return '';
       var u = /^https?:\/\//.test(n.link || '') ? n.link : '';
@@ -97,8 +121,11 @@
     $('head').textContent = d.headline;
     var c = new URLSearchParams(location.search).get('cat'); if (c && CH.some(function (x) { return x[0] === c; })) cat = c;
     render();
-    // 알림에서 바로 들어온 경우(?play=1): 브라우저가 허락하면 바로 읽고, 막히면 ▶ 버튼을 누르면 된다
-    if (/[?&]play=1/.test(location.search) && V.Player.supported()) { try { player.play(0); } catch (e) {} }
+    return chooseEngine().then(function () {
+      render();
+      // 알림에서 바로 들어온 경우(?play=1): 브라우저가 허락하면 바로 읽고, 막히면 ▶ 버튼을 누르면 된다
+      if (/[?&]play=1/.test(location.search) && engine !== 'none') { try { player.play(0); } catch (e) {} }
+    });
   }).catch(function () { $('date').textContent = '아직 오늘의 뉴스가 없어요.'; });
   window.addEventListener('pagehide', function () { player.stop(); });
 })();

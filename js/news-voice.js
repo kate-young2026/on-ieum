@@ -90,7 +90,72 @@
   Player.prototype.prev = function () { this.play(Math.max(this.pos - 1, 0)); };
   Player.prototype.setRate = function (r) { this.rate = r; if (this.state === 'playing') this.play(this.pos); };
 
-  var API = { script: script, clean: clean, chunks: chunks, Player: Player, CAT: CAT };
+  // ---- 미리 만든 MP3로 듣기 (휴대폰 앱 안 브라우저처럼 음성 합성이 없는 곳) ----
+  // 음성 파일은 news-audio 브랜치에 하루치만 있다(scripts/news/voice.mjs).
+  var AUDIO_BASE = 'https://raw.githubusercontent.com/kate-young2026/on-ieum/news-audio/';
+  // manifest.files: [{i, file}] — 0번은 인사말, 마지막은 끝인사, 나머지는 기사 번호(i) 순서
+  function audioSeq(manifest, news, cat, base) {
+    if (!manifest || !news || manifest.date !== news.date || !manifest.files || !manifest.files.length) return null;
+    base = base || AUDIO_BASE;
+    var files = manifest.files.map(function (f) { return { i: f.i, src: base + f.file }; });
+    if (!cat || cat === 'all') return files;
+    var want = {}; (news.items || []).forEach(function (n, i) { if (n.cat === cat) want[i] = 1; });
+    var items = files.filter(function (f) { return f.i >= 0 && want[f.i]; });
+    return items.length ? items.concat(files.slice(-1)) : null;
+  }
+
+  function AudioPlayer(opt) {
+    this.opt = opt || {};
+    this.rate = 1; this.seq = []; this.pos = 0; this.state = 'idle';
+    var el = this.el = new root.Audio(), self = this;
+    el.preload = 'auto';
+    el.addEventListener('ended', function () { if (self.state !== 'playing') return; if (self.pos + 1 < self.seq.length) self._go(self.pos + 1); else { self.state = 'idle'; self.pos = 0; self._emit(); } });
+    el.addEventListener('error', function () { if (self.state === 'playing' && self.pos + 1 < self.seq.length) self._go(self.pos + 1); });
+  }
+  AudioPlayer.prototype._emit = Player.prototype._emit;
+  AudioPlayer.prototype.load = function (seq) { this.stop(); this.seq = seq || []; this.pos = 0; };
+  AudioPlayer.prototype._go = function (k) {
+    var self = this, seg = this.seq[k]; if (!seg) return;
+    this.pos = k;
+    if (this.el.getAttribute('src') !== seg.src) this.el.src = seg.src;
+    this.el.playbackRate = this.rate;
+    this.state = 'playing'; this._emit();
+    var p = this.el.play();
+    if (p && p.catch) p.catch(function (e) {
+      if (e && e.name === 'NotAllowedError') { self.state = 'idle'; self._emit(); if (self.opt.onBlocked) self.opt.onBlocked(); }
+    });
+  };
+  AudioPlayer.prototype.play = function (at) {
+    if (!this.seq.length) return false;
+    if (this.state === 'paused' && at == null) { this._go(this.pos); return true; }
+    if (at != null) { this.pos = Math.max(0, Math.min(at, this.seq.length - 1)); try { this.el.currentTime = 0; } catch (e) {} }
+    this._go(this.pos); return true;
+  };
+  AudioPlayer.prototype.pause = function () { if (this.state !== 'playing') return; this.el.pause(); this.state = 'paused'; this._emit(); };
+  AudioPlayer.prototype.stop = function () { this.el.pause(); try { this.el.currentTime = 0; } catch (e) {} this.state = 'idle'; this._emit(); };
+  AudioPlayer.prototype.next = function () { try { this.el.currentTime = 0; } catch (e) {} this._go(Math.min(this.pos + 1, this.seq.length - 1)); };
+  AudioPlayer.prototype.prev = function () { try { this.el.currentTime = 0; } catch (e) {} this._go(Math.max(this.pos - 1, 0)); };
+  AudioPlayer.prototype.setRate = function (r) { this.rate = r; this.el.playbackRate = r; };
+
+  // 안드로이드 앱 안 브라우저(네이버·카카오톡·인스타 등) 알아보기 — 크롬으로 열기 안내에 쓴다
+  function inApp(ua) { return /NAVER\(inapp|KAKAOTALK|Instagram|FBAN|FBAV|Line\/|DaumApps|; wv\)/i.test(String(ua || '')); }
+  function chromeIntent(href) {
+    var u = String(href || '').replace(/^https?:\/\//, '');
+    return 'intent://' + u + '#Intent;scheme=https;package=com.android.chrome;end';
+  }
+  // 브라우저 음성이 실제로 쓸 만한지: 기능이 있어도 목소리가 하나도 없으면(일부 WebView) 못 읽는다
+  function speechReady(timeout) {
+    return new Promise(function (resolve) {
+      if (!Player.supported()) return resolve(false);
+      var s = root.speechSynthesis, done = false;
+      var check = function () { var v = s.getVoices() || []; if (v.length && !done) { done = true; resolve(v.some(function (x) { return /^ko/i.test(x.lang); }) ? 'ko' : 'other'); } };
+      check(); if (done) return;
+      try { s.addEventListener('voiceschanged', check); } catch (e) { s.onvoiceschanged = check; }
+      setTimeout(function () { if (!done) { done = true; resolve(false); } }, timeout || 1500);
+    });
+  }
+
+  var API = { script: script, clean: clean, chunks: chunks, Player: Player, AudioPlayer: AudioPlayer, audioSeq: audioSeq, AUDIO_BASE: AUDIO_BASE, inApp: inApp, chromeIntent: chromeIntent, speechReady: speechReady, CAT: CAT };
   if (typeof module !== 'undefined' && module.exports) module.exports = API;
   else root.NewsVoice = API;
 })(typeof window !== 'undefined' ? window : globalThis);
