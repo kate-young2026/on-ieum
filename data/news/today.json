@@ -1,114 +1,118 @@
 {
- "date": "2026-11-30",
- "generatedAt": "2026-11-30T03:40:00.063Z",
+ "date": "2026-12-01",
+ "generatedAt": "2026-11-30T23:26:30.573Z",
  "summary": "extract",
  "headline": "오늘 뉴스 10개가 도착했어요. AI 출시 3 · AI 2 · IT 1 · EDU 2 · 교육정책 2",
  "items": [
   {
    "cat": "출시",
-   "title": "ChatGPT 안드로이드 업데이트: OpenAI, Gemini에 도전하기 위해 통화, SMS 및 화면 제어 기능 개발 계획",
-   "link": "https://bravenewcoin.com/ko/%ED%86%B5%EC%B0%B0%EB%A0%A5/chatgpt-%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8--OpenAI%EB%8A%94-Gemini%EC%97%90-%EB%8F%84%EC%A0%84%ED%95%98%EA%B8%B0-%EC%9C%84%ED%95%B4-%ED%86%B5%ED%99%94--%EB%AC%B8%EC%9E%90-%EB%A9%94%EC%8B%9C%EC%A7%80-%EB%B0%8F-%ED%99%94%EB%A9%B4-%EC%A0%9C%EC%96%B4-%EA%B8%B0%EB%8A%A5%EC%9D%84-%EA%B3%84%ED%9A%8D%ED%95%98%EA%B3%A0-%EC%9E%88%EC%8A%B5%EB%8B%88%EB%8B%A4.",
-   "source": "Brave New Coin",
-   "published": "2026-11-29T14:33:46.000Z",
+   "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+   "link": "https://huggingface.co/blog/allenai/olmicro",
+   "source": "Hugging Face",
+   "published": "2026-11-30T16:17:39.000Z",
    "lines": [
-    "OpenAI는 안드로이드에서 ChatGPT의 역할을 더욱 확대할 준비를 하고 있는 것으로 보이며, 공개되지 않은 앱 코드에는 전화 통화, 문자 메시지 및 화면 인식 기능이 포함되어 있는 것으로 나타났습니다."
+    "A Blog post by Ai2 on Hugging Face"
    ]
   },
   {
    "cat": "출시",
-   "title": "Ollama v0.40.20-rc0, llama-server 업데이트",
-   "link": "https://www.remio.ai/ko/post/ollama-v0-40-20-rc0-updates-llama-server-ko",
-   "source": "remio",
-   "published": "2026-11-29T10:15:02.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "cat": "출시",
-   "title": "ChatGPT 출시 4년 만에 사용자 수는 12억 명에 달했지만, Claude에 추월당하고 있습니다.",
-   "link": "https://www.vietnam.vn/ko/tron-4-nam-chatgpt-ra-doi-co-1-2-ti-nguoi-dung-nhung-dang-bi-claude-vuot-mat",
+   "title": "Gemini와 ChatGPT가 새로운 모델을 출시합니다: 비용을 절감하고 효율성을 높이려면 무엇을 선택해야 할까요?",
+   "link": "https://www.vietnam.vn/ko/gemini-va-chatgpt-cung-ra-mo-hinh-moi-chon-gi-de-vua-tiet-kiem-vua-hieu-qua",
    "source": "Vietnam.vn",
-   "published": "2026-11-29T03:19:05.000Z",
+   "published": "2026-11-30T19:42:36.000Z",
    "lines": [
-    "ChatGPT는 4년 전 센세이션을 일으켰고, 여전히 매주 12억 명의 사용자를 보유하고 있지만, 인공지능 클로드(Claude)가 그 선두 자리를 위협하고 있습니다."
+    "SVO - 구글이 제미니 4 네온을 출시했고, 오픈AI는 GPT-6.2 아스트라와 솔을 선보였습니다.",
+    "이렇게 많은 새로운 모델들이 등장한 상황에서 일반 사용자는 어떤 패키지를 구매해야 할까요?",
+    "어떤 용도로 어떤 패키지를 사용하는 것이 좋을까요?"
+   ]
+  },
+  {
+   "cat": "출시",
+   "title": "We're rolling out a new model training control for Search Services History.",
+   "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "source": "Google AI",
+   "published": "2026-11-30T15:00:00.000Z",
+   "lines": [
+    "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and…",
+    "Update yours."
    ]
   },
   {
    "cat": "정책",
-   "title": "교육부, '질문 중심 수업' 우수사례 9편 시상",
-   "link": "https://www.yna.co.kr/view/AKR20261130036400530",
-   "source": "연합뉴스",
-   "published": "2026-11-30T03:00:17.000Z",
+   "title": "교육부, 제3기 청년자문단 17명 모집…군 복무자 최대 42세까지",
+   "link": "http://www.snakorea.com/news/articleView.html?idxno=1068494",
+   "source": "서울뉴스통신",
+   "published": "2026-11-30T22:50:00.000Z",
    "lines": [
-    "(서울=연합뉴스) 노재현 기자 = 교육부는 30일 '2026년 제2차 질문 중심 수업 우수사례 공모전'의 최종 수상작 9편을 발표했다."
+    "【서울 = 서울뉴스통신】 최정인 기자 = 교육부가 청년 세대의 목소리를 교육 정책에 반영하고 미래교육 발전 방향을 함께 모색할 청년자문단을 모집한다.교육부는 오는 7일까지 '제3기 2030청년자문단'에 참여할…",
+    "교육부 주요 회의와 행사, 정책 현장 방문 등에 참여해 교육·청년 정책을"
    ]
   },
   {
    "cat": "정책",
-   "title": "학생 질문에서 토론·탐구로…교육부, 우수 수업 9편 선정",
-   "link": "https://www.newspim.com/news/view/20261130000173",
-   "source": "뉴스핌",
-   "published": "2026-11-30T03:00:00.000Z",
+   "title": "아산시 ‘육아쉼표’ 교육부장관상 수상…거점 어린이집 연계 양육지원 성과",
+   "link": "https://asandaily.kr/View.aspx?No=4336959",
+   "source": "아산데일리",
+   "published": "2026-11-30T21:39:45.000Z",
    "lines": [
-    "[서울=뉴스핌] 송주원 기자 = 교육부는 학생이 직접 만든 질문을 토론과 탐구로 발전시킨 '2026년 제2차 질문 중심 수업 우수사례 공모전'에서 경기 중흥초 김예빈 교사의 수업 등 9편을 수상작으로 선정했다고…"
+    "[아산데일리=박진석 기자] 아산시육아종합지원센터가 지역 거점 어린이집을 활용한 양육지원 사업 ‘육아쉼표’ 운영 성과를 인정받아 교육부장관상을 수상했다.‘육아쉼표’는 한국영유아보육·교육진흥원이 주관하는…",
+    "아산시육아종합지원센터는 올해 5월부터 10월까지 배방·둔포·신창·음봉·온양 등 5개 권역 거점 어린이집 9곳과 협력해 사업을 운영했다.",
+    "부모와 영유아가 함께"
    ]
   },
   {
    "cat": "EDU",
-   "title": "AI교육 외치는 정부, 에듀테크는 푸대접",
-   "link": "https://www.etnews.com/20261127000284",
-   "source": "전자신문",
-   "published": "2026-11-30T03:01:24.000Z",
+   "title": "6100여 곳 초등 교장들도 교부금 개편 반대 한목소리",
+   "link": "https://www.edpl.co.kr/news/articleView.html?idxno=22210",
+   "source": "교육플러스",
+   "published": "2026-11-30T20:41:03.000Z",
    "lines": [
-    "인공지능(AI) 디지털교과서(AIDT)의 교과서 지위 상실로 국내 에듀테크 산업이 대폭 위축된 가운데 정부 산업 육성 정책이 실종됐고 법제화 작업마저 지지부진한 것으로 나타났다.",
-    "에듀테크 기업이 AIDT 불발로 개발자 인력을 감원한 데 이어 신규 채용과 신사업 투자를 줄이는 등 긴축 경영에 돌입한 상황에서 산업 생태계 회복을 위한 제도적 지원을 서둘러야 한다는 목소리가 나온다.",
-    "29일 업계·국회 등에 따르면 에듀테크 산업 진흥을 위한 교육부와"
+    "[교육플러스=윤두현 기자] 전국 6100여개 국·공·사립 초등학교장 협의체인 한국초등교장협의회(한초협)는 30일 입장문을 내고 지방교육재정교부금의 현행 내국세 연동률 20.79%를 유지하라고 촉구하고 “학생 수가…",
+    "재정이 줄면 학교 밖에서 교육과 돌봄의 기회를 얻기 어려운 학생부터 더 큰 영향을 받아 교육격차가 확대될 수 있다"
    ]
   },
   {
    "cat": "EDU",
-   "title": "[칼럼 - 이규철] AI교과서(97) - 인공지능 AI란?",
-   "link": "https://www.youthassembly.kr/news/1055649",
-   "source": "유스연합",
-   "published": "2026-11-30T03:09:33.000Z",
+   "title": "[송미나 칼럼] 교육감들, 수석교사 정원 순증 건의...\"교사 수업을 바꿀 신의 한 수\"",
+   "link": "https://www.edpl.co.kr/news/articleView.html?idxno=22206",
+   "source": "교육플러스",
+   "published": "2026-11-30T16:26:29.000Z",
    "lines": [
-    "▲이규철/한국공공정책신문 칼럼니스트 ⓒ한국공공정책신문 [한국공공정책신문=이규철] AI(Artificial Intelligence, 인공지능)란 ‘계산(computation)’이라고 하는 개념과…"
+    "대한민국교육감협의회는 11월 26일 인천에서 제110회 총회를 열고 ‘수석교사 정원 외 별도 배정을 위한 관련 규정 개정 건의’ 안건을 의결했다.수석교사 정원을 교과 담당 교사 정원과 분리하고, 그 인원만큼 기존…",
+    "수석교사를 배치한 학교에서도 교과 수업을 맡을 교사 정원을 온전히 유지할 수 있게 하자는 취지다.2011년 법제화를 거쳐 이듬해 3월 첫 수석교사들이 배치된 지 15년째에 나온 건의다.2011년, 국가가 교사에게…"
    ]
   },
   {
    "cat": "AI",
-   "title": "인천광역시교육청부평도서관, 생성형 인공지능(AI) 활용 실전 독서교육 연수 운영",
-   "link": "https://www.jungannews.com/news/article.html?no=914751",
-   "source": "정안뉴스",
-   "published": "2026-11-30T03:10:30.000Z",
+   "title": "아모데이 앤트로픽 CEO, “AI 안전성이 발전 속도 따라잡아야”…차세대 모델 학습 최소 6주 연기",
+   "link": "https://www.aitimes.kr/news/articleView.html?idxno=42962",
+   "source": "인공지능신문",
+   "published": "2026-11-30T23:44:43.000Z",
    "lines": [
-    "정안뉴스 안정주 기자 | 인천광역시교육청부평도서관은 12월 4일 학교도서관 담당자를 대상으로 ‘사서교사가 만든 독서교육을 위한 생성형 인공지능(AI) 실전’ 연수를 운영한다.",
-    "이번 연수는 학교도서관 담당자가 생성형 인공지능의 특성과 활용 시 유의사항을 이해하고 다양한 인공지능 도구를 독서교육과 학교도서관 운영에 활용할 수 있도록 실습"
+    "인공지능이 스스로 차세대 AI 개발을 가속하는 시대를 앞두고 인간이 AI 개발 과정에서 통제권을 유지할 수 있도록 기술 발전 속도를 제한해야 한다는 주장이 제기됐다.",
+    "AI 안전성과 보안 기술이 모델의 성능 향상 속도를 따라잡을 수 있도록 법적·제도적 장치를 마련해야 한다는 것이다.앤트로픽(Anthropic) 공동창업자 겸 최고경영자(CEO) 다리오 아모데이(Dario…"
    ]
   },
   {
    "cat": "AI",
-   "title": "AI 시대 다시 주목받는 독서교육…교원 빨간펜, 맞춤관리 결실",
-   "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195468",
-   "source": "위키리크스한국",
-   "published": "2026-11-30T00:50:23.000Z",
+   "title": "부울경 9개 대학·혁신기관, 산업 AI 대전환에 힘 모은다…초광역 산업협력 플랫폼 구축",
+   "link": "https://www.aitimes.kr/news/articleView.html?idxno=42956",
+   "source": "인공지능신문",
+   "published": "2026-11-30T18:01:37.000Z",
    "lines": [
-    "생성형 인공지능(AI)의 확산으로 지식 습득보다 정보를 해석하고 스스로 판단하는 능력이 중요해지면서 교육업계에서도 사고력 중심의 독서교육이 다시 주목받고 있다.",
-    "교원 빨간펜은 기존 전집 콘텐츠에 개인별 맞춤형 독서관리 서비스를 결합하며 학령인구 감소에 대응할 새로운 성장 동력을 확보하는 모습이다.30일 교원 빨간펜에 따르면, 이달 넷째 주 기준 독서관리 과목 수는…",
-    "올해 3분기 독서관리 과목 수는 직전 분기 대비 47.6% 증가했다."
+    "부산·울산·경남의 대학과 혁신기관 9곳이 지역별로 분산된 인공지능(AI) 연구 역량과 산업 현장의 기술 수요를 연결해 동남권 주력산업의 인공지능 전환(AX)을 추진한다.울산과학기술원(UNIST, 총장 박종래)은…"
    ]
   },
   {
    "cat": "IT",
-   "title": "서울시립대·부산대·성균관대·KAIST, AI·스마트도시 혁신인재육성사업 선정",
-   "link": "https://zdnet.co.kr/view/?no=20261130111849",
-   "source": "ZDNet Korea",
-   "published": "2026-11-30T02:18:49.000Z",
+   "title": "IPARK현대산업개발, 숙대입구역세권 재개발 우선협상대상자 선정",
+   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719390",
+   "source": "디지털투데이",
+   "published": "2026-11-30T21:41:15.000Z",
    "lines": [
-    "[지디넷코리아]서울시립대와 부산대·성균관대·한국과학기술원(KAIST)가 인공지능(AI)과 첨단기술로 도시문제를 해결할 석박사 인재육성 대학으로 선정됐다.국토교통부는 ‘AI·스마트도시 혁신인재 육성사업’ 참여대학…",
-    "국토부는 사업 목표 우수성, 사업 수행 역량, 추진 의지, 지속적인 인재양성 기반 확보 등을 기준으로 서면·발표평가와 현장평가를 거쳐 서울시립대·부산대·성균관대·KAIST 등 총 4개 대학을 최종 선정했다.",
-    "특히 비수도권 대학 2곳을 포함시켜 지역에도 균형 있는 인재 양성 기반을 마련했다.선정된 대학은 2026년부터 2028년까지 3년간 대학별 전문성과 인프라를 바탕으로 AI·스마트도시 관련 교과목을 개발하고,…"
+    "[디지털투데이 윤선훈 에디터] 종합 건설사 IPARK현대산업개발(294870)이 숙대입구역세권 도시정비형 재개발사업의 우선협상대상자로 선정됐다고 30일 공시했다.공사금액은 약 5596억원(부가가치세 별도)으로…",
+    "사업개요는 지하 6층부터 지상 36층까지 5개동 규모의 공동주택 885세대 및 부대복리시설로 명시됐다.",
+    "결정(확인)일자는 2026년 11월 30일로, 회사가 우선협상대상자 선정 통보 공문을 수령한 일자로 보고됐다.이번 우선협상대상자 선정은 도시 및 주거환경정비법 시행령 24조에 따라 2회 이상 유찰에 의한 수의계약"
    ]
   }
  ],
@@ -117,7 +121,7 @@
    "name": "OpenAI",
    "cat": "출시",
    "ok": true,
-   "n": 1430
+   "n": 1433
   },
   {
    "name": "Anthropic",
@@ -141,7 +145,7 @@
    "name": "Hugging Face",
    "cat": "출시",
    "ok": true,
-   "n": 919
+   "n": 922
   },
   {
    "name": "NVIDIA",
@@ -153,7 +157,7 @@
    "name": "구글 뉴스 · AI 모델 출시",
    "cat": "출시",
    "ok": true,
-   "n": 26
+   "n": 31
   },
   {
    "name": "AI타임스",
@@ -177,7 +181,7 @@
    "name": "구글 뉴스 · 생성형 AI",
    "cat": "AI",
    "ok": true,
-   "n": 65
+   "n": 100
   },
   {
    "name": "ZDNet Korea",
@@ -225,20 +229,20 @@
    "name": "구글 뉴스 · 에듀테크",
    "cat": "EDU",
    "ok": true,
-   "n": 16
+   "n": 19
   },
   {
    "name": "한국교육신문",
    "cat": "정책",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "n": 0
   },
   {
    "name": "구글 뉴스 · 교육부",
    "cat": "정책",
    "ok": true,
-   "n": 62
+   "n": 100
   }
  ],
- "described": 9
+ "described": 10
 }
