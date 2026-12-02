@@ -1,6 +1,60 @@
 {
  "items": [
   {
+   "date": "2026-12-02",
+   "title": "[단독] LG AI연구원, ‘엑사원 태뷸러 1.5’ 개발 완료···출시 시점 검토 중",
+   "link": "https://www.sisajournal-e.com/news/articleViewAmp.html?idxno=425492",
+   "source": "시사저널e",
+   "published": "2026-12-02T09:31:48.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Claude, Apple Watch 앱 출시…아이폰 없이도 음성으로 답한다",
+   "link": "https://ko.martincid.com/technology-ko/claude-apple-watch-%EC%95%B1-%EC%B6%9C%EC%8B%9C%EC%95%84%EC%9D%B4%ED%8F%B0-%EC%97%86%EC%9D%B4%EB%8F%84-%EC%9D%8C%EC%84%B1%EC%9C%BC%EB%A1%9C-%EB%8B%B5%ED%95%9C%EB%8B%A4/",
+   "source": "Martin Cid Magazine",
+   "published": "2026-12-02T07:15:04.000Z",
+   "lines": [
+    "앤트로픽(Anthropic)의 첫 watchOS 앱은 무료 요금제를 포함한 모든 요금제에서 Claude 음성 모드를 손목으로 가져온다.",
+    "아이폰이 곁에 없어도 Wi-Fi나 셀룰러로 작동한다.",
+    "캘린더와 미리 알림은 읽을 수 있지만 수정은 못 한다."
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "title": "[AWS 리인벤트 2026] `GPT-6 사이버`, 향후 베드록에 `동시 출시` 예고…공동 FDE 구축도",
+   "link": "https://www.ddaily.co.kr/page/view/2026120204435168586",
+   "source": "디지털데일리",
+   "published": "2026-12-01T21:46:44.000Z",
+   "lines": [
+    "샘 올트먼 오픈AI CEO(왼쪽)와 맷 가먼 AWS CEO가 12월1일(현지시간) 미국 라스베이거스에서 열린 AWS 리인벤트 2026 기조연설에서 대담하고 있다.[사진=AWS][라..."
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "title": "오픈AI·AWS 한층 밀착… 샘 올트먼 “GPT 보안 특화 모델, 출시 당일 AWS에 제공”",
+   "link": "https://biz.chosun.com/it-science/ict/2026/12/02/CBVG3BAE45HR5LJRJU2PTRD2S4/",
+   "source": "Chosunbiz",
+   "published": "2026-12-01T20:48:00.000Z",
+   "lines": [
+    "MS 독점 풀린 오픈AI 올트먼 보안 신모델 AWS 베드록에 동시 출시 올트먼 모든 사이버 모델, 오픈AI·AWS 동시 출시 오픈AI, AWS 고객에 2500만달러 크레딧 지원 MS 독점 정리한 오픈AI,…"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Anthropic, Amazon Bedrock에서 Claude Managed Agents 베타 출시",
+   "link": "https://www.unite.ai/ko/anthropic-launches-claude-managed-agents-beta-on-amazon-bedrock/",
+   "source": "Unite.AI",
+   "published": "2026-12-01T19:02:02.000Z",
+   "lines": [
+    "Anthropic은 2026년 12월 1일 Claude Managed Agents를 Amazon Bedrock에 베타로 선보였으며, AWS가 서비스를 운영하고 사용량을 청구하는 한편 AWS IAM이 액세스를…",
+    "이번 출시로 Anthropic의 에이전트 관리 하네스를 Bedrock의 AWS 운영 모델에서 이용할 수 있게 됐습니다.",
+    "이 하네스는 Claude가 도구를 자율적으로 사용하는..."
+   ]
+  },
+  {
    "date": "2026-12-01",
    "title": "챗GPT 출시 4주년...한국 '닷츠' 이용 세계 3위·'프로 요금제' 5위",
    "link": "https://www.aitimes.com/news/articleView.html?idxno=217955",
@@ -160,58 +214,7 @@
    "lines": [
     "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
-  },
-  {
-   "date": "2026-11-30",
-   "title": "ChatGPT 출시 4년 만에 사용자 수는 12억 명에 달했지만, Claude에 추월당하고 있습니다.",
-   "link": "https://www.vietnam.vn/ko/tron-4-nam-chatgpt-ra-doi-co-1-2-ti-nguoi-dung-nhung-dang-bi-claude-vuot-mat",
-   "source": "Vietnam.vn",
-   "published": "2026-11-29T03:19:05.000Z",
-   "lines": [
-    "ChatGPT는 4년 전 센세이션을 일으켰고, 여전히 매주 12억 명의 사용자를 보유하고 있지만, 인공지능 클로드(Claude)가 그 선두 자리를 위협하고 있습니다."
-   ]
-  },
-  {
-   "date": "2026-11-29",
-   "title": "[월드 프리즘] 北, 챗GPT 닮은 AI 챗봇 ‘지혜의 샘’ 공개…“정치 질문 금지, 책임은 사용자 몫”",
-   "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102201",
-   "source": "뉴시안",
-   "published": "2026-11-28T21:52:03.000Z",
-   "lines": [
-    "［뉴시안= 최유진 기자］북한이 챗GPT를 빼닮은 자체 인공지능(AI) 챗봇을 선보였다.미국 과학기술 전문매체 퓨처리즘(Futurism)은 28일(현지시간) 싱크탱"
-   ]
-  },
-  {
-   "date": "2026-11-29",
-   "title": "오픈AI GPT-6 아스트라 협업, 새 양자중력 이론 논문 공개",
-   "link": "https://dosyahaber.com/post/ai-gpt-6-f37f1f6a-17537384584559",
-   "source": "Dosya Haber",
-   "published": "2026-11-28T09:10:00.000Z",
-   "lines": [
-    "스탠퍼드대와 오픈AI 연구진이 GPT-6 아스트라와 수개월간 협업해 일반상대성이론과 양자역학을 잇는 새로운 양자중력 이론을 아카이브에 발표했다."
-   ]
-  },
-  {
-   "date": "2026-11-27",
-   "title": "구글, 출시 48일 만에 제미나이 4 아르곤 모델 지원 중단... 네온 부상 (BTC, Google, Gemini, AI)",
-   "link": "https://www.minsimnews.com/news/articleView.html?idxno=104424",
-   "source": "민심뉴스",
-   "published": "2026-11-27T06:29:54.000Z",
-   "lines": [
-    "서비스명 모델명 출시일 제거 예정일 상세 정보 BTC (Binance Spot) 바이낸스에서 BT"
-   ]
-  },
-  {
-   "date": "2026-11-27",
-   "title": "오픈AI, GPT-6.2 출시 당시계산 오류 수정",
-   "link": "https://zdnet.co.kr/view/?no=20261127142417",
-   "source": "지디넷코리아",
-   "published": "2026-11-27T05:24:17.000Z",
-   "lines": [
-    "오픈AI가 GPT-6.2 출시 때 생긴 사용량 계산 오류를 바로잡으면서 챗GPT와 코덱스 이용자가 GPT-6.2 아스트라(Astra)와 솔(Sol)의 사용량 한…",
-    "오픈AI의 티보 소티오(Tibo Sottiaux)는 현지 시각 11월 25일 X에 이 내용을 공개했다..."
-   ]
   }
  ],
- "updated": "2026-12-01"
+ "updated": "2026-12-02"
 }
