@@ -43,6 +43,16 @@
    ]
   },
   {
+   "date": "2026-12-03",
+   "title": "샘 알트먼 \"오픈AI 보안 AI 모델, AWS서 출시…기업 AI 도입 함께 지원\"",
+   "link": "https://zdnet.co.kr/view/?no=20261202044208",
+   "source": "지디넷코리아",
+   "published": "2026-12-01T19:43:31.000Z",
+   "lines": [
+    "[라스베이거스(미국)=한정호 기자] 오픈AI와 아마존웹서비스(AWS)가 인공지능(AI) 보안 기술부터 기업용 AI 애플리케이션 구축까지 협력을 확대한다.오픈AI의 최신 보안 특화 AI 모델을 AWS 클라우드를…"
+   ]
+  },
+  {
    "date": "2026-12-02",
    "title": "Anthropic, Amazon Bedrock에서 Claude Managed Agents 베타 출시",
    "link": "https://www.unite.ai/ko/anthropic-launches-claude-managed-agents-beta-on-amazon-bedrock/",
@@ -204,17 +214,7 @@
    "lines": [
     "OpenAI는 안드로이드에서 ChatGPT의 역할을 더욱 확대할 준비를 하고 있는 것으로 보이며, 공개되지 않은 앱 코드에는 전화 통화, 문자 메시지 및 화면 인식 기능이 포함되어 있는 것으로 나타났습니다."
    ]
-  },
-  {
-   "date": "2026-11-30",
-   "title": "Ollama v0.40.20-rc0, llama-server 업데이트",
-   "link": "https://www.remio.ai/ko/post/ollama-v0-40-20-rc0-updates-llama-server-ko",
-   "source": "remio",
-   "published": "2026-11-29T10:15:02.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
   }
  ],
- "updated": "2026-12-02"
+ "updated": "2026-12-03"
 }
