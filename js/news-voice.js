@@ -40,57 +40,89 @@
     return out;
   }
   // 긴 문장은 일부 브라우저(크롬)에서 중간에 끊겨서 문장 단위로 나눠 읽는다
-  function chunks(text) {
-    var parts = String(text).split(/(?<=[.!?。])\s+/), out = [], cur = '';
-    parts.forEach(function (p) { if ((cur + ' ' + p).length > 160 && cur) { out.push(cur); cur = p; } else cur = cur ? cur + ' ' + p : p; });
+  // 긴 문장은 일부 브라우저(크롬의 구글 음성은 약 15초)에서 중간에 끊겨서 짧게(약 90자) 나눠 읽는다.
+  // 문장 경계 → 쉼표 → 띄어쓰기 순서로 자른다.
+  var MAXC = 90;
+  function split90(sent) {
+    if (sent.length <= MAXC) return [sent];
+    var out = [], cur = '';
+    sent.split(/(?<=,)\s+|\s+/).forEach(function (w) {
+      if (cur && (cur + ' ' + w).length > MAXC) { out.push(cur); cur = w; } else cur = cur ? cur + ' ' + w : w;
+    });
     if (cur) out.push(cur);
     return out;
   }
+  function chunks(text) {
+    var out = [], cur = '';
+    String(text).split(/(?<=[.!?。])\s+/).forEach(function (sent) {
+      split90(sent).forEach(function (p) { if (cur && (cur + ' ' + p).length > MAXC) { out.push(cur); cur = p; } else cur = cur ? cur + ' ' + p : p; });
+    });
+    if (cur) out.push(cur);
+    return out;
+  }
+  function isAndroid() { return /Android/i.test((root.navigator && root.navigator.userAgent) || ''); }
 
+  // 브라우저 음성 합성 플레이어
+  // - 잠깐 멈춤: 안드로이드 크롬·삼성 인터넷은 speechSynthesis.pause()/resume()이 제대로 동작하지 않아서
+  //   멈출 때는 읽기를 끊고(cancel), 이어 들을 때는 멈춘 문장 조각부터 다시 읽는다(모든 브라우저 같은 방식).
+  // - 자동 재생: 아이폰 사파리는 사용자가 누르지 않은 읽기를 오류 없이 그냥 무시해서,
+  //   알림에서 바로 열 때(auto)는 3초 안에 소리가 시작되지 않으면 '막힘'으로 보고 ▶를 누르게 한다.
   function Player(opt) {
     this.opt = opt || {};
-    this.rate = 1; this.seq = []; this.pos = 0; this.state = 'idle';
+    this.rate = 1; this.seq = []; this.pos = 0; this.part = 0; this.state = 'idle';
     this.synth = root.speechSynthesis;
   }
   Player.supported = function () { return !!(root.speechSynthesis && root.SpeechSynthesisUtterance); };
   Player.prototype.voice = function () {
     var vs = this.synth ? this.synth.getVoices() : [];
     var ko = vs.filter(function (v) { return /^ko/i.test(v.lang); });
-    return ko.filter(function (v) { return /Google|Yuna|SunHi|Heami|Sora|Natural/i.test(v.name); })[0] || ko[0] || null;
+    return ko.filter(function (v) { return /Google|Yuna|SunHi|Heami|Sora|Natural|Samsung/i.test(v.name); })[0] || ko[0] || null;
   };
-  Player.prototype.load = function (seq) { this.stop(); this.seq = seq; this.pos = 0; };
+  Player.prototype.load = function (seq) { this.stop(); this.seq = seq; this.pos = 0; this.part = 0; };
   Player.prototype._emit = function () { if (this.opt.onChange) this.opt.onChange(this.state, this.seq[this.pos] || null, this.pos); };
-  Player.prototype._speak = function () {
+  Player.prototype._speak = function (auto) {
     var self = this, seg = this.seq[this.pos];
-    if (!seg) { this.state = 'idle'; this.pos = 0; this._emit(); return; }
-    var parts = chunks(seg.text), k = 0, token = this._token = {};
+    if (!seg) { this.state = 'idle'; this.pos = 0; this.part = 0; this._emit(); return; }
+    var parts = chunks(seg.text), token = this._token = {}, started = false;
     var next = function () {
       if (token !== self._token) return;
-      if (k >= parts.length) { self.pos++; self._speak(); return; }
-      var u = new root.SpeechSynthesisUtterance(parts[k++]);
+      if (self.part >= parts.length) { self.pos++; self.part = 0; self._speak(); return; }
+      var u = new root.SpeechSynthesisUtterance(parts[self.part]);
       u.lang = 'ko-KR'; u.rate = self.rate; var v = self.voice(); if (v) u.voice = v;
-      u.onend = next; u.onerror = function (e) {
+      u.onstart = function () { started = true; };
+      u.onend = function () { if (token !== self._token) return; started = true; self.part++; next(); };
+      u.onerror = function (e) {
+        if (token !== self._token) return;
         if (e && (e.error === 'interrupted' || e.error === 'canceled')) return;
         // 사용자가 누르기 전 자동 재생이 막힌 경우: 멈추고 ▶를 누르게 한다
-        if (e && e.error === 'not-allowed') { self.stop(); if (self.opt.onBlocked) self.opt.onBlocked(); return; }
-        next();
+        if (e && e.error === 'not-allowed') { self._blocked(); return; }
+        self.part++; next();
       };
       self.synth.speak(u);
+      // 일부 크롬은 오래 쉬면 엔진이 멈춘 채로 남아 있어 resume을 한 번 불러 깨운다
+      try { if (self.synth.paused) self.synth.resume(); } catch (er) {}
     };
     this.state = 'playing'; this._emit(); next();
+    if (auto) setTimeout(function () { if (token === self._token && !started && self.state === 'playing') self._blocked(); }, 3000);
   };
-  Player.prototype.play = function (at) {
-    if (!this.synth) return false;
-    if (this.state === 'paused' && at == null) { this.synth.resume(); this.state = 'playing'; this._emit(); return true; }
+  Player.prototype._blocked = function () { this._token = null; try { this.synth.cancel(); } catch (e) {} this.state = 'idle'; this.part = 0; this._emit(); if (this.opt.onBlocked) this.opt.onBlocked(); };
+  // 사파리는 cancel() 바로 뒤의 speak()를 가끔 버려서 잠깐 쉬었다가 읽는다
+  Player.prototype._restart = function (auto) {
+    var self = this, busy = this.synth.speaking || this.synth.pending;
     this._token = null; this.synth.cancel();
-    if (at != null) this.pos = Math.max(0, Math.min(at, this.seq.length - 1));
-    this._speak(); return true;
+    if (busy) { var t = this._token = {}; this.state = 'playing'; this._emit(); setTimeout(function () { if (self._token === t) self._speak(auto); }, 80); }
+    else this._speak(auto);
   };
-  Player.prototype.pause = function () { if (this.state !== 'playing') return; this.synth.pause(); this.state = 'paused'; this._emit(); };
-  Player.prototype.stop = function () { this._token = null; if (this.synth) this.synth.cancel(); this.state = 'idle'; this._emit(); };
+  Player.prototype.play = function (at, auto) {
+    if (!this.synth) return false;
+    if (at != null) { this.pos = Math.max(0, Math.min(at, this.seq.length - 1)); this.part = 0; }
+    this._restart(auto); return true;
+  };
+  Player.prototype.pause = function () { if (this.state !== 'playing') return; this._token = null; this.synth.cancel(); this.state = 'paused'; this._emit(); };
+  Player.prototype.stop = function () { this._token = null; if (this.synth) this.synth.cancel(); this.state = 'idle'; this.part = 0; this._emit(); };
   Player.prototype.next = function () { this.play(Math.min(this.pos + 1, this.seq.length - 1)); };
   Player.prototype.prev = function () { this.play(Math.max(this.pos - 1, 0)); };
-  Player.prototype.setRate = function (r) { this.rate = r; if (this.state === 'playing') this.play(this.pos); };
+  Player.prototype.setRate = function (r) { this.rate = r; if (this.state === 'playing') this.play(); };
 
   // ---- 미리 만든 MP3로 듣기 (휴대폰 앱 안 브라우저처럼 음성 합성이 없는 곳) ----
   // 음성 파일은 news-audio 브랜치에 하루치만 있다(scripts/news/voice.mjs).
@@ -157,7 +189,7 @@
     });
   }
 
-  var API = { script: script, clean: clean, chunks: chunks, Player: Player, AudioPlayer: AudioPlayer, audioSeq: audioSeq, AUDIO_BASE: AUDIO_BASE, inApp: inApp, chromeIntent: chromeIntent, speechReady: speechReady, CAT: CAT };
+  var API = { script: script, clean: clean, chunks: chunks, isAndroid: isAndroid, Player: Player, AudioPlayer: AudioPlayer, audioSeq: audioSeq, AUDIO_BASE: AUDIO_BASE, inApp: inApp, chromeIntent: chromeIntent, speechReady: speechReady, CAT: CAT };
   if (typeof module !== 'undefined' && module.exports) module.exports = API;
   else root.NewsVoice = API;
 })(typeof window !== 'undefined' ? window : globalThis);
