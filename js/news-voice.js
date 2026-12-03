@@ -60,6 +60,24 @@
     if (cur) out.push(cur);
     return out;
   }
+  // 기기 음성의 '사람 같은 정도' 점수: 신경망·온라인·프리미엄·향상됨 음성이 가장 자연스럽고, compact·eSpeak 같은 옛 합성음은 뒤로
+  function naturalScore(v) {
+    var n = String((v && v.name) || '') + ' ' + String((v && v.voiceURI) || ''), s = 0;
+    if (/Natural|Neural|Online/i.test(n)) s += 6;
+    if (/Premium|프리미엄/i.test(n)) s += 5;
+    if (/Enhanced|향상/i.test(n)) s += 4;
+    if (/Google/i.test(n)) s += 3;
+    if (/Samsung|삼성/i.test(n)) s += 2;
+    if (/Yuna|유나|SunHi|선희|InJoon|인준|Hyunsu|현수|Heami|Sora|Minsu|Jian|Suhyun/i.test(n)) s += 1;
+    if (/compact|eSpeak|espeak|Novelty|Bad News|Bells|Whisper/i.test(n)) s -= 6;
+    if (v && v.localService === false) s += 1; // 온라인 음성이 대개 더 자연스럽다
+    return s;
+  }
+  function koVoices(list) {
+    return (list || []).filter(function (v) { return /^ko/i.test(v.lang || ''); })
+      .map(function (v, k) { return { v: v, s: naturalScore(v), k: k }; })
+      .sort(function (a, b) { return b.s - a.s || a.k - b.k; }).map(function (x) { return x.v; });
+  }
   function isAndroid() { return /Android/i.test((root.navigator && root.navigator.userAgent) || ''); }
 
   // 브라우저 음성 합성 플레이어
@@ -73,10 +91,11 @@
     this.synth = root.speechSynthesis;
   }
   Player.supported = function () { return !!(root.speechSynthesis && root.SpeechSynthesisUtterance); };
+  // 고른 목소리(이름)가 있으면 그 목소리, 없으면 가장 자연스러운 한국어 목소리
   Player.prototype.voice = function () {
-    var vs = this.synth ? this.synth.getVoices() : [];
-    var ko = vs.filter(function (v) { return /^ko/i.test(v.lang); });
-    return ko.filter(function (v) { return /Google|Yuna|SunHi|Heami|Sora|Natural|Samsung/i.test(v.name); })[0] || ko[0] || null;
+    var vs = this.synth ? this.synth.getVoices() : [], want = this.voiceName;
+    if (want) { var hit = vs.filter(function (v) { return v.name === want || v.voiceURI === want; })[0]; if (hit) return hit; }
+    return koVoices(vs)[0] || null;
   };
   Player.prototype.load = function (seq) { this.stop(); this.seq = seq; this.pos = 0; this.part = 0; };
   Player.prototype._emit = function () { if (this.opt.onChange) this.opt.onChange(this.state, this.seq[this.pos] || null, this.pos); };
@@ -128,9 +147,12 @@
   // 음성 파일은 news-audio 브랜치에 하루치만 있다(scripts/news/voice.mjs).
   var AUDIO_BASE = 'https://raw.githubusercontent.com/kate-young2026/on-ieum/news-audio/';
   // manifest.files: [{i, file}] — 0번은 인사말, 마지막은 끝인사, 나머지는 기사 번호(i) 순서
-  function audioSeq(manifest, news, cat, base) {
+  // voiceId: manifest.voices의 id(예: 'hyunsu'). 없거나 모르는 목소리면 기본(폴더 맨 위) 파일
+  function audioSeq(manifest, news, cat, base, voiceId) {
     if (!manifest || !news || manifest.date !== news.date || !manifest.files || !manifest.files.length) return null;
     base = base || AUDIO_BASE;
+    var vo = (manifest.voices || []).filter(function (v) { return v.id === voiceId; })[0];
+    if (vo && vo.dir) base += vo.dir;
     var files = manifest.files.map(function (f) { return { i: f.i, src: base + f.file }; });
     if (!cat || cat === 'all') return files;
     var want = {}; (news.items || []).forEach(function (n, i) { if (n.cat === cat) want[i] = 1; });
@@ -154,6 +176,7 @@
     if (this.el.getAttribute('src') !== seg.src) this.el.src = seg.src;
     this.el.playbackRate = this.rate;
     this.state = 'playing'; this._emit();
+    if (this.state !== 'playing') return; // 화면이 방금 멈춤(미리 듣기 끝 등)을 요청한 경우
     var p = this.el.play();
     if (p && p.catch) p.catch(function (e) {
       if (e && e.name === 'NotAllowedError') { self.state = 'idle'; self._emit(); if (self.opt.onBlocked) self.opt.onBlocked(); }
@@ -189,7 +212,7 @@
     });
   }
 
-  var API = { script: script, clean: clean, chunks: chunks, isAndroid: isAndroid, Player: Player, AudioPlayer: AudioPlayer, audioSeq: audioSeq, AUDIO_BASE: AUDIO_BASE, inApp: inApp, chromeIntent: chromeIntent, speechReady: speechReady, CAT: CAT };
+  var API = { script: script, clean: clean, chunks: chunks, isAndroid: isAndroid, naturalScore: naturalScore, koVoices: koVoices, Player: Player, AudioPlayer: AudioPlayer, audioSeq: audioSeq, AUDIO_BASE: AUDIO_BASE, inApp: inApp, chromeIntent: chromeIntent, speechReady: speechReady, CAT: CAT };
   if (typeof module !== 'undefined' && module.exports) module.exports = API;
   else root.NewsVoice = API;
 })(typeof window !== 'undefined' ? window : globalThis);

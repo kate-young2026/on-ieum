@@ -46,3 +46,16 @@ console.log('news-audio tests passed:', n);
     console.log('mobile speech tests passed: 4');
   }, 3200);
 }
+// 목소리 고르기: 자연스러운 순 정렬, 녹음 목소리 폴더
+{
+  const order = V.koVoices([{ name: 'Yuna (Compact)', lang: 'ko-KR' }, { name: 'Microsoft SunHi Online (Natural) - Korean (Korean)', lang: 'ko-KR', localService: false }, { name: 'Google 한국의', lang: 'ko-KR' }, { name: 'Yuna (Premium)', lang: 'ko-KR' }, { name: 'Samantha', lang: 'en-US' }]).map((v) => v.name);
+  assert.deepStrictEqual(order, ['Microsoft SunHi Online (Natural) - Korean (Korean)', 'Yuna (Premium)', 'Google 한국의', 'Yuna (Compact)'], '자연스러운 순');
+  const man2 = Object.assign({}, man, { voices: [{ id: 'sunhi', dir: 'sunhi/' }, { id: 'hyunsu', dir: 'hyunsu/' }] });
+  assert.ok(V.audioSeq(man2, news, 'all', 'B/', 'hyunsu')[1].src === 'B/hyunsu/01.mp3', '고른 녹음 목소리 폴더');
+  assert.ok(V.audioSeq(man2, news, 'all', 'B/', 'nope')[1].src === 'B/01.mp3', '모르는 목소리는 기본');
+  global.speechSynthesis = { getVoices: () => [{ name: 'A', lang: 'ko-KR' }, { name: 'Google 한국의', lang: 'ko-KR' }] };
+  const pl = new V.Player({}); pl.synth = global.speechSynthesis;
+  assert.ok(pl.voice().name === 'Google 한국의', '고르지 않으면 가장 자연스러운 기기 목소리');
+  pl.voiceName = 'A'; assert.ok(pl.voice().name === 'A', '고른 기기 목소리');
+  console.log('voice picker tests passed: 5');
+}
