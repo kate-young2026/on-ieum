@@ -19,3 +19,30 @@ ok(seq.length === man.files.length, '대본 구간 수 = 음성 파일 수');
 ok(V.script({ date: '2026-12-01', items: [] }, 'all')[0].text.startsWith('12월 1일 '), '월이 바뀌는 날 인사말 날짜');
 ok(V.script({ date: '2026-11-30', items: [] }, 'all')[0].text.startsWith('11월 30일 '), '보통 날 인사말 날짜');
 console.log('news-audio tests passed:', n);
+// 모바일 음성 합성 대응: 짧게 나누기, 멈춤 → 같은 조각부터 이어 읽기, 자동 재생 무시(아이폰) 감지
+{
+  const long = '가나다라마 바사아자차, '.repeat(30) + '끝.';
+  const cs = V.chunks('첫 문장입니다. ' + long);
+  assert.ok(cs.every((c) => c.length <= 90) && cs.join(' ').replace(/\s+/g, '') === ('첫 문장입니다. ' + long).replace(/\s+/g, ''), '90자 이하로 나누고 글자는 그대로');
+  const spoken = [];
+  let ignore = false;
+  global.window = undefined;
+  const synth = { speaking: false, pending: false, paused: false, q: null,
+    speak(u) { if (ignore) return; this.speaking = true; spoken.push(u.text); this.q = u; setTimeout(() => { if (u.onstart) u.onstart(); }, 1); },
+    cancel() { const u = this.q; this.q = null; this.speaking = false; if (u && u.onerror) u.onerror({ error: 'interrupted' }); }, resume() {}, getVoices() { return [{ lang: 'ko-KR', name: 'Yuna' }]; } };
+  globalThis.speechSynthesis = synth; globalThis.SpeechSynthesisUtterance = function (t) { this.text = t; };
+  const fin = () => { const u = synth.q; synth.q = null; synth.speaking = false; u.onend(); };
+  let blocked = 0;
+  const P = new V.Player({ onBlocked: () => blocked++ });
+  P.load([{ i: -1, text: '하나. ' + '둘셋넷 '.repeat(40) }, { i: 0, text: '기사.' }]);
+  P.play(); fin(); // 첫 조각 끝
+  const before = spoken.length, cur = spoken[before - 1];
+  P.pause(); assert.ok(P.state === 'paused', '멈춤');
+  P.play(); assert.ok(spoken[spoken.length - 1] === cur, '이어 듣기는 멈춘 조각부터');
+  P.stop(); ignore = true;
+  P.play(0, true);
+  setTimeout(() => {
+    assert.ok(blocked === 1 && P.state === 'idle', '자동 재생이 무시되면 막힘으로 알림');
+    console.log('mobile speech tests passed: 4');
+  }, 3200);
+}

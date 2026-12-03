@@ -124,10 +124,12 @@
     return chooseEngine().then(function () {
       render();
       // 알림에서 바로 들어온 경우(?play=1): 브라우저가 허락하면 바로 읽고, 막히면 ▶ 버튼을 누르면 된다
-      if (/[?&]play=1/.test(location.search) && engine !== 'none') { try { player.play(0); } catch (e) {} }
+      if (/[?&]play=1/.test(location.search) && engine !== 'none') { try { player.play(0, true); } catch (e) {} }
     });
   }).catch(function () { $('date').textContent = '아직 오늘의 뉴스가 없어요.'; });
   window.addEventListener('pagehide', function () { player.stop(); });
+  // 화면이 꺼지거나 다른 앱으로 가면 휴대폰이 음성 합성을 조용히 끊는다: 멈춤으로 표시해 두고 돌아오면 ▶로 이어 듣기
+  document.addEventListener('visibilitychange', function () { if (document.hidden && engine === 'speech' && player.state === 'playing') player.pause(); });
 })();
 </script>
 </body>
