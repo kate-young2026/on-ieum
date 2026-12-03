@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "date": "2026-12-04",
+   "title": "[한정훈의 미디어gpt] 엔터 최대 출시 기록, 게임이 챙겼다",
+   "link": "https://www.seoul.co.kr/news/editOpinion/opinion/hjh-media-gpt/2026/12/04/20261204026002",
+   "source": "서울신문",
+   "published": "2026-12-03T15:07:30.000Z",
+   "lines": [
+    "록스타게임스의 GTA6가 출시 첫날 전 세계 소매 판매 37억9000만달러를 기록했다.",
+    "모회사 테이크투는 영화와 음악을 포함한 역대 최대 엔터테인먼트 출시라고 밝혔다.",
+    "넷플릭스와 음반사도 흥행에 올라탔고, 게임 시장 전체를 키울 후광 효과가 거론됐다."
+   ]
+  },
+  {
    "date": "2026-12-03",
    "title": "미리캔버스, 챗GPT·클로드 연동 ‘AI 커넥터’ 공식 출시",
    "link": "http://www.hansbiz.co.kr/news/articleViewAmp.html?idxno=890177",
@@ -8,6 +20,18 @@
    "published": "2026-12-03T08:13:27.000Z",
    "lines": [
     "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "title": "미리디 ‘미리캔버스’, 챗GPT·클로드서 디자인 제작하는 ‘AI 커넥터’ 공식 출시",
+   "link": "https://besuccess.com/?p=188537",
+   "source": "beSUCCESS",
+   "published": "2026-12-03T07:01:38.000Z",
+   "lines": [
+    "디자인 플랫폼 기업 미리디(대표 강창석)가 운영하는 비주얼 커뮤니케이션 플랫폼 ‘미리캔버스’가 AI 도구에서 미리캔버스 템플릿으로 디자인을 제작·편집할 수 있는 ‘AI 커넥터’를 공식 출시했다.",
+    "MCP(Model Context Protocol) 기반의 AI 커넥터는 현재 챗GPT 공식 등재를 마쳐 플러그인에서 바로 연결할 수 있다.",
+    "미리캔버스 AI 커넥터는 챗GPT(ChatGPT)·클로드(Claude) 등에서 미리캔버스를 연결한 뒤 제작할 프레젠테이션·카드뉴스·포스터의 내용을 입력하면 작동한다."
    ]
   },
   {
@@ -106,6 +130,16 @@
    ]
   },
   {
+   "date": "2026-12-04",
+   "title": "Amazon Bedrock용 Claude Managed Agents 공개 프리뷰 시작",
+   "link": "https://blockchain.news/ko/news/claude-managed-agents-amazon-bedrock-preview-ko",
+   "source": "blockchain.news",
+   "published": "2026-12-02T14:18:52.000Z",
+   "lines": [
+    "AWS 고객은 이제 AWS 인프라 및 거버넌스를 활용하여 Amazon Bedrock을 위한 Claude Managed Agents로 자율 에이전트를 구축할 수 있습니다."
+   ]
+  },
+  {
    "date": "2026-12-02",
    "title": "[단독] LG AI연구원, ‘엑사원 태뷸러 1.5’ 개발 완료···출시 시점 검토 중",
    "link": "https://www.sisajournal-e.com/news/articleViewAmp.html?idxno=425492",
@@ -176,42 +210,7 @@
    "lines": [
     "[라스베이거스(미국)=한정호 기자] 오픈AI와 아마존웹서비스(AWS)가 인공지능(AI) 보안 기술부터 기업용 AI 애플리케이션 구축까지 협력을 확대한다.오픈AI의 최신 보안 특화 AI 모델을 AWS 클라우드를…"
    ]
-  },
-  {
-   "date": "2026-12-02",
-   "title": "Anthropic, Amazon Bedrock에서 Claude Managed Agents 베타 출시",
-   "link": "https://www.unite.ai/ko/anthropic-launches-claude-managed-agents-beta-on-amazon-bedrock/",
-   "source": "Unite.AI",
-   "published": "2026-12-01T19:02:02.000Z",
-   "lines": [
-    "Anthropic은 2026년 12월 1일 Claude Managed Agents를 Amazon Bedrock에 베타로 선보였으며, AWS가 서비스를 운영하고 사용량을 청구하는 한편 AWS IAM이 액세스를…",
-    "이번 출시로 Anthropic의 에이전트 관리 하네스를 Bedrock의 AWS 운영 모델에서 이용할 수 있게 됐습니다.",
-    "이 하네스는 Claude가 도구를 자율적으로 사용하는..."
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "title": "챗GPT 출시 4주년...한국 '닷츠' 이용 세계 3위·'프로 요금제' 5위",
-   "link": "https://www.aitimes.com/news/articleView.html?idxno=217955",
-   "source": "AI타임스",
-   "published": "2026-12-01T11:24:43.000Z",
-   "lines": [
-    "한국이 챗GPT의 AI 에이전트 '닷츠'와 유료 요금제 '프로'를 세계에서 가장 활발하게 이용하는 국가 중 하나로 꼽혔다.오픈AI는 챗GPT 공개 4주년을 맞아 '챗GPT 2026 리뷰'를 통해 국내 이용 현황을…",
-    "자체 집계 기준, 국내 챗GPT 주간 활성 이용자 수(WAU)는 전년 대비 40% 이상 증가했다.개인 AI 에이전트 '닷츠(Dots)'의 WAU도 세계 3위를 차지했으며, 챗GPT 프로 유료 구독자 수에서도 세계…",
-    "국내 이용자 10명 중 약 3명은 챗GPT에 파일 분석이나 정"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "title": "[AI 거버넌스] ‘모두의 AI’ 15일 출시…챗GPT 대신 쓸 이유는",
-   "link": "https://www.standingout.kr/news/articleView.html?idxno=2048",
-   "source": "https://www.standingout.kr/",
-   "published": "2026-12-01T10:28:21.000Z",
-   "lines": [
-    "[스탠딩아웃 김상순 기자-거버넌스 에디터]정부가 추진하는 대국민 인공지능 서비스 ‘모두의 AI’가 오는 15일 출시된다.",
-    "배경훈 부총리 겸 과학기술정보통신부 장관"
-   ]
   }
  ],
- "updated": "2026-12-03"
+ "updated": "2026-12-04"
 }
