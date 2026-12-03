@@ -37,6 +37,11 @@
   .warn{background:var(--ember-soft);border-radius:12px;padding:10px 12px;font-size:14px}
   .warn .open-chrome{display:inline-flex;align-items:center;min-height:44px;margin-top:8px;padding:0 16px;border-radius:12px;background:var(--ember);color:var(--on-accent);font-weight:700;text-decoration:none}
   .bar button:disabled{opacity:.45;cursor:not-allowed}
+  .voice{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 12px;background:var(--paper-raised);border:1px solid var(--line);border-radius:14px;padding:10px 12px}
+  .voice label{font-weight:700;font-size:14px}
+  .voice select{flex:1;min-width:0;min-height:44px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);font:500 15px "Noto Sans KR",sans-serif;padding:0 8px}
+  .voice button{min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);font:500 14px "Noto Sans KR",sans-serif;cursor:pointer}
+  .voice small{flex-basis:100%;color:var(--ink-muted);font-size:13px;line-height:1.5}
 </style>
 </head>
 <body>
@@ -46,6 +51,7 @@
   <p class="date" id="date">오늘의 뉴스를 불러오는 중…</p>
   <p class="head" id="head"></p>
   <p class="warn" id="warn" hidden></p>
+  <div class="voice" id="voiceBox" hidden><label for="voice">목소리</label><select id="voice"></select><button id="preview" type="button">🔈 미리 듣기</button><small id="voiceTip"></small></div>
   <div class="chips" id="chips" role="group" aria-label="분야 골라 듣기"></div>
   <ol class="list" id="list"></ol>
   <p class="head" style="margin-top:16px">기사를 누르면 그 기사부터 읽어요. <span id="how">음성은 휴대폰·PC에 들어 있는 한국어 음성으로 읽고, 어디에도 보내지 않아요.</span></p>
@@ -66,7 +72,8 @@
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (m) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]; }); }
   var V = window.NewsVoice, news = null, cat = 'all', seq = [];
   var engine = 'speech', manifest = null;
-  var opts = { onChange: function (state, seg) {
+  var opts = { onChange: function (state, seg, pos) {
+    if (previewing && (state !== 'playing' || pos > 0)) { previewing = false; if (state === 'playing') { player.stop(); return; } }
     $('play').textContent = state === 'playing' ? '❚❚ 잠깐 멈춤' : state === 'paused' ? '▶ 이어 듣기' : '▶ 듣기';
     document.querySelectorAll('#list li').forEach(function (li) { li.classList.toggle('on', state !== 'idle' && seg && +li.dataset.i === seg.i); });
     var on = document.querySelector('#list li.on'); if (on && state === 'playing') on.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
@@ -74,32 +81,71 @@
   }, onBlocked: function () { $('now').textContent = '휴대폰이 자동 재생을 막았어요. ▶ 듣기를 눌러 주세요.'; } };
   var player = new V.Player(opts);
   try { var r = localStorage.getItem('onieum-voice-rate'); if (r) { $('rate').value = r; player.rate = +r; } } catch (e) {}
-  // 어떤 방법으로 읽을지: 한국어 목소리가 있는 브라우저 음성 → 없으면 미리 만든 MP3 → 둘 다 없으면 크롬으로 열기 안내
+  // 목소리 고르기: ① 녹음 목소리(마이크로소프트 신경망 음성으로 매일 아침 미리 녹음, 가장 사람 같음)
+  // ② 이 기기의 한국어 목소리(자연스러운 순: 신경망·온라인·프리미엄·향상됨 → 기본 → 옛 합성음). 고른 것은 기억한다.
+  var voiceKey = '', voiceId = '', previewing = false;
+  var recVoices = [], devVoices = [];
+  function saved() { try { return localStorage.getItem('onieum-voice') || ''; } catch (e) { return ''; } }
+  function setVoice(key, keepPlaying) {
+    var wasPlaying = keepPlaying && player.state === 'playing', at = player.pos;
+    player.stop(); voiceKey = key;
+    if (key.indexOf('rec:') === 0) { engine = 'audio'; voiceId = key.slice(4); player = new V.AudioPlayer(opts); }
+    else { engine = 'speech'; player = new V.Player(opts); player.voiceName = key.slice(4); }
+    player.rate = +$('rate').value || 1;
+    var rec = key.indexOf('rec:') === 0;
+    $('how').textContent = rec ? '녹음 목소리는 매일 아침 신경망 음성으로 미리 만들어 둔 파일이라 가장 자연스러워요(인터넷 연결 필요).'
+                               : '이 기기에 들어 있는 한국어 목소리로 읽고, 어디에도 보내지 않아요.';
+    $('voiceTip').textContent = rec ? '녹음 목소리가 가장 사람 같아요. 다른 목소리도 골라서 🔈 미리 듣기로 비교해 보세요.'
+      : /iPhone|iPad|Mac/i.test(navigator.userAgent) ? '더 자연스럽게: 설정 → 손쉬운 사용 → 읽기 및 말하기 → 음성 → 한국어에서 유나(프리미엄·향상됨)를 내려받으면 목록에 생겨요.'
+      : /Android/i.test(navigator.userAgent) ? '더 자연스럽게: 설정 → 일반 → 텍스트 음성 변환(TTS)에서 Google 음성 엔진의 한국어 고품질 음성을 내려받으세요.'
+      : '이름에 Online(Natural)이 붙은 목소리가 가장 자연스러워요(엣지 브라우저).';
+    if (news) render();
+    if (wasPlaying) player.play(Math.min(at, seq.length - 1));
+  }
+  function fillVoices() {
+    devVoices = V.Player.supported() ? V.koVoices(speechSynthesis.getVoices()) : [];
+    var html = '';
+    if (recVoices.length) html += '<optgroup label="녹음 목소리 (가장 자연스러움)">' + recVoices.map(function (v) { return '<option value="rec:' + esc(v.id) + '">' + esc(v.label) + '</option>'; }).join('') + '</optgroup>';
+    if (devVoices.length) html += '<optgroup label="이 기기의 목소리 (자연스러운 순)">' + devVoices.map(function (v, k) {
+      return '<option value="dev:' + esc(v.name) + '">' + esc(v.name.replace(/\s*-\s*Korean.*$/i, '').replace(/^Microsoft\s+/i, '')) + (k === 0 && V.naturalScore(v) >= 3 ? ' · 추천' : '') + '</option>'; }).join('') + '</optgroup>';
+    $('voice').innerHTML = html;
+    $('voiceBox').hidden = !html;
+    return html;
+  }
+  // 어떤 방법으로 읽을지: 고른 목소리 → 녹음 목소리 → 가장 자연스러운 기기 목소리 → 둘 다 없으면 크롬/사파리로 열기 안내
   function chooseEngine() {
     var mf = fetch(V.AUDIO_BASE + 'manifest.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
     return Promise.all([V.speechReady(1500), mf]).then(function (r) {
       manifest = r[1];
-      var hasAudio = !!V.audioSeq(manifest, news, 'all');
-      engine = r[0] === 'ko' ? 'speech' : hasAudio ? 'audio' : r[0] ? 'speech' : 'none';
-      if (engine === 'audio') { player.stop(); player = new V.AudioPlayer(opts); player.rate = +$('rate').value || 1; }
-      $('how').textContent = engine === 'audio'
-        ? '이 브라우저에는 읽어 주는 목소리가 없어서, 미리 녹음해 둔 오늘의 뉴스 음성으로 들려드려요.'
-        : '음성은 휴대폰·PC에 들어 있는 한국어 음성으로 읽고, 어디에도 보내지 않아요.';
-      if (engine === 'none') {
+      recVoices = !V.audioSeq(manifest, news, 'all') ? [] : (manifest.voices && manifest.voices.length ? manifest.voices : [{ id: '', label: '선희 (여성 · 아나운서)' }]);
+      if (!fillVoices()) {
+        engine = 'none';
         var android = /Android/i.test(navigator.userAgent);
         $('warn').hidden = false;
         $('warn').innerHTML = '이 브라우저는 음성 읽기를 지원하지 않고, 오늘 음성 파일도 아직 준비되지 않았어요.' +
           (android ? '<br><a class="open-chrome" href="' + esc(V.chromeIntent(location.href)) + '">크롬으로 열어서 듣기</a>'
                    : '<br>오른쪽 아래(또는 위) 메뉴에서 <b>Safari로 열기</b>를 눌러 주세요.');
         $('play').disabled = true;
+        return;
       }
+      var keys = [].map.call($('voice').options, function (o) { return o.value; });
+      var key = keys.indexOf(saved()) >= 0 ? saved() : keys[0];
+      $('voice').value = key; setVoice(key);
     });
   }
+  $('voice').addEventListener('change', function () { try { localStorage.setItem('onieum-voice', this.value); } catch (e) {} setVoice(this.value, true); });
+  // 미리 듣기: 인사말 한 구간만 읽고 멈춘다
+  $('preview').addEventListener('click', function () { if (!seq.length) return; previewing = true; player.play(0); });
+  // 기기 목소리 목록은 늦게 채워지기도 한다(크롬·안드로이드)
+  if (window.speechSynthesis && speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged', function () {
+    if (!news || engine === 'none' || !$('voice').options.length) return;
+    var cur = $('voice').value; fillVoices(); if ([].some.call($('voice').options, function (o) { return o.value === cur; })) $('voice').value = cur;
+  });
   var CH = [['all', '전체'], ['출시', 'AI 출시'], ['AI', 'AI'], ['IT', 'IT'], ['EDU', '교육'], ['정책', '교육정책']];
   function render() {
     var has = {}; news.items.forEach(function (n) { has[n.cat] = 1; });
     $('chips').innerHTML = CH.filter(function (c) { return c[0] === 'all' || has[c[0]]; }).map(function (c) { return '<button data-c="' + c[0] + '" aria-pressed="' + (c[0] === cat) + '">' + c[1] + '</button>'; }).join('');
-    seq = engine === 'audio' ? (V.audioSeq(manifest, news, cat) || []) : V.script(news, cat); player.load(seq);
+    seq = engine === 'audio' ? (V.audioSeq(manifest, news, cat, null, voiceId) || []) : V.script(news, cat); player.load(seq);
     $('list').innerHTML = news.items.map(function (n, i) {
       if (cat !== 'all' && n.cat !== cat) return '';
       var u = /^https?:\/\//.test(n.link || '') ? n.link : '';
@@ -112,7 +158,6 @@
   $('prev').addEventListener('click', function () { player.prev(); });
   $('next').addEventListener('click', function () { player.next(); });
   $('rate').addEventListener('change', function () { player.setRate(+this.value); try { localStorage.setItem('onieum-voice-rate', this.value); } catch (e) {} });
-  if (window.speechSynthesis) speechSynthesis.onvoiceschanged = function () {};
   fetch('data/news/today.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : Promise.reject(); }).then(function (d) {
     if (!d.items || !d.items.length) throw 0;
     news = d;

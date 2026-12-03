@@ -16,7 +16,13 @@ const require = createRequire(import.meta.url);
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
 const V = require(path.join(ROOT, 'js/news-voice.js'));
 const OUT = path.resolve(process.argv[2] || path.join(ROOT, '.news-audio'));
-const VOICE = process.env.TTS_VOICE || 'ko-KR-SunHiNeural';
+// 고를 수 있는 녹음 목소리(마이크로소프트 신경망 음성, edge-tts). 맨 앞이 기본값이고 폴더 맨 위에도 같은 파일을 둔다(예전 화면 호환).
+// 만들기에 실패한 목소리는 건너뛰고 manifest.voices에 넣지 않는다.
+const VOICES = [
+  { id: 'sunhi', voice: 'ko-KR-SunHiNeural', label: '선희 (여성 · 아나운서)' },
+  { id: 'hyunsu', voice: 'ko-KR-HyunsuMultilingualNeural', label: '현수 (남성 · 대화체)' },
+  { id: 'injoon', voice: 'ko-KR-InJoonNeural', label: '인준 (남성 · 차분함)' }
+];
 
 const news = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/news/today.json'), 'utf8'));
 if (!news.items || !news.items.length) { console.log('읽을 기사가 없어 음성을 만들지 않음'); process.exit(0); }
@@ -26,17 +32,30 @@ for (const f of fs.readdirSync(OUT)) if (/\.(mp3|json)$/.test(f)) fs.unlinkSync(
 
 const seq = V.script(news, 'all');
 fs.writeFileSync(path.join(OUT, 'segments.json'), JSON.stringify(seq, null, 1));
+const names = seq.map((seg, k) => String(k).padStart(2, '0') + '.mp3');
 
-const files = [];
-seq.forEach((seg, k) => {
-  const file = String(k).padStart(2, '0') + '.mp3';
-  // edge-tts --voice ko-KR-SunHiNeural --text "…" --write-media 00.mp3
-  execFileSync('edge-tts', ['--voice', VOICE, '--rate=+0%', '--text', seg.text, '--write-media', path.join(OUT, file)], { stdio: 'inherit' });
-  const size = fs.statSync(path.join(OUT, file)).size;
-  if (size < 1000) throw new Error(file + ' 음성 파일이 비었어요');
-  files.push({ i: seg.i, file, text: seg.text });
-  console.log(file, size, 'bytes');
-});
+function make(v, dir) {
+  fs.rmSync(dir, { recursive: true, force: true });
+  fs.mkdirSync(dir, { recursive: true });
+  seq.forEach((seg, k) => {
+    const file = path.join(dir, names[k]);
+    // edge-tts --voice ko-KR-SunHiNeural --text "…" --write-media 00.mp3 (실패하면 한 번 더)
+    for (let t = 0; t < 2; t++) {
+      try { execFileSync('edge-tts', ['--voice', v.voice, '--rate=+0%', '--text', seg.text, '--write-media', file], { stdio: 'inherit' }); break; }
+      catch (e) { if (t) throw e; }
+    }
+    if (fs.statSync(file).size < 1000) throw new Error(v.id + '/' + names[k] + ' 음성 파일이 비었어요');
+  });
+}
 
-fs.writeFileSync(path.join(OUT, 'manifest.json'), JSON.stringify({ date: news.date, generatedAt: new Date().toISOString(), voice: VOICE, files }, null, 1));
-console.log('음성', files.length, '개 →', OUT);
+const ok = [];
+for (const v of VOICES) {
+  try { make(v, path.join(OUT, v.id)); ok.push({ id: v.id, label: v.label, voice: v.voice, dir: v.id + '/' }); console.log('목소리', v.id, '완료'); }
+  catch (e) { console.warn('목소리', v.id, '실패 — 건너뜀:', e.message || e); fs.rmSync(path.join(OUT, v.id), { recursive: true, force: true }); }
+}
+if (!ok.length) throw new Error('음성을 하나도 만들지 못했어요');
+// 기본 목소리 파일을 폴더 맨 위에도 복사(예전 화면이 읽는 위치)
+for (const n of names) fs.copyFileSync(path.join(OUT, ok[0].dir, n), path.join(OUT, n));
+const files = seq.map((seg, k) => ({ i: seg.i, file: names[k], text: seg.text }));
+fs.writeFileSync(path.join(OUT, 'manifest.json'), JSON.stringify({ date: news.date, generatedAt: new Date().toISOString(), voice: ok[0].voice, voices: ok, files }, null, 1));
+console.log('음성', files.length, '개 ×', ok.length, '목소리 →', OUT);
