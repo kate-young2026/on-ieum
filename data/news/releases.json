@@ -2,6 +2,27 @@
  "items": [
   {
    "date": "2026-12-04",
+   "title": "Introducing mid-conversation instructions in the Gemini API",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "source": "Google AI",
+   "published": "2026-12-03T18:00:00.000Z",
+   "lines": [
+    "Update system instructions and tools mid-conversation while preserving your prompt cache."
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "title": "아마존이 자체 테스트에서 GPT-5.5를 능가하는 Ergo AI 모델을 출시했습니다.",
+   "link": "https://www.vietnam.vn/ko/amazon-ra-mat-mo-hinh-ai-ergo-vuot-gpt-5-5-trong-bai-kiem-tra-hang-tu-xay-dung",
+   "source": "Vietnam.vn",
+   "published": "2026-12-03T17:25:13.000Z",
+   "lines": [
+    "아마존은 소프트웨어 개발과 기업 지원에 탁월한 대규모 인공지능(AI) 모델인 에르고(Ergo)를 출시했습니다.",
+    "사용자들은 에르고를 다운로드, 수정하고 자사 제품에 통합하여 비즈니스 목적으로 활용할 수 있습니다."
+   ]
+  },
+  {
+   "date": "2026-12-04",
    "title": "[한정훈의 미디어gpt] 엔터 최대 출시 기록, 게임이 챙겼다",
    "link": "https://www.seoul.co.kr/news/editOpinion/opinion/hjh-media-gpt/2026/12/04/20261204026002",
    "source": "서울신문",
@@ -131,6 +152,16 @@
   },
   {
    "date": "2026-12-04",
+   "title": "Google, 실시간 AI를 위한 Gemini 4 Live 및 Live Translate 출시",
+   "link": "https://blockchain.news/ko/news/google-gemini-4-live-translate-launch-ko",
+   "source": "blockchain.news",
+   "published": "2026-12-02T18:34:37.000Z",
+   "lines": [
+    "Google이 Gemini 4 Live 및 Live Translate를 발표하며, 더 빠른 실시간 상호 작용, 개선된 번역 정확도, 그리고 2,000개의 표현력 있는 목소리를 제공합니다."
+   ]
+  },
+  {
+   "date": "2026-12-04",
    "title": "Amazon Bedrock용 Claude Managed Agents 공개 프리뷰 시작",
    "link": "https://blockchain.news/ko/news/claude-managed-agents-amazon-bedrock-preview-ko",
    "source": "blockchain.news",
@@ -179,36 +210,6 @@
    "published": "2026-12-02T02:00:00.000Z",
    "lines": [
     "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "title": "[AWS 리인벤트 2026] `GPT-6 사이버`, 향후 베드록에 `동시 출시` 예고…공동 FDE 구축도",
-   "link": "https://www.ddaily.co.kr/page/view/2026120204435168586",
-   "source": "디지털데일리",
-   "published": "2026-12-01T21:46:44.000Z",
-   "lines": [
-    "샘 올트먼 오픈AI CEO(왼쪽)와 맷 가먼 AWS CEO가 12월1일(현지시간) 미국 라스베이거스에서 열린 AWS 리인벤트 2026 기조연설에서 대담하고 있다.[사진=AWS][라..."
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "title": "오픈AI·AWS 한층 밀착… 샘 올트먼 “GPT 보안 특화 모델, 출시 당일 AWS에 제공”",
-   "link": "https://biz.chosun.com/it-science/ict/2026/12/02/CBVG3BAE45HR5LJRJU2PTRD2S4/",
-   "source": "Chosunbiz",
-   "published": "2026-12-01T20:48:00.000Z",
-   "lines": [
-    "MS 독점 풀린 오픈AI 올트먼 보안 신모델 AWS 베드록에 동시 출시 올트먼 모든 사이버 모델, 오픈AI·AWS 동시 출시 오픈AI, AWS 고객에 2500만달러 크레딧 지원 MS 독점 정리한 오픈AI,…"
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "title": "샘 알트먼 \"오픈AI 보안 AI 모델, AWS서 출시…기업 AI 도입 함께 지원\"",
-   "link": "https://zdnet.co.kr/view/?no=20261202044208",
-   "source": "지디넷코리아",
-   "published": "2026-12-01T19:43:31.000Z",
-   "lines": [
-    "[라스베이거스(미국)=한정호 기자] 오픈AI와 아마존웹서비스(AWS)가 인공지능(AI) 보안 기술부터 기업용 AI 애플리케이션 구축까지 협력을 확대한다.오픈AI의 최신 보안 특화 AI 모델을 AWS 클라우드를…"
    ]
   }
  ],
