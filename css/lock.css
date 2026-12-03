@@ -1,0 +1,19 @@
+/* 온-이음 · 방 잠금 화면 (js/lock.js) — 가족 앨범 잠금과 같은 모양 */
+.lk-gate{min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:16px;box-sizing:border-box;background:radial-gradient(circle at 30% 20%,var(--oak-soft),transparent 60%),radial-gradient(circle at 80% 90%,var(--ember-soft),transparent 55%),var(--paper)}
+.lk-gate[hidden],.r-app[hidden]{display:none!important}
+.lk-card{width:min(340px,100%);box-sizing:border-box;background:var(--paper-raised);border:1px solid var(--line);border-radius:24px;padding:28px 24px 20px;box-shadow:var(--shadow-soft);display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+.lk-card h1{font:700 24px var(--font-display);margin:0}
+.lk-card p{margin:0;font-size:14px}
+.lk-card input{width:100%;box-sizing:border-box;text-align:center;font:700 22px var(--font-mono);letter-spacing:.4em;padding:10px;border:1.5px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink)}
+.lk-card input:focus{outline:2px solid var(--focus);outline-offset:1px}
+.lk-card .btn-s{width:100%;padding:10px;font-size:15px}
+.lk-err{color:var(--ember);min-height:20px;font-size:13px!important}
+.lk-icon{width:56px;height:56px;border-radius:18px;background:var(--oak-soft);display:grid;place-items:center}
+.lk-icon i{width:22px;height:16px;border-radius:4px;background:var(--oak);position:relative;top:5px}
+.lk-icon i::before{content:"";position:absolute;left:4px;top:-12px;width:10px;height:12px;border:3px solid var(--oak);border-bottom:0;border-radius:8px 8px 0 0}
+.lk-pin{display:flex;gap:10px;margin:4px 0}
+.lk-pin i{width:12px;height:12px;border-radius:50%;border:2px solid var(--line)}
+.lk-pin i.on{background:var(--oak);border-color:var(--oak)}
+.lk-card.shake{animation:lk-shake .4s}
+@keyframes lk-shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-8px)}50%{transform:translateX(7px)}75%{transform:translateX(-4px)}}
+@media (prefers-reduced-motion:reduce){.lk-card.shake{animation:none}}
