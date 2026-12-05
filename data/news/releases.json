@@ -1,6 +1,29 @@
 {
  "items": [
   {
+   "date": "2026-12-05",
+   "title": "미출시 Claude 6.9, Fable 5.2보다 앞서: 그 의미는",
+   "link": "https://www.orcarouter.ai/ko/blog/anthropic-unreleased-claude-capability-chart",
+   "source": "OrcaRouter",
+   "published": "2026-12-05T02:15:46.000Z",
+   "lines": [
+    "Anthropic의 12월 4일 차트는 아직 공개되지 않은 세 가지 Claude 모델을 보여준다.",
+    "최상단은 Fable 5.2보다 6.9점 높은 것으로 표시되지만, 연구소 밖에서는 아무도 그것을 확인할 수 없다."
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Anthropic Model 4: 178.6에서 미공개 Claude 내부를 살펴보다",
+   "link": "https://www.orcarouter.ai/ko/blog/anthropic-model-4-aeci-178-6",
+   "source": "OrcaRouter",
+   "published": "2026-12-05T02:13:37.000Z",
+   "lines": [
+    "METR은 공개되지 않은 Anthropic 모델이 AECI에서 178.6점을 기록했다고 밝혔다.",
+    "이는 Opus 5.5보다 높고 Fable 5.2보다 낮은 점수다.",
+    "이번 유출이 입증하는 것과 입증하지 못하는 것."
+   ]
+  },
+  {
    "date": "2026-12-04",
    "title": "PA일보 | 버핏 별세, 향년 96세…오픈AI, 신모델 'GPT-6.2 Cyber' 공개",
    "link": "https://www.panewslab.com/ko/articles/01a235fe-efb1-7390-9d14-c219aa161d60",
@@ -62,6 +85,16 @@
    "published": "2026-12-04T02:30:00.000Z",
    "lines": [
     "[테크월드=김승기 기자] 세일즈포스와 오픈AI가 지난 2일(현지시간) 챗GPT에서 고객관계관리(CRM) 데이터를 활용해 영업과 마케팅 업무를 처리할 수 있는 ‘챗"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "title": "OpenAI, AWS 베드록에 GPT-6 사이버 제공…차기 모델도 동시 출시 계획",
+   "link": "https://www.tokenpost.kr/news/cryptocurrency/449040",
+   "source": "토큰포스트",
+   "published": "2026-12-04T02:22:39.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
   },
   {
@@ -176,38 +209,6 @@
    "published": "2026-12-03T08:13:27.000Z",
    "lines": [
     "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "title": "미리디 ‘미리캔버스’, 챗GPT·클로드서 디자인 제작하는 ‘AI 커넥터’ 공식 출시",
-   "link": "https://besuccess.com/?p=188537",
-   "source": "beSUCCESS",
-   "published": "2026-12-03T07:01:38.000Z",
-   "lines": [
-    "디자인 플랫폼 기업 미리디(대표 강창석)가 운영하는 비주얼 커뮤니케이션 플랫폼 ‘미리캔버스’가 AI 도구에서 미리캔버스 템플릿으로 디자인을 제작·편집할 수 있는 ‘AI 커넥터’를 공식 출시했다.",
-    "MCP(Model Context Protocol) 기반의 AI 커넥터는 현재 챗GPT 공식 등재를 마쳐 플러그인에서 바로 연결할 수 있다.",
-    "미리캔버스 AI 커넥터는 챗GPT(ChatGPT)·클로드(Claude) 등에서 미리캔버스를 연결한 뒤 제작할 프레젠테이션·카드뉴스·포스터의 내용을 입력하면 작동한다."
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "title": "미리캔버스, 챗GPT·클로드 연동 ‘AI 커넥터’ 출시",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ublVPVmc2QXlLUGJjSnljTEcta0U0MUJJTF9TWXVFLWJMb2tXWWRsZkFKRzJ2aEVCVVc4cjNsd0l5aG5IRms5THFCb19FcUxlVHFPTjZHcmh6NlZmbDJBZzNBdENWWnhQN0JtUw?oc=5",
-   "source": "데이터넷",
-   "published": "2026-12-03T06:52:49.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "title": "세일즈포스·오픈AI, ‘챗GPT포스’ 공개…챗GPT에서 영업·마케팅 업무 처리",
-   "link": "https://www.cio.com/article/4256081/%EC%84%B8%EC%9D%BC%EC%A6%88%ED%8F%AC%EC%8A%A4%EC%99%80-%EC%98%A4%ED%94%88ai-chatgptforce-%EC%A0%9C%EA%B3%B5%EC%9D%84-%EC%9C%84%ED%95%B4-%EC%86%90%EC%9E%A1%EC%95%98%EB%8B%A4.html",
-   "source": "www.cio.com",
-   "published": "2026-12-03T06:14:47.000Z",
-   "lines": [
-    "두 회사 서비스를 모두 이용하는 기업은 챗GPT에서 세일즈포스의 데이터와 워크플로, 업무 기능을 활용할 수 있다."
    ]
   }
  ],
