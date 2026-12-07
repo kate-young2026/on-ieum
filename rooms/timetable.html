@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>가족 시간표 · 온-이음</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='7' cy='16' r='5' fill='%23B5531F'/%3E%3Ccircle cx='25' cy='16' r='5' fill='%2347704F'/%3E%3Cpath d='M12 16h8' stroke='%23B5531F' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&family=JetBrains+Mono&display=swap">
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../css/room.css">
+<link rel="stylesheet" href="../css/lock.css">
+<meta name="robots" content="noindex">
+<style>
+  .tt-sheet{background:#fff;color:#222;padding:18px 18px 22px;border-radius:12px;border:1px solid var(--line);font-family:"Noto Sans KR",sans-serif}
+  .tt-title{text-align:center;font:800 34px/1.2 "Noto Sans KR",sans-serif;color:var(--tt);margin:6px 0 4px;letter-spacing:.02em}
+  .tt-title .s{color:#555}
+  .tt-start{text-align:right;font:700 15px "Noto Sans KR",sans-serif;color:#444;margin:0 0 6px}
+  .tt-grid{width:100%;border-collapse:collapse;table-layout:fixed;border:8px solid var(--tt);font-size:13px;background:#fff}
+  .tt-grid col.c-time{width:110px}.tt-grid col.c-we{width:64px}
+  .tt-grid th,.tt-grid td{border:1px solid #444;text-align:center;vertical-align:middle;padding:2px 3px;line-height:1.35}
+  .tt-grid thead th{background:var(--tth);font-weight:700;height:24px}
+  .tt-grid tbody th{font-weight:500;background:#fff;white-space:nowrap}
+  .tt-grid tr.k-free td,.tt-grid tr.k-free th{height:40px}
+  .tt-grid tr.k-band th,.tt-grid tr.k-lunch th{color:#A9A39B;font-weight:700}
+  .tt-grid tr.k-band th,.tt-grid tr.k-band td:not(.ent){background:#F7EEE9}
+  .tt-grid tr.k-lunch th,.tt-grid tr.k-lunch td:not(.ent){background:#FBF3DC}
+  .tt-grid tr.k-school td:not(.ent),.tt-grid tr.k-band td:not(.ent){background-image:repeating-linear-gradient(135deg,transparent 0 5px,#D6D6D6 5px 6px)}
+  .tt-grid td.ent span{display:block}.tt-grid td.ent .tt-n{font-weight:700;font-size:14px}.tt-grid td.ent .tt-s{font-size:12px}
+  .tt-grid td[data-cell],.tt-grid td[data-ent]{cursor:pointer}
+  .tt-grid td[data-cell]:hover{outline:2px solid var(--focus);outline-offset:-2px}
+  .tt-grid td[data-ent]:hover,.tt-grid td[data-ent]:focus{outline:2px solid var(--ember);outline-offset:-2px}
+  #ttTabs .btn-s.on{background:var(--garden);border-color:var(--garden);color:var(--on-accent)}
+  #fDays{display:flex;flex-wrap:wrap;gap:2px}#fDays label{white-space:nowrap}
+  #sRows{min-height:200px;font:13px/1.6 var(--font-mono)}
+  #printArea{display:none}
+  @media print{
+    @page{size:A4 portrait;margin:12mm}
+    body.tt-printing .w-app{display:none!important}
+    body.tt-printing #printArea{display:block}
+    #printArea .tt-sheet{border:0;padding:0;page-break-after:always;break-after:page}
+    #printArea .tt-sheet:last-child{page-break-after:auto;break-after:auto}
+    .tt-grid th,.tt-grid td,.tt-grid{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  }
+</style>
+</head>
+<body class="room-page">
+<!-- 잠금 화면: 비밀번호를 맞혀야 열립니다 (js/lock.js) · 화면만 가리고, 기록은 이 기기 브라우저에만 있어요 -->
+<section class="lk-gate" id="gate" data-lock="timetable" data-lock-app="ttApp" aria-labelledby="gateTitle">
+  <form class="lk-card" autocomplete="off">
+    <div class="lk-icon" aria-hidden="true"><i></i></div>
+    <h1 id="gateTitle">가족 시간표</h1>
+    <p class="muted">가족만 보는 방이에요. 비밀번호를 입력해 주세요.</p>
+    <div class="lk-pin" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <input id="pin" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="12" aria-label="비밀번호" placeholder="비밀번호" required>
+    <button class="btn-s pri" type="submit">열기</button>
+    <p class="lk-err" role="alert"></p>
+    <a class="note-s" href="../index.html">← 집으로 돌아가기</a>
+  </form>
+</section>
+
+<div class="w-app" id="ttApp" hidden>
+  <nav class="r-rail" aria-label="방">
+    <a class="home" href="../index.html" title="집으로">온-<br>이음</a>
+    <a href="../dashboard.html">대시<br>보드</a>
+    <a href="coding.html">코딩</a>
+    <a href="writing.html">글방</a>
+    <a href="classroom.html">교실</a>
+    <a href="assess.html">평가</a>
+    <a href="escape.html">방<br>탈출</a>
+    <a href="locker.html">사물함</a>
+    <a href="portfolio.html">서재</a>
+    <a href="library.html">독서<br>여행</a>
+    <a href="timetable.html" class="on" aria-current="page">시간표</a>
+    <a href="play.html">놀이</a>
+    <a href="album.html">앨범</a>
+    <a href="attic.html">다락</a>
+    <span class="grow"></span>
+    <a href="#" data-lock-close="timetable" title="잠그기">잠금</a>
+    <a href="#" data-theme-toggle title="낮/밤">낮밤</a>
+  </nav>
+  <main class="w-main">
+    <div class="w-top"><h1>가족 시간표</h1><span class="chip-s garden">가족방 · 1층</span><span class="sp"></span><a class="btn-s" href="play.html">관심사 놀이 방</a><a class="btn-s" href="album.html">가족 앨범북</a></div>
+    <p class="w-lead">아이마다 주간 시간표를 만들고, 칸을 눌러 바로 고치고, 인쇄하거나 그림으로 내려받아요. <b>이름과 일정은 이 기기 브라우저에만 저장돼요</b>(서버·저장소로 보내지 않음). 다른 기기로 옮길 때는 백업 파일을 쓰세요.</p>
+    <div class="w-row no-print" style="margin-bottom:10px"><div id="ttTabs" class="w-row"></div><span style="flex:1"></span>
+      <select id="sTpl" aria-label="새 시간표 틀" style="border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);padding:6px"><option value="low">1~4학년 틀</option><option value="high">5~6학년 틀</option><option value="blank">빈 틀(방과 후만)</option></select>
+      <button class="btn-s pri" id="ttNew">새 시간표</button><button class="btn-s" id="ttDup">복제</button><button class="btn-s" id="ttDel">지우기</button></div>
+    <p class="note-s no-print" id="ttSampleNote" hidden>지금 보이는 것은 <b>예시(가상) 시간표</b>예요. "새 시간표"를 누르면 예시는 사라지고 우리 아이 시간표를 만들 수 있어요.</p>
+    <div class="w-grid a">
+      <div class="no-print">
+        <form class="card-s" id="ttForm">
+          <h3 id="fHead">일정 넣기</h3>
+          <div class="field"><span>요일 (여러 개 고르면 한 번에 넣어요)</span><div id="fDays"></div></div>
+          <div class="w-row"><label class="field"><span>시작 칸</span><select id="fFrom"></select></label><label class="field"><span>끝 칸</span><select id="fTo"></select></label></div>
+          <label class="field"><span>시간 (예: 14:10~15:30)</span><input id="fTime" maxlength="40"></label>
+          <label class="field"><span>이름 (예: 태권도, 바둑1A)</span><input id="fTitle" maxlength="40"></label>
+          <label class="field"><span>장소 · 메모 (줄바꿈하면 다음 줄)</span><textarea id="fPlace" class="plain" style="min-height:64px" maxlength="200" placeholder="과학실3(B동4층)&#10;차량 탑승 15:30"></textarea></label>
+          <div class="w-row"><label class="field"><span>글자색</span><select id="fInk"><option value="black">검정</option><option value="red">빨강</option><option value="blue">파랑</option><option value="green">초록</option><option value="purple">보라</option></select></label>
+            <label class="field"><span>칸 색</span><select id="fBg"><option value="none">없음</option><option value="yellow">연노랑</option><option value="violet">연보라</option><option value="sky">연하늘</option><option value="pink">연분홍</option><option value="mint">연민트</option></select></label></div>
+          <div class="w-row"><button class="btn-s pri" id="fSubmit">시간표에 넣기</button><button type="button" class="btn-s" id="fDel" hidden>이 일정 지우기</button><button type="button" class="btn-s" id="fNew" hidden>새 일정으로</button></div>
+          <p class="note-s">오른쪽 시간표의 빈칸을 누르면 그 요일·시간이 골라지고, 일정을 누르면 고칠 수 있어요.</p>
+        </form>
+        <details class="card-s"><summary><b>시간표 설정</b> · 제목 · 색 · 시간 칸</summary>
+          <div class="w-row" style="margin-top:8px"><label class="field"><span>학년</span><input id="sGrade" maxlength="10" placeholder="1학년"></label><label class="field"><span>이름</span><input id="sName" maxlength="20"></label></div>
+          <div class="w-row"><label class="field"><span>시작 표시</span><input id="sStart" maxlength="30" placeholder="2026.12월부터"></label>
+            <label class="field"><span>테두리 색</span><select id="sTheme"><option value="green">초록</option><option value="purple">보라</option><option value="blue">파랑</option><option value="orange">주황</option></select></label>
+            <label class="field"><span>주말 칸</span><select id="sWeekend"><option>토/일</option><option>토</option><option>없음</option></select></label></div>
+          <label class="field"><span>시간 칸 (한 줄에 하나 · <code>#</code>등교 띠 · <code>*</code>학교 수업(빗금) · <code>!</code>점심 · 표시 없음=방과 후)</span><textarea id="sRows"></textarea></label>
+          <div class="w-row"><button type="button" class="btn-s" id="sRowsApply">시간 칸 바꾸기</button><button type="button" class="btn-s" id="sTplApply">위에서 고른 틀로 바꾸기</button></div>
+        </details>
+      </div>
+      <div>
+        <div class="w-row no-print" style="margin-bottom:8px"><button class="btn-s pri" id="ttPrint">인쇄 · PDF</button><button class="btn-s" id="ttPrintAll">모두 인쇄</button><button class="btn-s" id="ttPng">그림(PNG) 내려받기</button><button class="btn-s" id="ttJson">백업 내려받기</button><label class="btn-s">백업 불러오기<input type="file" id="ttImport" accept="application/json,.json" hidden></label></div>
+        <div id="ttSheet"></div>
+        <div class="card-s no-print" style="margin-top:12px"><h3>모두 비는 방과 후 시간</h3><div id="freeOut"></div></div>
+      </div>
+    </div>
+  </main>
+</div>
+<div id="printArea" aria-hidden="true"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="../js/common.js"></script>
+<script src="../js/lock.js"></script>
+<script src="../js/timetable.js"></script>
+</body>
+</html>

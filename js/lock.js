@@ -27,9 +27,10 @@
     return H.map(function (h) { return ('0000000' + (h >>> 0).toString(16)).slice(-8); }).join('');
   }
 
-  // 방마다 소금(salt)과 해시. 지금 비밀번호는 둘 다 가족 앨범과 같은 네 자리예요.
+  // 방마다 소금(salt)과 해시. 지금 비밀번호는 모두 가족 앨범과 같은 네 자리예요(서재 포트폴리오 · 가족 시간표).
   var ROOMS = {
-    portfolio: { salt: 'onieum-portfolio:', hash: '588f93ce28b8df42a59afc64b231c2b546b9db2672b4d392f257b8602e6776ed' }
+    portfolio: { salt: 'onieum-portfolio:', hash: '588f93ce28b8df42a59afc64b231c2b546b9db2672b4d392f257b8602e6776ed' },
+    timetable: { salt: 'onieum-family:', hash: 'd975deb50a4e56d546c79696f131cb68466a237ead7f26bc448fa64a77130b1e' }
   };
   function pinHash(room, pin) { return sha256(ROOMS[room].salt + String(pin)); }
   function check(room, pin) { return !!ROOMS[room] && pinHash(room, pin) === ROOMS[room].hash; }
