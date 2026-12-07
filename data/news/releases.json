@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "date": "2026-12-07",
+   "title": "SubQ Savant vs Claude Fable 5.5: 아직 출시된 모델 없음",
+   "link": "https://www.orcarouter.ai/ko/blog/subq-savant-vs-claude-fable-5-5",
+   "source": "OrcaRouter",
+   "published": "2026-12-07T00:48:03.000Z",
+   "lines": [
+    "Claude Fable 5.5에는 모델 ID가 없으며, 실제 출시된 플래그십은 Fable 5.2입니다.",
+    "SubQ Savant의 4M 윈도우와 $0.10 입력 비용은 어떻게 비교되며, $8이 여전히 우세한 지점은 어디인지 살펴봅니다."
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "title": "구글, 제미나이 실시간 통역 개선하고 암 연구·의료 AI 모델 공개",
+   "link": "https://www.epnc.co.kr/news/articleView.html?idxno=410776",
+   "source": "테크월드",
+   "published": "2026-12-06T23:10:00.000Z",
+   "lines": [
+    "[테크월드=김승기 기자] 구글이 최근 실시간 음성 대화와 통역 속도를 높인 ‘제미나이 4 라이브’ 계열 2종과 암 연구·진료 지원 도구 개발에 쓰이는 오픈 모델"
+   ]
+  },
+  {
    "date": "2026-12-06",
    "title": "미리캔버스, 챗GPT서 디자인 제작·편집까지… AI 커넥터 공식 출시",
    "link": "https://www.newstap.co.kr/news/articleView.html?idxno=339135",
@@ -186,29 +207,6 @@
    "published": "2026-12-03T18:00:00.000Z",
    "lines": [
     "Update system instructions and tools mid-conversation while preserving your prompt cache."
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "title": "아마존이 자체 테스트에서 GPT-5.5를 능가하는 Ergo AI 모델을 출시했습니다.",
-   "link": "https://www.vietnam.vn/ko/amazon-ra-mat-mo-hinh-ai-ergo-vuot-gpt-5-5-trong-bai-kiem-tra-hang-tu-xay-dung",
-   "source": "Vietnam.vn",
-   "published": "2026-12-03T17:25:13.000Z",
-   "lines": [
-    "아마존은 소프트웨어 개발과 기업 지원에 탁월한 대규모 인공지능(AI) 모델인 에르고(Ergo)를 출시했습니다.",
-    "사용자들은 에르고를 다운로드, 수정하고 자사 제품에 통합하여 비즈니스 목적으로 활용할 수 있습니다."
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "title": "[한정훈의 미디어gpt] 엔터 최대 출시 기록, 게임이 챙겼다",
-   "link": "https://www.seoul.co.kr/news/editOpinion/opinion/hjh-media-gpt/2026/12/04/20261204026002",
-   "source": "서울신문",
-   "published": "2026-12-03T15:07:30.000Z",
-   "lines": [
-    "록스타게임스의 GTA6가 출시 첫날 전 세계 소매 판매 37억9000만달러를 기록했다.",
-    "모회사 테이크투는 영화와 음악을 포함한 역대 최대 엔터테인먼트 출시라고 밝혔다.",
-    "넷플릭스와 음반사도 흥행에 올라탔고, 게임 시장 전체를 키울 후광 효과가 거론됐다."
    ]
   }
  ],
