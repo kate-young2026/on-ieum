@@ -9,8 +9,8 @@
 <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='7' cy='16' r='5' fill='%23B5531F'/%3E%3Ccircle cx='25' cy='16' r='5' fill='%2347704F'/%3E%3Cpath d='M12 16h8' stroke='%23B5531F' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&family=JetBrains+Mono&display=swap">
-<link rel="stylesheet" href="../styles.css">
-<link rel="stylesheet" href="../css/room.css">
+<link rel="stylesheet" href="../styles.css?v=0.6.3">
+<link rel="stylesheet" href="../css/room.css?v=0.6.3">
 <style>
   .counts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:8px 0 14px}
   .counts a{display:block;text-decoration:none;color:var(--ink);background:var(--paper-raised);border:1px solid var(--line);border-radius:16px;padding:12px 14px}
@@ -38,6 +38,12 @@
   .dr-in a{display:block;padding:7px 0;color:var(--ink);text-decoration:none;border-bottom:1px solid rgba(0,0,0,.06);font-size:14px}
   @media (prefers-reduced-motion:reduce){.dr-front,.dr-in{transition:none}}
   #storeRows td{padding:3px 0;font-size:13px}
+  /* 거실 배치: 오늘 → 둘러보기 → 이 기기 */
+  .lv-h{font:700 15px var(--font-sans);color:var(--ink-muted);letter-spacing:.02em;margin:22px 0 8px;padding:0;border:0}
+  .lv-h:first-of-type{margin-top:6px}
+  .w-grid.lv-look,.w-grid.lv-today{align-items:start}
+  .lv-device .card-s{margin:0}
+  .lv-device input[type=email]{width:100%;box-sizing:border-box}
 </style>
 </head>
 <body class="room-page">
@@ -63,32 +69,35 @@
   </nav>
   <main class="w-main">
     <div class="w-top"><h1>거실 · 응접실</h1><span class="chip-s oak">1층 · 집의 중심</span><span class="sp"></span><span class="chip-s ember" id="ddChip"></span><span class="chip-s pool" id="focusChip"></span></div>
-    <p class="w-lead"><b id="todayDate"></b> · 오늘 할 일과 승인할 것이 여기 모여요. 수납장 서랍을 당기면 필요한 방만 불러와요. 모든 기록은 이 기기에만 있어요.</p>
+    <p class="w-lead"><b id="todayDate"></b> · 오늘 할 일과 승인할 것이 여기 모여요. 수납장 서랍을 당기면 필요한 방만 불러와요. 기록은 이 기기에 있고, 로그인하면 PC와 휴대폰이 같은 기록을 써요.</p>
     <div class="counts">
       <a href="#todayCard"><span>처리할 일</span><b id="cntTodo">0</b><span>못 한 일 · 이번 달 할 일</span></a>
       <a href="#apprCard"><span>승인 대기</span><b id="cntAppr">0</b><span>문항 초안 · 공개 후보</span></a>
       <a href="assess.html#board"><span>30일 안 일정</span><b id="cntSoon">0</b><span>모의고사 · 수능</span></a>
     </div>
-    <div class="w-grid">
+    <h2 class="lv-h">오늘</h2>
+    <div class="w-grid lv-today">
       <div>
         <div class="card-s" id="todayCard"><h3>오늘 꼭 할 일 3개</h3><ul id="picks"></ul>
           <form id="pickForm" class="w-row" style="margin-top:8px"><input id="pickIn" placeholder="직접 적기" style="flex:1;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);padding:7px 10px"><button class="btn-s">넣기</button></form>
           <div id="cands"></div></div>
+        <div class="card-s" id="ttCard"><h3>오늘 시간표</h3><div id="ttToday"></div></div>
+      </div>
+      <div>
         <div class="card-s" id="apprCard"><h3>승인함</h3><p class="note-s" style="margin:0 0 6px">보내기·삭제·게시는 여기서 승인한 뒤에만 해요.</p><ul class="mini-list" id="approvals"></ul></div>
-        <div class="card-s"><h3>가족 메모판</h3>
+        <div class="card-s" id="memoCard"><h3>가족 메모판</h3>
           <form id="memoForm" class="w-row"><input id="memoWho" placeholder="누가" maxlength="8" style="width:80px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);padding:7px 8px"><input id="memoIn" placeholder="오늘의 한 줄" maxlength="120" style="flex:1;min-width:120px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);padding:7px 10px"><button class="btn-s pri">붙이기</button></form>
           <ul class="mini-list" id="memos" style="margin-top:10px"></ul></div>
       </div>
-      <div>
-        <div class="card-s"><h3>수납장</h3><div id="cabinet"></div></div>
-        <div class="card-s"><h3>아침 브리핑 <a class="btn-s" href="../listen.html" style="float:right;text-decoration:none">🔊 듣기</a></h3><div id="brief"><p class="note-s">불러오는 중…</p></div></div>
-        <div class="card-s"><h3>오늘 시간표</h3><div id="ttToday"></div></div>
-        <div class="card-s"><h3>저장 창구</h3><p class="note-s" id="storeInfo"></p><table style="width:100%;border-collapse:collapse"><tbody id="storeRows"></tbody></table>
-          <label class="note-s" style="display:block;margin:8px 0"><input type="checkbox" id="bkFamily" checked> 가족 기록(시간표 · 메모판 · 놀이 방) 포함 <span class="muted">— 앨범 사진은 넣지 않아요</span></label>
-          <div class="w-row"><button class="btn-s pri" id="bkDown">전체 백업 내려받기</button><button class="btn-s" id="bkShare">휴대폰·PC로 보내기</button></div>
-          <div class="w-row" style="margin-top:8px"><select id="bkMode" style="border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);padding:6px"><option value="missing">없는 방만 채우기</option><option value="replace">파일 내용으로 덮어쓰기</option></select><label class="btn-s">백업 불러오기<input type="file" id="bkFile" accept="application/json,.json" hidden></label></div>
-          <p class="note-s">PC에서 백업 → 휴대폰에서 불러오기 하면 같은 집이 열려요. 백업 파일에는 가족 기록이 들어 있을 수 있으니 나에게만 보내세요.</p></div>
-        <div class="card-s" id="syncCard"><h3>PC ↔ 휴대폰 동기화 <span class="chip-s" id="syncChip">꺼짐</span></h3>
+    </div>
+    <h2 class="lv-h">둘러보기</h2>
+    <div class="w-grid lv-look">
+      <div class="card-s" id="briefCard"><h3>아침 브리핑 <a class="btn-s" href="../listen.html" style="float:right;text-decoration:none">🔊 듣기</a></h3><div id="brief"><p class="note-s">불러오는 중…</p></div></div>
+      <div class="card-s" id="cabCard"><h3>수납장</h3><div id="cabinet"></div></div>
+    </div>
+    <h2 class="lv-h">이 기기 · 기록 옮기기</h2>
+    <div class="w-grid c3 lv-device">
+      <div class="card-s" id="syncCard"><h3>PC ↔ 휴대폰 동기화 <span class="chip-s" id="syncChip">꺼짐</span></h3>
           <p class="note-s" id="syncStatus"></p>
           <div id="syncSetup"><p class="note-s">Supabase 프로젝트의 <b>Project URL</b>과 <b>anon public 키</b>를 넣어요(service_role 키는 넣지 마세요). 저장소의 js/sync-config.js에 넣어 두면 모든 기기가 따로 입력하지 않아도 돼요.</p>
             <label class="field"><span>Project URL</span><input id="sbUrl" placeholder="https://xxxx.supabase.co" autocomplete="off"></label>
@@ -99,18 +108,22 @@
             <label class="note-s" style="display:block;margin-top:8px"><input type="checkbox" id="sbFamily"> 가족 기록(시간표 · 메모판 · 놀이 방)도 동기화</label>
             <p class="note-s">기록은 로그인한 본인만 읽을 수 있게 데이터베이스 규칙으로 막혀 있어요. 열 때·떠날 때·1분마다 맞추고, 다른 기기에서 바뀌면 바로 받아요. 앨범 사진은 올리지 않아요.</p></div>
         </div>
-        <div class="card-s"><h3>휴대폰에 설치</h3><p class="note-s" id="installNote"></p><button class="btn-s pri" id="installBtn" hidden>홈 화면에 설치</button><p class="note-s">설치하면 앱처럼 열리고, 한 번 연 방은 인터넷이 없어도 열려요.</p></div>
-      </div>
+      <div class="card-s" id="storeCard"><h3>저장 창구</h3><p class="note-s" id="storeInfo"></p><table style="width:100%;border-collapse:collapse"><tbody id="storeRows"></tbody></table>
+          <label class="note-s" style="display:block;margin:8px 0"><input type="checkbox" id="bkFamily" checked> 가족 기록(시간표 · 메모판 · 놀이 방) 포함 <span class="muted">— 앨범 사진은 넣지 않아요</span></label>
+          <div class="w-row"><button class="btn-s pri" id="bkDown">전체 백업 내려받기</button><button class="btn-s" id="bkShare">휴대폰·PC로 보내기</button></div>
+          <div class="w-row" style="margin-top:8px"><select id="bkMode" style="border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);padding:6px"><option value="missing">없는 방만 채우기</option><option value="replace">파일 내용으로 덮어쓰기</option></select><label class="btn-s">백업 불러오기<input type="file" id="bkFile" accept="application/json,.json" hidden></label></div>
+          <p class="note-s">PC에서 백업 → 휴대폰에서 불러오기 하면 같은 집이 열려요. 백업 파일에는 가족 기록이 들어 있을 수 있으니 나에게만 보내세요.</p></div>
+      <div class="card-s" id="installCard"><h3>휴대폰에 설치</h3><p class="note-s" id="installNote"></p><button class="btn-s pri" id="installBtn" hidden>홈 화면에 설치</button><p class="note-s">설치하면 앱처럼 열리고, 한 번 연 방은 인터넷이 없어도 열려요.</p></div>
     </div>
   </main>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="../js/common.js"></script>
-<script src="../js/store.js"></script>
-<script src="../js/lock.js"></script>
-<script src="../js/sync-config.js"></script>
-<script src="../js/sync.js"></script>
-<script src="../js/living.js"></script>
-<script src="../js/pwa.js"></script>
+<script src="../js/common.js?v=0.6.3"></script>
+<script src="../js/store.js?v=0.6.3"></script>
+<script src="../js/lock.js?v=0.6.3"></script>
+<script src="../js/sync-config.js?v=0.6.3"></script>
+<script src="../js/sync.js?v=0.6.3"></script>
+<script src="../js/living.js?v=0.6.3"></script>
+<script src="../js/pwa.js?v=0.6.3"></script>
 </body>
 </html>
