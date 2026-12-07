@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>서재 · 독서와 여행 · 온-이음</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='7' cy='16' r='5' fill='%23B5531F'/%3E%3Ccircle cx='25' cy='16' r='5' fill='%2347704F'/%3E%3Cpath d='M12 16h8' stroke='%23B5531F' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&family=JetBrains+Mono&display=swap">
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../css/room.css">
+<style>
+  #map svg{width:100%;height:auto;display:block;border-radius:14px}
+  #map .sea{fill:var(--pool-soft)}#map .land{fill:var(--oak-soft);stroke:var(--oak);stroke-width:.6;opacity:.9}
+  #map .home{fill:var(--ember)}#map .hl{font:700 12px var(--font-sans);fill:var(--ember)}
+  #map .pin{cursor:pointer}#map .pin circle{fill:var(--pool);stroke:#fff;stroke-width:2}#map .pin text{pointer-events:none;font:700 13px var(--font-sans);fill:var(--ink);paint-order:stroke;stroke:var(--paper);stroke-width:3px}
+  #map .pin.on circle{fill:var(--ember);r:8}#map .pin:focus{outline:none}#map .pin:focus circle{stroke:var(--ink)}
+  #themeChips .btn-s.on,#countryChips .btn-s.on{background:var(--ember);border-color:var(--ember);color:var(--on-accent)}
+  .tt-ph{width:100%;border-collapse:collapse;font-size:14px}.tt-ph td{padding:4px 6px;border-bottom:1px solid var(--line)}
+  #bFilters .btn-s.on{background:var(--oak);border-color:var(--oak);color:var(--on-accent)}
+  #tripList{list-style:none;padding:0;margin:0;display:grid;gap:6px}#tripList li{display:flex;gap:6px}
+</style>
+</head>
+<body class="room-page">
+<div class="w-app" id="libApp">
+  <nav class="r-rail" aria-label="방">
+    <a class="home" href="../index.html" title="집으로">온-<br>이음</a>
+    <a href="../dashboard.html">대시<br>보드</a>
+    <a href="coding.html">코딩</a>
+    <a href="writing.html">글방</a>
+    <a href="classroom.html">교실</a>
+    <a href="assess.html">평가</a>
+    <a href="escape.html">방<br>탈출</a>
+    <a href="locker.html">사물함</a>
+    <a href="portfolio.html">서재</a>
+    <a href="library.html" class="on" aria-current="page">독서<br>여행</a>
+    <a href="timetable.html">시간표</a>
+    <a href="play.html">놀이</a>
+    <a href="album.html">앨범</a>
+    <a href="attic.html">다락</a>
+    <span class="grow"></span>
+    <a href="#" data-theme-toggle title="낮/밤">낮밤</a>
+  </nav>
+  <main class="w-main">
+    <div class="w-top"><h1>서재 · 독서와 여행</h1><span class="chip-s oak">서재 · 3층</span><span class="sp"></span><a class="btn-s" href="portfolio.html">포트폴리오(잠금)</a></div>
+    <p class="w-lead">읽은 책과 감상, 모아 둔 작품, 떠나고 싶은 여행 코스를 쌓아 두는 방이에요. 기록은 이 기기에만 저장되고, 공개는 직접 확인한 뒤에만 해요.</p>
+    <div class="w-tabs" role="tablist">
+      <button class="btn-s" data-wtab="books" role="tab">독서감상</button>
+      <button class="btn-s" data-wtab="works" role="tab">작품모음</button>
+      <button class="btn-s" data-wtab="travel" role="tab">세계지도 여행</button>
+    </div>
+    <section data-wpane="books">
+      <div class="w-grid a">
+        <div>
+          <form class="card-s" id="bForm"><h3>책 기록</h3>
+            <label class="field"><span>제목</span><input id="bTitle" maxlength="120" required></label>
+            <div class="w-row"><label class="field"><span>지은이</span><input id="bAuthor" maxlength="80"></label><label class="field"><span>날짜</span><input id="bDate" type="date"></label></div>
+            <div class="w-row"><label class="field"><span>상태</span><select id="bStatus"><option value="done">다 읽음</option><option value="reading">읽는 중</option><option value="want">읽고 싶음</option></select></label>
+              <label class="field"><span>별점</span><select id="bRating"><option value="">—</option><option>5</option><option>4</option><option>3</option><option>2</option><option>1</option></select></label></div>
+            <label class="field"><span>태그 (쉼표로) · 예: 국어, 한국어, 소설</span><input id="bTags"></label>
+            <label class="field"><span>마음에 남은 문장</span><textarea id="bQuote" class="plain" style="min-height:60px"></textarea></label>
+            <label class="field"><span>감상</span><textarea id="bNote" class="plain"></textarea></label>
+            <div class="w-row"><button class="btn-s pri" id="bSubmit">기록하기</button><button type="button" class="btn-s" id="bDel" hidden>지우기</button></div>
+          </form>
+          <div class="card-s" id="bStats"></div>
+        </div>
+        <div>
+          <div class="w-row" style="margin-bottom:8px"><input id="bQ" placeholder="책·태그·감상 찾기" style="flex:1;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);padding:7px 10px">
+            <span id="bFilters" class="w-row"><button class="btn-s on" data-bf="all">전체</button><button class="btn-s" data-bf="reading">읽는 중</button><button class="btn-s" data-bf="done">다 읽음</button><button class="btn-s" data-bf="want">읽고 싶음</button></span>
+            <button class="btn-s" id="bExport">마크다운으로 내보내기</button></div>
+          <div id="bList"></div>
+        </div>
+      </div>
+    </section>
+    <section data-wpane="works" hidden>
+      <div class="w-grid a">
+        <div>
+          <form class="card-s" id="wForm"><h3>작품 카드</h3>
+            <label class="field"><span>작품 이름</span><input id="wTitle" maxlength="120" required></label>
+            <div class="w-row"><label class="field"><span>종류</span><select id="wKind"><option>수업 자료</option><option>글</option><option>디자인</option><option>그림</option><option>코딩</option><option>기타</option></select></label><label class="field"><span>날짜</span><input id="wDate" type="date"></label></div>
+            <label class="field"><span>링크 (https://…)</span><input id="wLink" type="url"></label>
+            <label class="field"><span>설명</span><textarea id="wDesc" class="plain" style="min-height:80px"></textarea></label>
+            <div class="w-row"><button class="btn-s pri" id="wSubmit">작품 카드 만들기</button><button type="button" class="btn-s" id="wDel" hidden>지우기</button></div>
+          </form>
+          <div class="card-s"><h3>공개용 페이지</h3><p class="note-s" id="wPubInfo"></p>
+            <label class="field"><span>페이지 제목</span><input id="wPageTitle" value="작품모음"></label>
+            <label class="field"><span>소개 한 줄</span><input id="wPageIntro"></label>
+            <button class="btn-s pri" id="wPublic">공개 후보로 HTML 만들기</button>
+            <p class="note-s">파일만 만들어요. 올리기(게시)는 확인한 뒤 직접 하세요.</p></div>
+        </div>
+        <div id="wList"></div>
+      </div>
+    </section>
+    <section data-wpane="travel" hidden>
+      <div class="card-s"><div id="map"><p class="note-s">지도를 불러오는 중…</p></div><div id="countryChips" class="tabs" style="margin-top:8px"></div><p class="note-s" style="margin:6px 0 0">지도 모양은 단순화했어요. 점이나 나라 이름을 누르세요.</p></div>
+      <div class="w-grid a">
+        <div>
+          <div class="card-s"><h3>여행 조건</h3>
+            <label class="field"><span>일수 <b id="tDaysOut">4일</b></span><input id="tDays" type="range" min="2" max="14" value="4"></label>
+            <div class="field"><span>좋아하는 주제 (여러 개)</span><div id="themeChips" class="tabs"></div></div></div>
+          <div class="card-s"><h3>저장한 코스</h3><ul id="tripList"></ul></div>
+        </div>
+        <div id="tripOut"></div>
+      </div>
+    </section>
+  </main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="../js/common.js"></script>
+<script src="../js/library.js"></script>
+</body>
+</html>
