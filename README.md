@@ -99,3 +99,12 @@ node scripts/build-search-index.mjs   # data/standards/search.json
 연결 방법은 [mcp/README.md](mcp/README.md)를 보세요.
 
 데이터 출처와 원칙은 [NOTICE.md](NOTICE.md)를 보세요. 설계는 「개인 AI 워크스페이스 구축 가이드」(2026)의 10단계 구조를 따릅니다.
+
+## PC ↔ 휴대폰 동기화 (Supabase)
+
+- 표 만들기: `supabase/schema.sql`을 Supabase SQL Editor에서 실행 (방마다 한 줄, 본인 기록만 읽고 쓰는 RLS).
+- 연결: `js/sync-config.js`에 Project URL과 **anon public 키**만 둔다. service_role 키는 절대 넣지 않는다.
+- 로그인: 거실 → "PC ↔ 휴대폰 동기화"에서 이메일 로그인 링크. 같은 이메일로 로그인한 기기끼리 같은 기록을 쓴다.
+- 맞추는 규칙: 한쪽만 바뀌었으면 그쪽을 따르고, 둘 다 바뀌었으면 이 기기 것을 올리고 다른 쪽은 `onieum-sync-conflicts`에 보관.
+- 앨범 사진·잠금 키는 올리지 않는다. 가족 방(거실·시간표·놀이)은 거실에서 끌 수 있다.
+- supabase-js 2.120.0 UMD는 `js/vendor/`에 함께 둔다(MIT).
