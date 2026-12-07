@@ -9,9 +9,9 @@
 <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='7' cy='16' r='5' fill='%23B5531F'/%3E%3Ccircle cx='25' cy='16' r='5' fill='%2347704F'/%3E%3Cpath d='M12 16h8' stroke='%23B5531F' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&family=JetBrains+Mono&display=swap">
-<link rel="stylesheet" href="../styles.css">
-<link rel="stylesheet" href="../css/room.css">
-<link rel="stylesheet" href="../css/lock.css">
+<link rel="stylesheet" href="../styles.css?v=0.6.3">
+<link rel="stylesheet" href="../css/room.css?v=0.6.3">
+<link rel="stylesheet" href="../css/lock.css?v=0.6.3">
 <meta name="robots" content="noindex">
 <style>
   .tt-sheet{background:#fff;color:#222;padding:18px 18px 22px;border-radius:12px;border:1px solid var(--line);font-family:"Noto Sans KR",sans-serif}
@@ -19,7 +19,7 @@
   .tt-title .s{color:#555}
   .tt-start{text-align:right;font:700 15px "Noto Sans KR",sans-serif;color:#444;margin:0 0 6px}
   .tt-grid{width:100%;border-collapse:collapse;table-layout:fixed;border:8px solid var(--tt);font-size:13px;background:#fff}
-  .tt-grid col.c-time{width:110px}.tt-grid col.c-we{width:64px}
+  .tt-grid col.c-time{width:128px}.tt-grid col.c-we{width:64px}
   .tt-grid th,.tt-grid td{border:1px solid #444;text-align:center;vertical-align:middle;padding:2px 3px;line-height:1.35}
   .tt-grid thead th{background:var(--tth);font-weight:700;height:24px}
   .tt-grid tbody th{font-weight:500;background:#fff;white-space:nowrap}
@@ -86,7 +86,7 @@
     <div class="w-top"><h1>가족 시간표</h1><span class="chip-s garden">가족방 · 1층</span><span class="sp"></span><a class="btn-s" href="play.html">관심사 놀이 방</a><a class="btn-s" href="album.html">가족 앨범북</a></div>
     <p class="w-lead">아이마다 주간 시간표를 만들고, 칸을 눌러 바로 고치고, 인쇄하거나 그림으로 내려받아요. <b>이름과 일정은 이 기기 브라우저에만 저장돼요</b>(서버·저장소로 보내지 않음). 다른 기기로 옮길 때는 백업 파일을 쓰세요.</p>
     <div class="w-row no-print" style="margin-bottom:10px"><div id="ttTabs" class="w-row"></div><span style="flex:1"></span>
-      <select id="sTpl" aria-label="새 시간표 틀" style="border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);padding:6px"><option value="low">1~4학년 틀</option><option value="high">5~6학년 틀</option><option value="blank">빈 틀(방과 후만)</option></select>
+      <select id="sTpl" aria-label="새 시간표 틀" style="border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);padding:6px"><option value="low">1~4학년 틀</option><option value="high">5~6학년 틀</option><option value="mid">중학생 틀(45분·7교시)</option><option value="blank">빈 틀(방과 후만)</option></select>
       <button class="btn-s pri" id="ttNew">새 시간표</button><button class="btn-s" id="ttDup">복제</button><button class="btn-s" id="ttDel">지우기</button></div>
     <p class="note-s no-print" id="ttSampleNote" hidden>지금 보이는 것은 <b>예시(가상) 시간표</b>예요. "새 시간표"를 누르면 예시는 사라지고 우리 아이 시간표를 만들 수 있어요.</p>
     <div class="w-grid a">
@@ -122,12 +122,12 @@
 </div>
 <div id="printArea" aria-hidden="true"></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="../js/common.js"></script>
-<script src="../js/lock.js"></script>
-<script src="../js/timetable.js"></script>
-<script src="../js/sync-config.js"></script>
-<script src="../js/store.js"></script>
-<script src="../js/sync.js"></script>
-<script src="../js/pwa.js"></script>
+<script src="../js/common.js?v=0.6.3"></script>
+<script src="../js/lock.js?v=0.6.3"></script>
+<script src="../js/timetable.js?v=0.6.3"></script>
+<script src="../js/sync-config.js?v=0.6.3"></script>
+<script src="../js/store.js?v=0.6.3"></script>
+<script src="../js/sync.js?v=0.6.3"></script>
+<script src="../js/pwa.js?v=0.6.3"></script>
 </body>
 </html>

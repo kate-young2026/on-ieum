@@ -12,6 +12,8 @@
   var TEMPLATES = {
     low: { name: '1~4학년 (40분 수업)', rows: [['8시25분등교', 'band'], ['9시~9:40', 'school'], ['9:50~10:30', 'school'], ['10:40~11:20', 'school'], ['11:30~12:10', 'school'], ['점심시간', 'lunch'], ['13:10~13:50', 'school'], ['14:10~14:50', 'free'], ['15시', 'free'], ['16시', 'free'], ['17시', 'free'], ['18시', 'free'], ['19시', 'free']] },
     high: { name: '5~6학년 (블록 수업)', rows: [['8시25분등교', 'band'], ['9시~10:10', 'school'], ['10:20~11:00', 'school'], ['11:10~11:50', 'school'], ['12시~12:40', 'school'], ['점심시간', 'lunch'], ['13:10~13:50', 'school'], ['14:10~14:50', 'school'], ['15시', 'free'], ['16시', 'free'], ['17시', 'free'], ['18시', 'free'], ['19시', 'free'], ['20시', 'free']] },
+    // 중학교: 45분 수업 · 쉬는 시간 10분 · 7교시 + 학원 시간(학교마다 다르니 '시간 칸 고치기'로 맞추기)
+    mid: { name: '중학생 (45분 수업 · 7교시)', rows: [['8시30분등교·조회', 'band'], ['1교시 9:00~9:45', 'school'], ['2교시 9:55~10:40', 'school'], ['3교시 10:50~11:35', 'school'], ['4교시 11:45~12:30', 'school'], ['점심시간', 'lunch'], ['5교시 13:20~14:05', 'school'], ['6교시 14:15~15:00', 'school'], ['7교시 15:10~15:55', 'school'], ['16시', 'free'], ['17시', 'free'], ['18시', 'free'], ['19시', 'free'], ['20시', 'free'], ['21시', 'free'], ['22시', 'free']] },
     blank: { name: '빈 틀 (15시~20시)', rows: [['15시', 'free'], ['16시', 'free'], ['17시', 'free'], ['18시', 'free'], ['19시', 'free'], ['20시', 'free']] }
   };
   var MARK = { band: '#', school: '*', lunch: '!', free: '' };
@@ -94,8 +96,19 @@
     addEntries(t, { days: ['수'], row: 11, span: 2, time: '18시', title: '수학 학습지', place: '', ink: 'blue' });
     return t;
   }
+  // 중학생 예시(가상의 학생) — 실제 가족 이름·일정은 저장소에 넣지 않는다
+  function sampleMid() {
+    var t = newTable({ grade: '중1', name: '예시 학생', start: '2026.12월부터', theme: 'blue', template: 'mid' });
+    addEntries(t, { days: ['수'], row: 8, span: 1, title: '동아리', place: '7교시(예시)', bg: 'sky' });
+    addEntries(t, { days: ['월', '수', '금'], row: 10, span: 2, time: '17:00~18:50', title: '수학 학원', place: '(예시)', ink: 'blue' });
+    addEntries(t, { days: ['화', '목'], row: 10, span: 2, time: '17:00~18:50', title: '영어 학원', place: '(예시)', ink: 'red' });
+    addEntries(t, { days: ['화', '목'], row: 9, span: 1, title: '운동', place: '줄넘기·농구', ink: 'green' });
+    addEntries(t, { days: ['월', '화', '수', '목', '금'], row: 13, span: 2, title: '숙제·복습', place: '', bg: 'yellow' });
+    addEntries(t, { days: ['토/일'], row: 9, span: 2, title: '독서', place: '도서관' });
+    return t;
+  }
 
-  var API = { DAYS: DAYS, THEMES: THEMES, INK: INK, BG: BG, TEMPLATES: TEMPLATES, newTable: newTable, days: days, title: title, rowsToText: rowsToText, textToRows: textToRows, remapRows: remapRows, occupancy: occupancy, overlaps: overlaps, addEntries: addEntries, updateEntry: updateEntry, freeSlots: freeSlots, entryLines: entryLines, sample: sample };
+  var API = { DAYS: DAYS, THEMES: THEMES, INK: INK, BG: BG, TEMPLATES: TEMPLATES, newTable: newTable, days: days, title: title, rowsToText: rowsToText, textToRows: textToRows, remapRows: remapRows, occupancy: occupancy, overlaps: overlaps, addEntries: addEntries, updateEntry: updateEntry, freeSlots: freeSlots, entryLines: entryLines, sample: sample, sampleMid: sampleMid };
   if (typeof module !== 'undefined' && module.exports) { module.exports = API; return; }
   root.OnTimetable = API;
   if (typeof document === 'undefined' || !document.getElementById('ttApp')) return;
@@ -104,7 +117,7 @@
   var $ = function (id) { return document.getElementById(id); };
   var KEY = 'onieum-timetable';
   var S = (function () { try { return JSON.parse(localStorage.getItem(KEY)) || null; } catch (e) { return null; } })();
-  if (!S || !S.tables || !S.tables.length) S = { tables: [sample()], cur: 0, isSample: true };
+  if (!S || !S.tables || !S.tables.length) S = { tables: [sample(), sampleMid()], cur: 0, isSample: true };
   function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { toast('저장 공간이 부족해요'); } }
   function toast(m) { var t = $('toast'); t.textContent = m; t.classList.add('show'); setTimeout(function () { t.classList.remove('show'); }, 2000); }
   function T() { return S.tables[S.cur] || S.tables[0]; }
@@ -141,7 +154,7 @@
   function drawPNG(t, scale) {
     scale = scale || 2;
     var th = THEMES[t.theme] || THEMES.green, ds = days(t), occ = occupancy(t);
-    var W = 900, pad = 26, frame = 8, timeW = 110, weW = ds.length > 5 ? 70 : 0, dayW = (W - pad * 2 - frame * 2 - timeW - weW) / 5, headH = 26;
+    var W = 900, pad = 26, frame = 8, timeW = 128, weW = ds.length > 5 ? 70 : 0, dayW = (W - pad * 2 - frame * 2 - timeW - weW) / 5, headH = 26;
     var rowH = t.rows.map(function (r) { return r.kind === 'free' ? 44 : 22; });
     var font = '"Noto Sans KR", "Malgun Gothic", sans-serif', c = document.createElement('canvas'), ctx = c.getContext('2d');
     // 일정 글이 들어가도록 행 높이 늘리기
@@ -234,7 +247,7 @@
   $('ttDup').addEventListener('click', function () { var c = JSON.parse(JSON.stringify(T())); c.id = 't' + Date.now(); c.name += ' (복사)'; S.tables.push(c); S.cur = S.tables.length - 1; touched(); all(); });
   $('ttDel').addEventListener('click', function () {
     if (!window.confirm('"' + title(T()) + '"을(를) 지울까요? 되돌릴 수 없어요.')) return;
-    S.tables.splice(S.cur, 1); if (!S.tables.length) { S.tables = [sample()]; S.isSample = true; } S.cur = 0; editIdx = -1; save(); all();
+    S.tables.splice(S.cur, 1); if (!S.tables.length) { S.tables = [sample(), sampleMid()]; S.isSample = true; } S.cur = 0; editIdx = -1; save(); all();
   });
   ['sGrade', 'sName', 'sStart'].forEach(function (id) { $(id).addEventListener('input', function () { var t = T(); t.grade = $('sGrade').value; t.name = $('sName').value; t.start = $('sStart').value; touched(); renderSheet(); }); });
   $('sTheme').addEventListener('change', function () { T().theme = this.value; touched(); renderSheet(); });
