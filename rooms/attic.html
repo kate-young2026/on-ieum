@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>다락과 앞마당 · 온-이음</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='7' cy='16' r='5' fill='%23B5531F'/%3E%3Ccircle cx='25' cy='16' r='5' fill='%2347704F'/%3E%3Cpath d='M12 16h8' stroke='%23B5531F' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&family=JetBrains+Mono&display=swap">
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../css/room.css">
+<style>
+  #ring{--p:0;width:220px;height:220px;border-radius:50%;margin:8px auto;display:grid;place-items:center;background:conic-gradient(var(--pool) calc(var(--p)*1%),var(--pool-soft) 0)}
+  #ring>div{width:180px;height:180px;border-radius:50%;background:var(--paper-raised);display:grid;place-items:center;text-align:center}
+  #clock{font:700 48px/1 var(--font-mono)}
+  .kpi-mini{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 14px;min-width:90px}.kpi-mini b{display:block;font:700 26px var(--font-display)}.kpi-mini span{font-size:12px;color:var(--ink-muted)}
+  .mini-form{display:flex;gap:6px;margin:6px 0}.mini-form input{flex:1;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);padding:7px 10px}
+  #wkDiaries{margin:0;padding-left:18px;font-size:14px;line-height:1.7}
+</style>
+</head>
+<body class="room-page">
+<div class="w-app" id="atticApp">
+  <nav class="r-rail" aria-label="방">
+    <a class="home" href="../index.html" title="집으로">온-<br>이음</a>
+    <a href="../dashboard.html">대시<br>보드</a>
+    <a href="coding.html">코딩</a>
+    <a href="writing.html">글방</a>
+    <a href="classroom.html">교실</a>
+    <a href="assess.html">평가</a>
+    <a href="escape.html">방<br>탈출</a>
+    <a href="locker.html">사물함</a>
+    <a href="portfolio.html">서재</a>
+    <a href="library.html">독서<br>여행</a>
+    <a href="timetable.html">시간표</a>
+    <a href="play.html">놀이</a>
+    <a href="album.html">앨범</a>
+    <a href="attic.html" class="on" aria-current="page">다락</a>
+    <span class="grow"></span>
+    <a href="#" data-theme-toggle title="낮/밤">낮밤</a>
+  </nav>
+  <main class="w-main">
+    <div class="w-top"><h1>다락과 앞마당</h1><span class="chip-s pool">3층 · 앞마당</span><span class="sp"></span><a class="btn-s" href="../dashboard.html">대시보드</a></div>
+    <p class="w-lead">집중이 필요할 때 루프탑에서 25분, 하루를 닫을 때 캠핑 데크에서 회고, 한 주를 닫을 때 앞마당에서 돌아보기. 기록은 이 기기에만 저장돼요.</p>
+    <div class="w-tabs" role="tablist">
+      <button class="btn-s" data-wtab="pool" role="tab">루프탑 · 집중 타이머</button>
+      <button class="btn-s" data-wtab="deck" role="tab">캠핑 데크 · 저녁 회고</button>
+      <button class="btn-s" data-wtab="yard" role="tab">앞마당 · 주간 회고</button>
+    </div>
+    <section data-wpane="pool">
+      <div class="w-grid">
+        <div class="card-s" style="text-align:center"><div id="ring"><div><div><span class="note-s" id="mode">집중</span><div id="clock">25:00</div></div></div></div>
+          <div class="w-row" style="justify-content:center"><button class="btn-s pri" id="startBtn">시작</button><button class="btn-s" id="resetBtn">처음으로</button></div>
+          <div class="w-row" style="justify-content:center;margin-top:8px"><label class="note-s">집중 <select id="lenSel"><option>15</option><option>25</option><option>45</option><option>50</option></select>분</label><label class="note-s">쉼 <select id="restSel"><option>5</option><option>10</option><option>15</option></select>분</label></div>
+          <p class="note-s" id="focusToday"></p></div>
+        <div class="card-s"><h3>오늘 한 가지</h3><label class="field"><span>지금 이 일 하나만</span><input id="oneThing" placeholder="예: 학습지 초안 2건 검토"></label><p class="note-s">끝나면 종소리가 한 번 울려요. 알림은 타이머가 끝날 때까지 잠시 모아 두세요.</p></div>
+      </div>
+    </section>
+    <section data-wpane="deck" hidden>
+      <p id="dayStat"></p>
+      <div class="w-grid">
+        <div class="card-s"><h3>오늘의 성과</h3><form class="mini-form" id="doneForm"><input id="doneIn" placeholder="마친 일"><button class="btn-s pri">더하기</button></form><ul class="mini-list" id="doneList"></ul></div>
+        <div class="card-s"><h3>못 한 일</h3><form class="mini-form" id="todoForm"><input id="todoIn" placeholder="남은 일"><button class="btn-s">더하기</button></form><ul class="mini-list" id="todoList"></ul><button class="btn-s" id="carryBtn" style="margin-top:8px">남은 일을 내일로 미루기</button></div>
+      </div>
+      <div class="card-s"><h3>한 줄 일기</h3><label class="field"><textarea id="diary" class="plain" style="min-height:70px" placeholder="오늘을 한 줄로"></textarea></label></div>
+    </section>
+    <section data-wpane="yard" hidden>
+      <div class="w-row" style="margin-bottom:8px"><button class="btn-s" id="wkPrev">← 지난주</button><b id="wkRange"></b><button class="btn-s" id="wkNextBtn">다음 주 →</button><span style="flex:1"></span><button class="btn-s" id="wkExport">마크다운으로 내보내기</button></div>
+      <div class="w-row" id="wkStats" style="margin-bottom:12px"></div>
+      <div class="w-grid">
+        <div class="card-s"><h3>이번 주 한 줄 일기</h3><ul id="wkDiaries"></ul></div>
+        <div class="card-s"><label class="field"><span>잘한 것</span><textarea id="wkGood" class="plain" style="min-height:70px"></textarea></label><label class="field"><span>아쉬운 것</span><textarea id="wkBad" class="plain" style="min-height:70px"></textarea></label><label class="field"><span>다음 주 한 가지</span><input id="wkNext"></label></div>
+      </div>
+    </section>
+  </main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="../js/common.js"></script>
+<script src="../js/attic.js"></script>
+</body>
+</html>
