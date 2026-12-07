@@ -1,0 +1,22 @@
+{
+  "name": "온-이음 · 개인 AI 워크스페이스",
+  "short_name": "온-이음",
+  "description": "뉴스·수업·일·서재·가족이 함께 사는 3층 집. PC와 휴대폰에서 같은 집이 열려요.",
+  "lang": "ko",
+  "start_url": "./index.html?source=app",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FAF6EE",
+  "theme_color": "#B5531F",
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "거실 · 오늘", "short_name": "거실", "url": "./rooms/living.html" },
+    { "name": "가족 시간표", "short_name": "시간표", "url": "./rooms/timetable.html" },
+    { "name": "뉴스 듣기", "short_name": "뉴스", "url": "./listen.html" },
+    { "name": "집중 타이머", "short_name": "집중", "url": "./rooms/attic.html#pool" }
+  ]
+}

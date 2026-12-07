@@ -41,10 +41,11 @@ ok(bp[0].kind === 'cover' && bp[0].photo.id === 'b' && bp[1].kind === 'intro' &&
 ok(A.dateRange([byId.b, byId.a]) === '2022.01.01 – 2022.02.01', '날짜 범위');
 ok(A.TYPES.some((t) => t.name === '성장앨범') && A.TYPES.some((t) => t.name === '가족앨범'), '앨범 종류');
 
-// 공개 저장소에 가족 사진을 올리지 않음: 그림 파일은 서재 포트폴리오(assets/portfolio)에만
+// 공개 저장소에 가족 사진을 올리지 않음: 그림 파일은 서재 포트폴리오(assets/portfolio)와 앱 아이콘(assets/icons, 코드로 그린 작은 그림)에만
 const imgs = [];
 (function walk(d) { for (const e of fs.readdirSync(d, { withFileTypes: true })) { if (e.name === '.git' || e.name === 'node_modules') continue; const p = path.join(d, e.name); if (e.isDirectory()) walk(p); else if (/\.(jpe?g|png|heic|webp|gif)$/i.test(e.name)) imgs.push(p.split(path.sep).join('/')); } })('.');
-ok(imgs.every((p) => p.startsWith('assets/portfolio/')), '사진 파일은 assets/portfolio 밖에 없음: ' + imgs.filter((p) => !p.startsWith('assets/portfolio/')).join(', '));
+const allowed = (p) => p.startsWith('assets/portfolio/') || (/^assets\/icons\/(icon-\d+|maskable-\d+|apple-touch-icon)\.png$/.test(p) && fs.statSync(p).size < 30000);
+ok(imgs.every(allowed), '사진 파일은 assets/portfolio · 앱 아이콘 밖에 없음: ' + imgs.filter((p) => !allowed(p)).join(', '));
 ok(!/^\d{8}_\d{6}/m.test(fs.readdirSync('.', { recursive: true }).map(String).filter((p) => !p.startsWith('.git')).map((p) => path.basename(p)).join('\n')), '폰 사진 이름의 파일이 없음');
 const html = fs.readFileSync('rooms/album.html', 'utf8');
 ok(/id="gate"/.test(html) && /<div class="r-app" id="albumApp" hidden>/.test(html), '잠금 화면이 먼저, 앨범은 숨김');
