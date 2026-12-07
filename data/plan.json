@@ -1,6 +1,6 @@
 {
-  "version": "v0.4",
-  "updated": "2026-11-27",
+  "version": "v0.6",
+  "updated": "2026-12-07",
   "note": "온-이음의 판본·방·로드맵은 이 파일 하나에서 읽습니다(메인 index.html과 기획 대시보드 dashboard.html).",
   "house": {
     "metaphor": "3층 집 · 아이소메트릭 단면도",
@@ -56,7 +56,7 @@
         "id": "living",
         "name": "거실 · 응접실",
         "floor": "1층",
-        "sub": "수납장으로 방 호출"
+        "sub": "오늘 화면 · 승인함 · 수납장"
       },
       {
         "id": "jf",
@@ -162,7 +162,9 @@
         },
         {
           "name": "서논술형 평가 · 2028 수능 작전 보드",
-          "status": "plan"
+          "status": "done",
+          "link": "rooms/assess.html",
+          "note": "성취기준 → 문항·채점기준표·예시답안 [초안] · 2027.11.18 D-day · 갈래별 성취기준 점검"
         },
         {
           "name": "방탈출 (국어·수학 예시 방, 학생용 링크)",
@@ -202,7 +204,9 @@
         },
         {
           "name": "보고서 영문 변환 · 설명글 요약",
-          "status": "plan"
+          "status": "done",
+          "link": "rooms/writing.html",
+          "note": "용어집 고정 번역 지시문 → AI 번역 → 용어·숫자 검수 · 1문장/3문장/100자 추출 요약"
         }
       ],
       "rooms": [
@@ -223,11 +227,21 @@
         },
         {
           "name": "독서감상 · 작품모음",
-          "status": "plan"
+          "status": "done",
+          "link": "rooms/library.html#books",
+          "note": "책 기록·별점·월별 그래프 · 작품 카드 → 공개 후보 HTML(게시는 직접)"
         },
         {
           "name": "세계지도 여행 코스",
-          "status": "plan"
+          "status": "done",
+          "link": "rooms/library.html#travel",
+          "note": "10개 나라 · 주제·일수 → 코스, 회화 10문장, 예산 제안(예약은 직접)"
+        },
+        {
+          "name": "집중 타이머 · 저녁 회고 · 주간 회고",
+          "status": "done",
+          "note": "루프탑 수영장 · 캠핑 데크 · 앞마당",
+          "link": "rooms/attic.html"
         }
       ],
       "rooms": [
@@ -243,18 +257,28 @@
       "tone": "garden",
       "features": [
         {
+          "name": "거실 오늘 화면 · 승인함 · 가족 메모판 · 수납장",
+          "status": "done",
+          "note": "꼭 할 일 3개 · 아침 브리핑 · 오늘 시간표(잠금 연 창에서만) · 서랍을 당기면 방 목록",
+          "link": "rooms/living.html"
+        },
+        {
           "name": "시간표 생성",
-          "status": "plan"
+          "status": "done",
+          "link": "rooms/timetable.html",
+          "note": "비밀번호 잠금 · 입력 폼 → 고칠 수 있는 주간 표 · 인쇄·PNG · 모두 비는 시간 · 일정은 이 기기에만"
         },
         {
           "name": "가족앨범북",
           "status": "done",
-          "note": "비밀번호 잠금 · 사진은 이 기기 브라우저에만"
+          "note": "비밀번호 잠금 · 사진은 이 기기 브라우저에만",
+          "link": "rooms/album.html"
         },
         {
           "name": "관심사 놀이 방",
-          "status": "plan",
-          "note": "공개 저장소에는 예시 데이터만"
+          "status": "done",
+          "note": "예시 3방: 공룡 크기 비교 · 달 모양 기록장·별자리 · 동물 카드 덧셈",
+          "link": "rooms/play.html"
         }
       ],
       "rooms": [
@@ -262,6 +286,42 @@
         "jf",
         "yard"
       ]
+    },
+    {
+      "id": "home",
+      "name": "집 전체 · 휴대폰",
+      "floor": "모든 층",
+      "tone": "ember",
+      "features": [
+        {
+          "name": "저장 창구: 모든 방 기록 한곳 보기 · 전체 백업/복원",
+          "status": "done",
+          "note": "앨범 사진·비밀번호는 빼고, 가족 기록은 고를 수 있음",
+          "link": "rooms/living.html"
+        },
+        {
+          "name": "휴대폰 홈 화면 설치(PWA) · 오프라인",
+          "status": "done",
+          "note": "manifest + 서비스 워커 · 바로가기(거실·시간표·뉴스·집중)"
+        },
+        {
+          "name": "휴대폰 집 화면: 크게 보기 · 수납장 거실 버튼",
+          "status": "done",
+          "link": "index.html#house"
+        },
+        {
+          "name": "기기끼리 백업 파일 보내기(공유 시트)",
+          "status": "done",
+          "link": "rooms/living.html"
+        },
+        {
+          "name": "PC ↔ 휴대폰 실시간 동기화(Supabase)",
+          "status": "doing",
+          "note": "이메일 로그인 링크 · 본인 기록만(RLS) · 앨범·잠금 제외 — 두 기기 실제 로그인 확인 남음",
+          "link": "rooms/living.html"
+        }
+      ],
+      "rooms": []
     }
   ],
   "roadmap": [
@@ -281,10 +341,20 @@
       "status": "done"
     },
     {
+      "week": "v0.5",
+      "title": "평가실 · 글방 · 서재 독서·여행 · 가족 시간표·놀이 방 · 다락",
+      "status": "done"
+    },
+    {
+      "week": "v0.6",
+      "title": "거실·수납장 · 저장 창구 · 휴대폰 설치(PWA)",
+      "status": "done"
+    },
+    {
       "week": "1주",
       "title": "거실과 수납장이 열린다",
-      "detail": "앱 뼈대(Next.js) · 저장 창구 · 오늘 화면",
-      "status": "plan"
+      "detail": "저장 창구 · 오늘 화면 · 승인함 · 수납장 (정적 사이트로, Next.js 없이)",
+      "status": "done"
     },
     {
       "week": "2주",
@@ -301,13 +371,16 @@
     {
       "week": "4주",
       "title": "휴대폰에서도 같은 집",
-      "detail": "상시 서버 · Supabase 실시간 · 배포",
-      "status": "plan"
+      "detail": "앱 설치 · 오프라인 · 백업으로 옮기기 완료 · Supabase 동기화 연결(두 기기 로그인 확인 중)",
+      "status": "doing"
     }
   ],
   "checks": [
     "포트폴리오: PC 연결 + CMS 직접 로그인 시점",
-    "성취기준 원문 일부(초등 통합교과 등) 추출 상태 NCIC 원문과 대조"
+    "성취기준 원문 일부(초등 통합교과 등) 추출 상태 NCIC 원문과 대조",
+    "2028 수능 3·6·9월 모의고사 날짜는 예상값 — 공고되면 평가실 작전 보드에서 고치기",
+    "시간표·독서·회고 기록은 그 기기 브라우저에만 — 기기를 바꾸면 백업 파일로 옮기기",
+    "동기화: PC와 휴대폰에서 같은 이메일로 로그인해 기록이 맞는지 확인하기"
   ],
   "rules": [
     "보내기·삭제·게시는 승인 후에만",
@@ -315,6 +388,7 @@
     "KDI CSS·수능 지문 전문·사내 CMS 자료는 공개 저장소에 올리지 않음",
     "비밀값은 .env.local과 호스팅 환경변수에만",
     "공개 저장소의 가족 정보는 예시 데이터만",
-    "알림 주제·토큰은 GitHub 비밀값에만"
+    "알림 주제·토큰은 GitHub 비밀값에만",
+    "아이 시간표의 실제 이름·일정은 그 기기 브라우저에만(저장소에는 예시만)"
   ]
 }

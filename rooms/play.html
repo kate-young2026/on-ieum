@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>관심사 놀이 방 · 온-이음</title>
+<link rel="manifest" href="../manifest.webmanifest">
+<meta name="theme-color" content="#B5531F">
+<link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='7' cy='16' r='5' fill='%23B5531F'/%3E%3Ccircle cx='25' cy='16' r='5' fill='%2347704F'/%3E%3Cpath d='M12 16h8' stroke='%23B5531F' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&family=JetBrains+Mono&display=swap">
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../css/room.css">
+<style>
+  #dex{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+  #moonToday{display:flex;gap:12px;align-items:center}
+  #moonPick{display:flex;flex-wrap:wrap;gap:4px}#moonPick .btn-s{padding:4px 6px;text-align:center;line-height:1.1}
+  #starCv{width:100%;max-width:520px;aspect-ratio:13/8;border-radius:12px;cursor:crosshair;display:block}
+  #cardPair{display:flex;gap:10px;flex-wrap:wrap}
+  .room-h{display:flex;align-items:baseline;gap:8px}.room-h small{color:var(--ink-muted)}
+</style>
+</head>
+<body class="room-page">
+<div class="w-app" id="playApp">
+  <nav class="r-rail" aria-label="방">
+    <a class="home" href="../index.html" title="집으로">온-<br>이음</a>
+    <a href="../dashboard.html">대시<br>보드</a>
+    <a href="living.html">거실</a>
+    <a href="coding.html">코딩</a>
+    <a href="writing.html">글방</a>
+    <a href="classroom.html">교실</a>
+    <a href="assess.html">평가</a>
+    <a href="escape.html">방<br>탈출</a>
+    <a href="locker.html">사물함</a>
+    <a href="portfolio.html">서재</a>
+    <a href="library.html">독서<br>여행</a>
+    <a href="timetable.html">시간표</a>
+    <a href="play.html" class="on" aria-current="page">놀이</a>
+    <a href="album.html">앨범</a>
+    <a href="attic.html">다락</a>
+    <span class="grow"></span>
+    <a href="#" data-theme-toggle title="낮/밤">낮밤</a>
+  </nav>
+  <main class="w-main">
+    <div class="w-top"><h1>관심사 놀이 방</h1><span class="chip-s garden">가족방 · 1층</span><span class="sp"></span><a class="btn-s" href="timetable.html">가족 시간표</a><button class="btn-s" id="playReset">기록 모두 지우기</button></div>
+    <p class="w-lead">관심사로 수학·과학을 노는 방이에요. 방 이름과 미션은 모두 <b>예시</b>이고, 이름·사진은 받지 않아요. 모은 카드와 기록은 이 기기에만 남아요.</p>
+    <div class="w-tabs" role="tablist">
+      <button class="btn-s" data-wtab="dino" role="tab">A · 공룡 탐험대</button>
+      <button class="btn-s" data-wtab="space" role="tab">B · 우주 관측소</button>
+      <button class="btn-s" data-wtab="cards" role="tab">C · 동물 카드</button>
+    </div>
+    <section data-wpane="dino">
+      <div class="w-grid">
+        <div class="card-s"><h3 class="room-h">공룡 크기 비교 <small>수학 · 길이와 뺄셈·나눗셈</small></h3>
+          <div id="dinoBars"></div><p id="dinoQ" style="font-size:16px;line-height:1.6"></p>
+          <form id="dinoForm" class="w-row"><input id="dinoA" type="number" inputmode="numeric" aria-label="답" style="width:110px;border:1px solid var(--line);border-radius:10px;padding:8px;background:var(--paper);color:var(--ink)"><button class="btn-s pri">확인</button><button type="button" class="btn-s" id="dinoNext">다른 문제</button></form>
+          <p class="note-s">몸길이는 어림값이에요. 맞히면 처음 보는 공룡이 도감에 들어가요.</p></div>
+        <div class="card-s"><h3 class="room-h">나만의 도감 <small id="dexInfo"></small></h3><div id="dex"></div></div>
+      </div>
+    </section>
+    <section data-wpane="space" hidden>
+      <div class="w-grid">
+        <div class="card-s"><h3 class="room-h">달 모양 기록장 <small>과학 · 달의 위상</small></h3><div id="moonToday"></div>
+          <p class="note-s" style="margin:10px 0 4px">오늘 밤 본 달 모양을 누르세요.</p><div id="moonPick"></div>
+          <ul class="mini-list" id="moonLog" style="margin-top:10px"></ul></div>
+        <div class="card-s"><h3 class="room-h">별자리 그리기 <small>점을 찍으면 차례로 이어져요</small></h3><canvas id="starCv" width="520" height="320"></canvas>
+          <div class="w-row" style="margin-top:8px"><button class="btn-s" id="starBreak">새 줄 시작</button><button class="btn-s" id="starUndo">한 점 지우기</button><button class="btn-s" id="starClear">모두 지우기</button><button class="btn-s pri" id="starSave">그림 저장</button></div></div>
+      </div>
+    </section>
+    <section data-wpane="cards" hidden>
+      <div class="w-grid">
+        <div class="card-s"><h3 class="room-h">카드로 덧셈 놀이 <small>수학 · 한 자리 덧셈</small></h3><div id="cardPair"></div><p id="cardQ" style="font-size:16px;line-height:1.6"></p>
+          <form id="cardForm" class="w-row"><input id="cardA" type="number" inputmode="numeric" aria-label="답" style="width:110px;border:1px solid var(--line);border-radius:10px;padding:8px;background:var(--paper);color:var(--ink)"><button class="btn-s pri">확인</button><button type="button" class="btn-s" id="cardNext">다른 카드</button></form></div>
+        <div class="card-s"><h3 class="room-h">카드북 <small id="bookInfo"></small></h3><p class="note-s">카드 5장을 모으면 카드북 한 쪽이 열려요.</p><div id="book"></div></div>
+      </div>
+    </section>
+  </main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="../js/common.js"></script>
+<script src="../js/play.js"></script>
+<script src="../js/sync-config.js"></script>
+<script src="../js/store.js"></script>
+<script src="../js/sync.js"></script>
+<script src="../js/pwa.js"></script>
+</body>
+</html>

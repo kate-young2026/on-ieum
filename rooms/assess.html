@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>평가실 · 온-이음</title>
+<link rel="manifest" href="../manifest.webmanifest">
+<meta name="theme-color" content="#B5531F">
+<link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='7' cy='16' r='5' fill='%23B5531F'/%3E%3Ccircle cx='25' cy='16' r='5' fill='%2347704F'/%3E%3Cpath d='M12 16h8' stroke='%23B5531F' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&family=JetBrains+Mono&display=swap">
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../css/room.css">
+<style>
+  #stdList{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:6px;max-height:420px;overflow:auto}
+  #draftList li{display:flex;gap:6px}
+  #draftList{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+  #picked{font-size:13px;line-height:1.6;min-height:20px}
+  #msList li input{flex:none}
+</style>
+</head>
+<body class="room-page">
+<div class="w-app" id="assessApp">
+  <nav class="r-rail" aria-label="방">
+    <a class="home" href="../index.html" title="집으로">온-<br>이음</a>
+    <a href="../dashboard.html">대시<br>보드</a>
+    <a href="living.html">거실</a>
+    <a href="coding.html">코딩</a>
+    <a href="writing.html">글방</a>
+    <a href="classroom.html">교실</a>
+    <a href="assess.html" class="on" aria-current="page">평가</a>
+    <a href="escape.html">방<br>탈출</a>
+    <a href="locker.html">사물함</a>
+    <a href="portfolio.html">서재</a>
+    <a href="library.html">독서<br>여행</a>
+    <a href="timetable.html">시간표</a>
+    <a href="play.html">놀이</a>
+    <a href="album.html">앨범</a>
+    <a href="attic.html">다락</a>
+    <span class="grow"></span>
+    <a href="#" data-theme-toggle title="낮/밤">낮밤</a>
+  </nav>
+  <main class="w-main">
+    <div class="w-top"><h1>평가실</h1><span class="chip-s lock">교실 · 2층</span><span class="sp"></span><a class="btn-s" href="classroom.html">교실로</a><a class="btn-s" href="locker.html">수능 사물함</a></div>
+    <p class="w-lead">성취기준 하나로 서논술형 문항과 채점 기준표를 만들고, 2028 수능 국어까지 갈 길을 성취기준 단위로 점검해요. 만든 것은 이 기기에만 저장돼요.</p>
+    <div class="w-tabs" role="tablist">
+      <button class="btn-s" data-wtab="essay" role="tab">서논술형 평가</button>
+      <button class="btn-s" data-wtab="board" role="tab">2028 수능 작전 보드</button>
+    </div>
+
+    <section data-wpane="essay">
+      <div class="w-grid a">
+        <div>
+          <div class="card-s no-print">
+            <h3>① 성취기준 고르기</h3>
+            <div class="w-row"><label class="field"><span>낱말 · 코드</span><input id="stdQ" placeholder="예: 논증, 9국03-05"></label>
+              <label class="field" style="flex:none;width:110px"><span>학교급</span><select id="stdLevel"><option value="">전체</option><option value="elem">초등</option><option value="middle">중학교</option><option value="high">고등학교</option></select></label></div>
+            <ul id="stdList"><li class="note-s">낱말이나 코드로 찾아요. 예: 논증, 9국03, 비판적</li></ul>
+          </div>
+          <div class="card-s no-print">
+            <h3>② 문항 조건</h3>
+            <p id="picked" class="muted">아직 고르지 않았어요.</p>
+            <div class="w-row">
+              <label class="field"><span>유형</span><select id="eType"><option>서술형</option><option>논술형</option></select></label>
+              <label class="field"><span>배점</span><input id="ePts" type="number" min="3" max="100" value="10"></label>
+              <label class="field"><span>분량(자)</span><input id="eLen" type="number" min="50" step="50" value="300"></label>
+            </div>
+          </div>
+          <div class="card-s no-print"><h3>저장한 문항</h3><ul id="draftList"></ul></div>
+        </div>
+        <div>
+          <div class="w-row no-print" id="essayBar" style="margin-bottom:8px" hidden>
+            <button class="btn-s pri" id="confirmBtn">선생님 확정</button><button class="btn-s" id="saveBtn">저장</button><button class="btn-s" id="copyBtn">복사</button><button class="btn-s" id="printBtn">인쇄 · PDF</button><button class="btn-s" id="promptBtn">AI로 다듬기 프롬프트</button>
+          </div>
+          <div class="doc" id="essayDoc"></div>
+          <p class="note-s no-print">채점 기준은 성취기준 문장을 평가 요소로 나눠 만든 [초안]이에요. 선생님이 확정하기 전에는 [초안] 표시가 붙어요.</p>
+        </div>
+      </div>
+    </section>
+
+    <section data-wpane="board" hidden>
+      <div class="w-grid">
+        <div class="card-s"><span class="note-s">2028학년도 수능 · 2027년 11월 18일(목)</span><div class="big-num" id="ddBig">D-</div>
+          <p class="note-s" style="margin:6px 0 2px">성취기준 점검 <b id="totPct">0%</b></p><div class="prog"><i id="totBar" style="width:0"></i></div>
+          <p class="note-s">국어는 선택과목 없이 <b>화법과 언어 · 독서와 작문 · 문학</b> 공통 출제(2022 개정 교육과정 일반선택).</p></div>
+        <div class="card-s"><h3>시험 일정</h3><ul class="mini-list" id="msList"></ul></div>
+      </div>
+      <h2 style="font:700 18px var(--font-display);margin:18px 0 8px">갈래별 흐름: 중학 국어 → 공통국어 → 수능 과목</h2>
+      <p class="note-s" style="margin:0 0 10px">공부를 마친 성취기준에 체크하세요. 중학 국어·공통국어는 영역 번호로 이어 붙였어요(듣기·말하기·문법 → 화법과 언어, 읽기·쓰기 → 독서와 작문, 문학 → 문학). <button class="btn-s" id="resetBoard">체크 모두 지우기</button></p>
+      <div id="lanes"><p class="note-s">성취기준을 불러오는 중…</p></div>
+      <div class="card-s"><h3>달마다 할 일</h3>
+        <form id="todoForm" class="w-row"><select id="todoM" style="border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);padding:6px"></select><input id="todoT" placeholder="할 일" style="flex:1;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);padding:7px 10px"><button class="btn-s pri">더하기</button></form>
+        <ul class="mini-list" id="todoList" style="margin-top:10px"></ul></div>
+    </section>
+  </main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="../js/common.js"></script>
+<script src="../js/standards-search.js"></script>
+<script src="../js/assess.js"></script>
+<script src="../js/sync-config.js"></script>
+<script src="../js/store.js"></script>
+<script src="../js/sync.js"></script>
+<script src="../js/pwa.js"></script>
+</body>
+</html>
