@@ -122,5 +122,32 @@
   var standalone = root.matchMedia && root.matchMedia('(display-mode: standalone)').matches || navigator.standalone;
   $('installNote').innerHTML = standalone ? '<span class="chip-s garden">앱으로 열려 있어요</span>' : /iPhone|iPad/.test(navigator.userAgent) ? '아이폰: Safari 아래쪽 <b>공유</b> → <b>홈 화면에 추가</b>' : '안드로이드 Chrome: 오른쪽 위 <b>⋮</b> → <b>홈 화면에 추가</b>(또는 위 버튼)';
 
+  // ----- PC ↔ 휴대폰 동기화 (js/sync.js) -----
+  (function () {
+    var Sy = root.OnSync; if (!Sy || !Sy.config) return;
+    var LBL = { off: ['꺼짐', ''], 'signed-out': ['로그인 필요', 'ember'], on: ['켜짐', 'garden'], syncing: ['맞추는 중', 'pool'], error: ['문제 있음', 'ember'] };
+    function show(st) {
+      var c = Sy.config(), l = LBL[st.status] || LBL.off;
+      $('syncChip').textContent = l[0]; $('syncChip').className = 'chip-s ' + l[1];
+      $('syncSetup').hidden = !!(c.url && c.anonKey); $('syncLogin').hidden = st.status !== 'signed-out'; $('syncOn').hidden = ['on', 'syncing'].indexOf(st.status) < 0;
+      $('syncStatus').textContent = st.status === 'off' ? '아직 Supabase에 연결하지 않았어요. 지금은 백업 파일로 옮겨요.' :
+        (st.email ? st.email + ' · ' + Sy.device + ' · ' : '') + (st.last ? '마지막 맞춤 ' + st.last.slice(5, 16).replace('T', ' ') + ' · ' : '') + (st.msg || '');
+      $('sbFamily').checked = Sy.settings().family;
+    }
+    root.addEventListener('onieum:sync', function (e) { show(e.detail); });
+    root.addEventListener('onieum:pulled', function () { renderToday(); });
+    $('sbSave').addEventListener('click', function () {
+      try { Sy.setConfig($('sbUrl').value.trim(), $('sbKey').value.trim()).then(function () { toast('연결 정보를 이 기기에 저장했어요'); show(Sy.state()); }); }
+      catch (e) { toast(e.message); }
+    });
+    $('syncLogin').addEventListener('submit', function (e) {
+      e.preventDefault(); Sy.signIn($('sbEmail').value.trim()).then(function () { toast('메일로 로그인 링크를 보냈어요'); }, function (er) { toast((er && er.message) || '보내지 못했어요'); });
+    });
+    $('sbNow').addEventListener('click', function () { Sy.syncNow().then(function () { renderToday(); }); });
+    $('sbOut').addEventListener('click', function () { Sy.signOut(); });
+    $('sbFamily').addEventListener('change', function () { Sy.setFamily(this.checked); Sy.syncNow(); });
+    show(Sy.state());
+  })();
+
   renderToday();
 })(typeof window !== 'undefined' ? window : this);

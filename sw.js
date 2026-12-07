@@ -1,6 +1,6 @@
 // 온-이음 서비스 워커 — 휴대폰·PC에 설치한 집을 인터넷 없이도 열기
 // 화면 파일: 저장해 둔 것을 먼저 보여 주고 뒤에서 새로 받음 · 뉴스·계획 데이터: 새로 받고, 안 되면 저장본
-var VERSION = 'onieum-v0.6-1';
+var VERSION = 'onieum-v0.6-2';
 var CORE = ['./', 'index.html', 'dashboard.html', 'listen.html', 'styles.css', 'css/room.css', 'css/lock.css', 'js/common.js', 'js/store.js', 'js/lock.js', 'js/living.js', 'rooms/living.html', 'data/plan.json', 'manifest.webmanifest', 'assets/icons/icon-192.png'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(VERSION).then(function (c) { return c.addAll(CORE); }).then(function () { return self.skipWaiting(); }));

@@ -88,6 +88,17 @@
           <div class="w-row"><button class="btn-s pri" id="bkDown">전체 백업 내려받기</button><button class="btn-s" id="bkShare">휴대폰·PC로 보내기</button></div>
           <div class="w-row" style="margin-top:8px"><select id="bkMode" style="border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);padding:6px"><option value="missing">없는 방만 채우기</option><option value="replace">파일 내용으로 덮어쓰기</option></select><label class="btn-s">백업 불러오기<input type="file" id="bkFile" accept="application/json,.json" hidden></label></div>
           <p class="note-s">PC에서 백업 → 휴대폰에서 불러오기 하면 같은 집이 열려요. 백업 파일에는 가족 기록이 들어 있을 수 있으니 나에게만 보내세요.</p></div>
+        <div class="card-s" id="syncCard"><h3>PC ↔ 휴대폰 동기화 <span class="chip-s" id="syncChip">꺼짐</span></h3>
+          <p class="note-s" id="syncStatus"></p>
+          <div id="syncSetup"><p class="note-s">Supabase 프로젝트의 <b>Project URL</b>과 <b>anon public 키</b>를 넣어요(service_role 키는 넣지 마세요). 저장소의 js/sync-config.js에 넣어 두면 모든 기기가 따로 입력하지 않아도 돼요.</p>
+            <label class="field"><span>Project URL</span><input id="sbUrl" placeholder="https://xxxx.supabase.co" autocomplete="off"></label>
+            <label class="field"><span>anon public 키</span><input id="sbKey" placeholder="eyJ…" autocomplete="off"></label>
+            <button class="btn-s pri" id="sbSave">연결</button></div>
+          <form id="syncLogin" hidden><label class="field"><span>내 이메일로 로그인 링크 받기</span><input id="sbEmail" type="email" autocomplete="email" required></label><button class="btn-s pri">로그인 링크 보내기</button><p class="note-s">메일의 링크를 이 기기에서 열면 로그인돼요. 휴대폰도 같은 이메일로 로그인하면 같은 기록을 써요.</p></form>
+          <div id="syncOn" hidden><div class="w-row"><button class="btn-s pri" id="sbNow">지금 맞추기</button><button class="btn-s" id="sbOut">로그아웃</button></div>
+            <label class="note-s" style="display:block;margin-top:8px"><input type="checkbox" id="sbFamily"> 가족 기록(시간표 · 메모판 · 놀이 방)도 동기화</label>
+            <p class="note-s">기록은 로그인한 본인만 읽을 수 있게 데이터베이스 규칙으로 막혀 있어요. 열 때·떠날 때·1분마다 맞추고, 다른 기기에서 바뀌면 바로 받아요. 앨범 사진은 올리지 않아요.</p></div>
+        </div>
         <div class="card-s"><h3>휴대폰에 설치</h3><p class="note-s" id="installNote"></p><button class="btn-s pri" id="installBtn" hidden>홈 화면에 설치</button><p class="note-s">설치하면 앱처럼 열리고, 한 번 연 방은 인터넷이 없어도 열려요.</p></div>
       </div>
     </div>
@@ -97,6 +108,8 @@
 <script src="../js/common.js"></script>
 <script src="../js/store.js"></script>
 <script src="../js/lock.js"></script>
+<script src="../js/sync-config.js"></script>
+<script src="../js/sync.js"></script>
 <script src="../js/living.js"></script>
 <script src="../js/pwa.js"></script>
 </body>
