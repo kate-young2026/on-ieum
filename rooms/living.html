@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>거실 · 오늘 · 온-이음</title>
+<link rel="manifest" href="../manifest.webmanifest">
+<meta name="theme-color" content="#B5531F">
+<link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='7' cy='16' r='5' fill='%23B5531F'/%3E%3Ccircle cx='25' cy='16' r='5' fill='%2347704F'/%3E%3Cpath d='M12 16h8' stroke='%23B5531F' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&family=JetBrains+Mono&display=swap">
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../css/room.css">
+<style>
+  .counts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:8px 0 14px}
+  .counts a{display:block;text-decoration:none;color:var(--ink);background:var(--paper-raised);border:1px solid var(--line);border-radius:16px;padding:12px 14px}
+  .counts b{display:block;font:700 34px/1.1 var(--font-display)}.counts span{font-size:12px;color:var(--ink-muted)}
+  .counts a:nth-child(1) b{color:var(--ember)}.counts a:nth-child(2) b{color:var(--lock)}.counts a:nth-child(3) b{color:var(--pool)}
+  #picks{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+  #picks li{display:flex;gap:8px;align-items:center;min-height:38px;border:1px dashed var(--line);border-radius:12px;padding:4px 8px;font-size:14px}
+  #picks .pk{flex:1;display:flex;gap:8px;align-items:center;cursor:pointer}#picks .ok{text-decoration:line-through;opacity:.55}
+  #cands{display:flex;flex-wrap:wrap;gap:2px;margin-top:8px}#cands .chip-s{cursor:pointer}
+  ol.brief{margin:0;padding-left:20px;display:grid;gap:6px;font-size:14px;line-height:1.5}ol.brief a{color:var(--ink)}
+  #memos .who{font:700 12px var(--font-sans);background:var(--garden-soft);color:var(--garden);border-radius:8px;padding:2px 7px;white-space:nowrap}
+  .tt-day{margin:0 0 6px;font-size:14px}.tt-day b{margin-right:6px}
+  /* 수납장: 서랍을 당기면 방 목록이 나온다 */
+  #cabinet{display:grid;gap:8px;background:linear-gradient(#a0773c,#8A6220);padding:10px;border-radius:16px;box-shadow:inset 0 2px 0 rgba(255,255,255,.25),0 6px 16px rgba(0,0,0,.12)}
+  .drawer{background:#f3e6cc;border-radius:10px;overflow:hidden;box-shadow:inset 0 -3px 0 rgba(0,0,0,.08)}
+  :root[data-theme="dark"] .drawer{background:#3a3122}
+  .dr-front{all:unset;box-sizing:border-box;width:100%;display:flex;align-items:center;gap:10px;padding:12px 14px;cursor:pointer;font:700 15px var(--font-display);color:var(--ink);transition:transform .25s}
+  .dr-front i{width:28px;height:6px;border-radius:4px;background:var(--c);box-shadow:0 1px 0 rgba(0,0,0,.2)}
+  .dr-front small{margin-left:auto;font:500 12px var(--font-sans);color:var(--ink-muted)}
+  .dr-front:focus-visible{outline:2px solid var(--focus);outline-offset:-2px}
+  .drawer.open .dr-front{transform:translateX(10px)}
+  .dr-in{background:var(--cs)}
+  .dr-in{max-height:0;padding:0 14px;overflow:hidden;transition:max-height .3s ease,padding .3s}
+  .drawer.open .dr-in{max-height:260px;padding:8px 14px 12px}
+  .dr-in a{display:block;padding:7px 0;color:var(--ink);text-decoration:none;border-bottom:1px solid rgba(0,0,0,.06);font-size:14px}
+  @media (prefers-reduced-motion:reduce){.dr-front,.dr-in{transition:none}}
+  #storeRows td{padding:3px 0;font-size:13px}
+</style>
+</head>
+<body class="room-page">
+<div class="w-app" id="livingApp">
+  <nav class="r-rail" aria-label="방">
+    <a class="home" href="../index.html" title="집으로">온-<br>이음</a>
+    <a href="../dashboard.html">대시<br>보드</a>
+    <a href="living.html" class="on" aria-current="page">거실</a>
+    <a href="coding.html">코딩</a>
+    <a href="writing.html">글방</a>
+    <a href="classroom.html">교실</a>
+    <a href="assess.html">평가</a>
+    <a href="escape.html">방<br>탈출</a>
+    <a href="locker.html">사물함</a>
+    <a href="portfolio.html">서재</a>
+    <a href="library.html">독서<br>여행</a>
+    <a href="timetable.html">시간표</a>
+    <a href="play.html">놀이</a>
+    <a href="album.html">앨범</a>
+    <a href="attic.html">다락</a>
+    <span class="grow"></span>
+    <a href="#" data-theme-toggle title="낮/밤">낮밤</a>
+  </nav>
+  <main class="w-main">
+    <div class="w-top"><h1>거실 · 응접실</h1><span class="chip-s oak">1층 · 집의 중심</span><span class="sp"></span><span class="chip-s ember" id="ddChip"></span><span class="chip-s pool" id="focusChip"></span></div>
+    <p class="w-lead"><b id="todayDate"></b> · 오늘 할 일과 승인할 것이 여기 모여요. 수납장 서랍을 당기면 필요한 방만 불러와요. 모든 기록은 이 기기에만 있어요.</p>
+    <div class="counts">
+      <a href="#todayCard"><span>처리할 일</span><b id="cntTodo">0</b><span>못 한 일 · 이번 달 할 일</span></a>
+      <a href="#apprCard"><span>승인 대기</span><b id="cntAppr">0</b><span>문항 초안 · 공개 후보</span></a>
+      <a href="assess.html#board"><span>30일 안 일정</span><b id="cntSoon">0</b><span>모의고사 · 수능</span></a>
+    </div>
+    <div class="w-grid">
+      <div>
+        <div class="card-s" id="todayCard"><h3>오늘 꼭 할 일 3개</h3><ul id="picks"></ul>
+          <form id="pickForm" class="w-row" style="margin-top:8px"><input id="pickIn" placeholder="직접 적기" style="flex:1;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);padding:7px 10px"><button class="btn-s">넣기</button></form>
+          <div id="cands"></div></div>
+        <div class="card-s" id="apprCard"><h3>승인함</h3><p class="note-s" style="margin:0 0 6px">보내기·삭제·게시는 여기서 승인한 뒤에만 해요.</p><ul class="mini-list" id="approvals"></ul></div>
+        <div class="card-s"><h3>가족 메모판</h3>
+          <form id="memoForm" class="w-row"><input id="memoWho" placeholder="누가" maxlength="8" style="width:80px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);padding:7px 8px"><input id="memoIn" placeholder="오늘의 한 줄" maxlength="120" style="flex:1;min-width:120px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);padding:7px 10px"><button class="btn-s pri">붙이기</button></form>
+          <ul class="mini-list" id="memos" style="margin-top:10px"></ul></div>
+      </div>
+      <div>
+        <div class="card-s"><h3>수납장</h3><div id="cabinet"></div></div>
+        <div class="card-s"><h3>아침 브리핑 <a class="btn-s" href="../listen.html" style="float:right;text-decoration:none">🔊 듣기</a></h3><div id="brief"><p class="note-s">불러오는 중…</p></div></div>
+        <div class="card-s"><h3>오늘 시간표</h3><div id="ttToday"></div></div>
+        <div class="card-s"><h3>저장 창구</h3><p class="note-s" id="storeInfo"></p><table style="width:100%;border-collapse:collapse"><tbody id="storeRows"></tbody></table>
+          <label class="note-s" style="display:block;margin:8px 0"><input type="checkbox" id="bkFamily" checked> 가족 기록(시간표 · 메모판 · 놀이 방) 포함 <span class="muted">— 앨범 사진은 넣지 않아요</span></label>
+          <div class="w-row"><button class="btn-s pri" id="bkDown">전체 백업 내려받기</button><button class="btn-s" id="bkShare">휴대폰·PC로 보내기</button></div>
+          <div class="w-row" style="margin-top:8px"><select id="bkMode" style="border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);padding:6px"><option value="missing">없는 방만 채우기</option><option value="replace">파일 내용으로 덮어쓰기</option></select><label class="btn-s">백업 불러오기<input type="file" id="bkFile" accept="application/json,.json" hidden></label></div>
+          <p class="note-s">PC에서 백업 → 휴대폰에서 불러오기 하면 같은 집이 열려요. 백업 파일에는 가족 기록이 들어 있을 수 있으니 나에게만 보내세요.</p></div>
+        <div class="card-s"><h3>휴대폰에 설치</h3><p class="note-s" id="installNote"></p><button class="btn-s pri" id="installBtn" hidden>홈 화면에 설치</button><p class="note-s">설치하면 앱처럼 열리고, 한 번 연 방은 인터넷이 없어도 열려요.</p></div>
+      </div>
+    </div>
+  </main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="../js/common.js"></script>
+<script src="../js/store.js"></script>
+<script src="../js/lock.js"></script>
+<script src="../js/living.js"></script>
+<script src="../js/pwa.js"></script>
+</body>
+</html>
