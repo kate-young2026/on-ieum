@@ -30,7 +30,7 @@
 - 색: 종이 같은 아이보리 바탕, 온기를 뜻하는 장작불색(ember)을 브랜드 색으로, 층마다 하나의 색.
 - 글꼴: Gowun Batang(제목) · Noto Sans KR(본문) · JetBrains Mono(코드). 낮/밤 테마 지원.
 
-## 페이지 (v0.5)
+## 페이지 (v0.6)
 
 | 주소 | 하는 일 |
 |---|---|
@@ -43,12 +43,17 @@
 | [`/rooms/locker.html`](https://kate-young2026.github.io/on-ieum/rooms/locker.html) | 교실 사물함: 2027 수능 국어 45문항 사물함 · OMR 풀이·채점 · 정답 사물함 · 성취기준 매칭 |
 | [`/rooms/portfolio.html`](https://kate-young2026.github.io/on-ieum/rooms/portfolio.html) | 서재 포트폴리오: 2025년 8월 이후 메인비주얼 작업 카드 |
 | [`/rooms/album.html`](https://kate-young2026.github.io/on-ieum/rooms/album.html) | 가족방 앨범북 (비밀번호 잠금): ① 사진 DB에 사진 등록(찍은 날짜 자동) → ② 고른 사진만으로 앨범 만들기(성장앨범·가족앨범·여행·기념일·학교생활, 제목·날짜·내용, 표지·순서) → ③ 책처럼 넘겨 보기·21cm 정사각 인쇄/PDF. **디자인 템플릿 5종**(클래식·매거진·폴라로이드 콜라주·촘촘한 그리드·성장 타임라인)을 사진 장수에 맞춰 추천하고, 그림으로 만든 예시 사진 20·30·50·100장으로 **디자인 샘플 5권**을 넘겨 볼 수 있습니다. **사진은 저장소에 올리지 않고 그 기기 브라우저(IndexedDB)에만 저장**하며, 다른 기기로는 백업 파일로 옮깁니다. 비밀번호는 화면을 가리는 용도일 뿐 공개 저장소를 지키는 장치가 아니므로 가족 사진을 저장소에 커밋하지 않습니다 |
+| [`/rooms/living.html`](https://kate-young2026.github.io/on-ieum/rooms/living.html) | 거실 · 오늘 화면: 처리할 일·승인 대기·30일 안 일정 숫자, 꼭 할 일 3개, 승인함(문항 초안 확정·작품 공개 승인), 가족 메모판, 아침 브리핑, 오늘 시간표(잠금 연 창에서만), 수납장 서랍, 저장 창구(모든 방 기록 · 전체 백업/복원 · 휴대폰으로 보내기), 휴대폰 설치 |
 | [`/rooms/assess.html`](https://kate-young2026.github.io/on-ieum/rooms/assess.html) | 평가실: 성취기준 → 서술형·논술형 문항 · 채점 기준표 · 예시 답안 틀([초안] → 선생님 확정, 인쇄·AI 다듬기 프롬프트) · 2028 수능 국어 작전 보드(2027-11-18 D-day, 모의고사 일정, 중학 국어 → 공통국어 → 화법과 언어·독서와 작문·문학 성취기준 체크) |
 | [`/rooms/writing.html`](https://kate-young2026.github.io/on-ieum/rooms/writing.html) | 글방: 보고서 영문 변환(용어집 고정 지시문 → AI 번역 → 용어·숫자 검수, 용어집 CSV) · 설명글 요약(1문장·3문장·100자 추출 요약) |
 | [`/rooms/library.html`](https://kate-young2026.github.io/on-ieum/rooms/library.html) | 서재 독서와 여행: 독서감상 노트(별점·태그·월별 그래프·마크다운) · 작품 카드 → 공개 후보 HTML · 세계지도 여행 코스(10개 나라, 주제·일수 → 코스, 회화 10문장, 예산 제안) |
 | [`/rooms/timetable.html`](https://kate-young2026.github.io/on-ieum/rooms/timetable.html) | 가족 시간표 (비밀번호 잠금): 입력 폼 → 칸을 눌러 고치는 주간 시간표(등교·수업 빗금·점심·방과 후, 여러 칸·여러 요일 일정, 글자·칸 색) · 인쇄/PDF · PNG · 백업 · 모두 비는 시간. 이름·일정은 그 기기 브라우저에만 |
 | [`/rooms/play.html`](https://kate-young2026.github.io/on-ieum/rooms/play.html) | 관심사 놀이 방(예시 3방): 공룡 크기 비교·도감 · 달 모양 기록장·별자리 그리기 · 동물 카드 덧셈·카드북 |
 | [`/rooms/attic.html`](https://kate-young2026.github.io/on-ieum/rooms/attic.html) | 다락과 앞마당: 집중 타이머(25/5) · 저녁 회고(성과·내일로 미루기·한 줄 일기) · 주간 회고 |
+
+### 휴대폰에서도 같은 집
+- `manifest.webmanifest` + `sw.js`(서비스 워커): 휴대폰·PC 홈 화면에 앱처럼 설치하고, 한 번 연 방은 인터넷 없이도 열려요. 뉴스·계획 데이터는 새로 받고, 안 되면 저장본을 보여 줘요.
+- 기록은 각 기기 브라우저에 있어요. 거실의 **저장 창구**에서 전체 백업 → 다른 기기에서 불러오기로 같은 집을 열어요(앨범 사진·비밀번호는 넣지 않음). 실시간 동기화는 서비스·계정을 정한 뒤 저장 창구(`js/store.js`)에 붙일 예정이에요.
 
 ### 뉴스 라운지 (실제 동작)
 - `.github/workflows/news.yml`이 매일 새벽(00:07~07:37 KST, 아래 예약 실행 참고) `scripts/news/collect.mjs`를 돌려 공개 RSS 21곳(`data/news/feeds.json`: OpenAI·Anthropic·Google DeepMind·Google AI·Hugging Face·NVIDIA 공식 발표, AI타임스·인공지능신문·TechCrunch·ZDNet·전자신문·블로터·디지털투데이, 에듀프레스·교육플러스·에듀인뉴스, 한국교육신문, 구글 뉴스 검색 4개)을 읽습니다. 설명문이 있는 언론사 RSS가 먼저입니다.

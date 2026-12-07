@@ -104,7 +104,7 @@ ok(D.carryOver(days, '2026-12-07') === 1 && days['2026-12-08'].todo[0] === 'b' &
 ok(D.fmtClock(25 * 60) === '25:00' && D.fmtClock(65) === '01:05', '시계');
 
 // ---- 화면 연결 · 개인 정보 ----
-const RAIL = ['writing', 'assess', 'library', 'timetable', 'play', 'attic'];
+const RAIL = ['living', 'writing', 'assess', 'library', 'timetable', 'play', 'attic'];
 for (const f of fs.readdirSync('rooms').filter((x) => x.endsWith('.html'))) {
   const h = fs.readFileSync('rooms/' + f, 'utf8');
   ok(RAIL.every((r) => h.includes('href="' + r + '.html"')), f + ' 레일에 새 방');
@@ -112,7 +112,7 @@ for (const f of fs.readdirSync('rooms').filter((x) => x.endsWith('.html'))) {
 }
 const plan = JSON.parse(fs.readFileSync('data/plan.json', 'utf8'));
 for (const sp of plan.spaces) for (const f of sp.features) if (f.link && !/^https?:|^index\.html/.test(f.link)) ok(fs.existsSync(f.link.split(/[?#]/)[0]), '계획 링크 파일 있음: ' + f.link);
-ok(plan.spaces.every((sp) => sp.features.every((f) => f.status !== 'plan')), '계획한 기능 모두 만들어짐');
+ok(plan.spaces.every((sp) => sp.features.every((f) => f.status !== 'plan' || /실시간 동기화/.test(f.name))), '계획한 기능 모두 만들어짐(실시간 동기화만 남음)');
 const all = ['js/timetable.js', 'js/play.js', 'rooms/timetable.html', 'rooms/play.html', 'data/plan.json', 'index.html'].map((f) => fs.readFileSync(f, 'utf8')).join('');
 ok(!/정예|예건|예봄|예서/.test(all), '실제 아이 이름이 저장소에 없음');
 console.log('v0.5 rooms tests passed:', n);

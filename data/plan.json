@@ -1,5 +1,5 @@
 {
-  "version": "v0.5",
+  "version": "v0.6",
   "updated": "2026-12-07",
   "note": "온-이음의 판본·방·로드맵은 이 파일 하나에서 읽습니다(메인 index.html과 기획 대시보드 dashboard.html).",
   "house": {
@@ -56,7 +56,7 @@
         "id": "living",
         "name": "거실 · 응접실",
         "floor": "1층",
-        "sub": "수납장으로 방 호출"
+        "sub": "오늘 화면 · 승인함 · 수납장"
       },
       {
         "id": "jf",
@@ -257,6 +257,12 @@
       "tone": "garden",
       "features": [
         {
+          "name": "거실 오늘 화면 · 승인함 · 가족 메모판 · 수납장",
+          "status": "done",
+          "note": "꼭 할 일 3개 · 아침 브리핑 · 오늘 시간표(잠금 연 창에서만) · 서랍을 당기면 방 목록",
+          "link": "rooms/living.html"
+        },
+        {
           "name": "시간표 생성",
           "status": "done",
           "link": "rooms/timetable.html",
@@ -280,6 +286,41 @@
         "jf",
         "yard"
       ]
+    },
+    {
+      "id": "home",
+      "name": "집 전체 · 휴대폰",
+      "floor": "모든 층",
+      "tone": "ember",
+      "features": [
+        {
+          "name": "저장 창구: 모든 방 기록 한곳 보기 · 전체 백업/복원",
+          "status": "done",
+          "note": "앨범 사진·비밀번호는 빼고, 가족 기록은 고를 수 있음",
+          "link": "rooms/living.html"
+        },
+        {
+          "name": "휴대폰 홈 화면 설치(PWA) · 오프라인",
+          "status": "done",
+          "note": "manifest + 서비스 워커 · 바로가기(거실·시간표·뉴스·집중)"
+        },
+        {
+          "name": "휴대폰 집 화면: 크게 보기 · 수납장 거실 버튼",
+          "status": "done",
+          "link": "index.html#house"
+        },
+        {
+          "name": "기기끼리 백업 파일 보내기(공유 시트)",
+          "status": "done",
+          "link": "rooms/living.html"
+        },
+        {
+          "name": "실시간 동기화(Supabase 등)",
+          "status": "plan",
+          "note": "계정·키 필요 — 정하면 저장 창구에 연결"
+        }
+      ],
+      "rooms": []
     }
   ],
   "roadmap": [
@@ -304,10 +345,15 @@
       "status": "done"
     },
     {
+      "week": "v0.6",
+      "title": "거실·수납장 · 저장 창구 · 휴대폰 설치(PWA)",
+      "status": "done"
+    },
+    {
       "week": "1주",
       "title": "거실과 수납장이 열린다",
-      "detail": "앱 뼈대(Next.js) · 저장 창구 · 오늘 화면",
-      "status": "plan"
+      "detail": "저장 창구 · 오늘 화면 · 승인함 · 수납장 (정적 사이트로, Next.js 없이)",
+      "status": "done"
     },
     {
       "week": "2주",
@@ -324,15 +370,16 @@
     {
       "week": "4주",
       "title": "휴대폰에서도 같은 집",
-      "detail": "상시 서버 · Supabase 실시간 · 배포",
-      "status": "plan"
+      "detail": "앱 설치 · 오프라인 · 백업으로 옮기기 완료 · 실시간 동기화는 계정 정하면",
+      "status": "doing"
     }
   ],
   "checks": [
     "포트폴리오: PC 연결 + CMS 직접 로그인 시점",
     "성취기준 원문 일부(초등 통합교과 등) 추출 상태 NCIC 원문과 대조",
     "2028 수능 3·6·9월 모의고사 날짜는 예상값 — 공고되면 평가실 작전 보드에서 고치기",
-    "시간표·독서·회고 기록은 그 기기 브라우저에만 — 기기를 바꾸면 백업 파일로 옮기기"
+    "시간표·독서·회고 기록은 그 기기 브라우저에만 — 기기를 바꾸면 백업 파일로 옮기기",
+    "실시간 동기화: 쓸 서비스(Supabase 등)와 계정을 정하기"
   ],
   "rules": [
     "보내기·삭제·게시는 승인 후에만",
