@@ -2,12 +2,47 @@
  "items": [
   {
    "date": "2026-12-08",
+   "title": "스카이, 챗GPT 탑재 스마트안경 출시…42g 초경량",
+   "link": "https://www.donga.com/news/amp/all/20261208/135161971/1",
+   "source": "동아일보",
+   "published": "2026-12-08T05:38:00.000Z",
+   "lines": [
+    "브랜즈컴퍼니의 전신인 착한텔레콤은 2018년 팬택으로부터 스카이 브랜드 독점 사용권을 확보했다.",
+    "이후 스카이 브랜드로 무선이어폰과 생활가전 등을 선보여 왔으며 최근 AI 인형과 스마트안경 등으로 사업 영역을 넓히고 있다.",
+    "신제품에는 소니의 800만 화소 이미지센서와 귀를 막지 않는 …"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "title": "세일즈포스·오픈AI, ‘챗GPT포스’ 공개… 챗GPT에 AI CRM 기능 결합",
+   "link": "https://www.salesforce.com/kr/blog/chatgptforce-announcement/",
+   "source": "Salesforce",
+   "published": "2026-12-08T03:38:22.000Z",
+   "lines": [
+    "세일즈포스(Salesforce)와 오픈AI(OpenAI)가 챗GPT포스를 공개했습니다.",
+    "챗GPT에서 영업 파이프라인 검토, 고객 미팅 준비, 캠페인 실행까지 AI CRM으로 한 번에 처리하세요."
+   ]
+  },
+  {
+   "date": "2026-12-08",
    "title": "브랜즈컴퍼니, 챗GPT 연동 AI 글라스 ‘스카이 핏 A1’ 출시",
    "link": "https://aimatters.co.kr/news-report/64691/",
    "source": "AI 매터스",
    "published": "2026-12-08T01:23:14.000Z",
    "lines": [
     "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "title": "정연태, 대한민국 인공지능 혁신대상 개인대상…챗GPT 검증 지침 무료 공개 발표",
+   "link": "http://www.nbnnews.co.kr/news/articleView.html?idxno=1075972",
+   "source": "내외뉴스통신",
+   "published": "2026-12-07T06:09:34.000Z",
+   "lines": [
+    "[내외뉴스통신] 원종성 기자정연태 건설산업정보원장(필명 만리풍취)이 제3회 대한민국 인공지능 혁신대상에서 AI·피지컬 AI 로봇 분야 개인대상을 받았다고 7일 밝혔다.",
+    "정 원장은 수상 기술인 ‘OXMV V3.4’의 검증 원리를 담은 챗GPT용 \"AI환각백신\" ‘OXMV V3.4 Public Nano’를 무료로 공개하겠다고 발표했다.정 원장이 배포한 자료에 따르면 시상식은 이날…",
+    "정 원장은 생성형 AI가 답변을 만드는 과정에서 사실관계와 수치, 인용 근거를 점검하도록 설계한 OXMV"
    ]
   },
   {
@@ -174,37 +209,6 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLQU1idkw1eHhZZmtidVJsZkpFY2VfZHRFclB3d0xTXzJUYUdXTlcwVkljbFFUVTNONG0tZmZwck1RbnJsTkZ4eG1fOHJOVjZfczlGN1lra2h2RGMtbXZ6OEdIUDBxRDg?oc=5",
    "source": "아이티비즈",
    "published": "2026-12-04T00:32:00.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "title": "세일즈포스, 오픈AI와 협력 확장...챗GPT포스 공개",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CNUtNLVI4enFBLWxYQTBZa2lEWXFTNzM4TXZtSjRSQmhRa3dYTUpzVlEtV0E1STRYd2ZmeTFVY2pwdGNmd0QyOFVobDJHcEVwaVhuQ0EwbEVVZ0tOcGxvNS14LUlRMTlxa1pzV1U5MUdac0E?oc=5",
-   "source": "디지털투데이",
-   "published": "2026-12-04T00:09:24.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "title": "말로 영업하고 AI에 후속 업무 맡긴다…'챗GPT포스' 공개",
-   "link": "https://www.edaily.co.kr/news/read?newsid=02010646645675240&mediaCodeNo=257",
-   "source": "이데일리",
-   "published": "2026-12-03T23:55:14.000Z",
-   "lines": [
-    "(AI 생성 이미지) 챗GPT에 말로 지시하는 것만으로 고객 미팅을 준비하고 견적서 작성부터 주문 처리까지 영업 업무를 수행할 수 있게 된다.",
-    "오픈AI와 글로벌 고객관계관리(CRM) 소프트웨어 기업 세일즈포스가 협력을 확대해 기업의 고객 데이터와 업무 시스템을 챗GPT..."
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "title": "구글, 실시간 오디오·번역 모델 '제미나이 4 라이브' 공개",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PREVpSmZ0RzN4MTNoRHZsZTJISkVERmRwNm5LT3BaNHloaVpRZ25xcG9SazZ4WWxwQnpGbThOaGl2bEFZVHJqLThTTS15ZjJZcGZreXB4S045cTZmRnBXdDFBa1dvM0tKYURxQmp4b9IBb0FVX3lxTE9PREVpSmZ0RzN4MTNoRHZsZTJISkVERmRwNm5LT3BaNHloaVpRZ25xcG9SazZ4WWxwQnpGbThOaGl2bEFZVHJqLThTTS15ZjJZcGZreXB4S045cTZmRnBXdDFBa1dvM0tKYURxQmp4bw?oc=5",
-   "source": "글로벌E",
-   "published": "2026-12-03T23:16:11.000Z",
    "lines": [
     "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
