@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "date": "2026-12-08",
+   "title": "브랜즈컴퍼니, 챗GPT 연동 AI 글라스 ‘스카이 핏 A1’ 출시",
+   "link": "https://aimatters.co.kr/news-report/64691/",
+   "source": "AI 매터스",
+   "published": "2026-12-08T01:23:14.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
    "date": "2026-12-07",
    "title": "SubQ Savant vs Claude Fable 5.5: 아직 출시된 모델 없음",
    "link": "https://www.orcarouter.ai/ko/blog/subq-savant-vs-claude-fable-5-5",
@@ -198,17 +208,7 @@
    "lines": [
     "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Introducing mid-conversation instructions in the Gemini API",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-   "source": "Google AI",
-   "published": "2026-12-03T18:00:00.000Z",
-   "lines": [
-    "Update system instructions and tools mid-conversation while preserving your prompt cache."
-   ]
   }
  ],
- "updated": "2026-12-07"
+ "updated": "2026-12-08"
 }
