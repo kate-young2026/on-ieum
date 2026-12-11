@@ -1,6 +1,163 @@
 {
  "items": [
   {
+   "date": "2026-12-11",
+   "title": "오픈AI, 'GPT-6.3 아스트라' 출시 준비 정황...'지속 추론' 기능 포착",
+   "link": "https://www.aitimes.com/news/articleView.html?idxno=218355",
+   "source": "AI타임스",
+   "published": "2026-12-11T05:38:04.000Z",
+   "lines": [
+    "오픈AI가 최상위 AI 모델 'GPT-6.2 아스트라'를 출시한 지 한달도 안 돼 후속 모델을 준비 중이라는 정황이 포착됐다.",
+    "새 모델에는 '지속 추론(Persi"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "챗GPT 질문 한 번에 전력 2.9Wh·물 12mL…오픈AI 환경발자국 공개",
+   "link": "https://www.impacton.net/news/articleView.html?idxno=31084",
+   "source": "임팩트온",
+   "published": "2026-12-11T01:29:57.000Z",
+   "lines": [
+    "챗GPT에 질문 한 건을 입력하면 얼마나 많은 전기와 물이 필요할까.",
+    "오픈AI가 실제 이용자들의 데이터를 분석한 결과, 질문 한 건을 처리하는 데 평균 2.9Wh"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "GPT-6.3 출시일: ‘금요일’ 주장은 무엇에 근거하나",
+   "link": "https://www.orcarouter.ai/ko/blog/gpt-6-3-friday-date-claim-leak",
+   "source": "OrcaRouter",
+   "published": "2026-12-11T00:48:39.000Z",
+   "lines": [
+    "GPT-6.3은 한 내부 관계자의 말에 따르면 2026년 12월 11일 금요일에 출시될 예정이다.",
+    "그 주장이 무엇에 근거하는지, OpenAI가 무엇을 공개했는지, 그리고 예상이 빗나가면 무엇이 입증될지."
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "챗GPT 질문 1개는 TV 15초?…오픈AI, 질문당 전기·물 사용량 공개",
+   "link": "https://www.tech42.co.kr/%EC%B1%97gpt-%EC%A7%88%EB%AC%B8-1%EA%B0%9C-%EC%A0%84%EA%B8%B0-%EB%AC%BC-%EC%82%AC%EC%9A%A9%EB%9F%89/",
+   "source": "테크42",
+   "published": "2026-12-10T23:49:05.000Z",
+   "lines": [
+    "챗GPT 질문 하나는 전기를 얼마나 쓸까.",
+    "오픈AI가 공개한 자료에 따르면 보통 질문은 TV 15초, 평균은 TV 2분 분량이다.",
+    "9배 차이가 나는 이유와 물 사용량, 빠진 부분까지 쉽게 정리했다."
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "오픈AI, 챗GPT 질문 1건 전력 0.33Wh…물 사용량도 처음 공개",
+   "link": "https://aimatters.co.kr/news-report/65348/",
+   "source": "AI 매터스",
+   "published": "2026-12-10T23:11:08.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Claude Duet 정식 출시: 150개 이상 국가, 팀 플랜, 대기자 명단 없음",
+   "link": "https://www.orcarouter.ai/ko/blog/claude-duet-general-availability-150-countries",
+   "source": "OrcaRouter",
+   "published": "2026-12-10T21:07:25.000Z",
+   "lines": [
+    "Claude Duet은 2026년 12월 10일 연구 프리뷰를 종료하고 150개 이상 국가에서 대기자 명단을 없앴습니다.",
+    "GA가 추가하는 것, 여전히 제외된 대상, 그리고 요금제 계산."
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Gemini Transcribe 1: 한 번의 출시, 두 가지 전사 모델",
+   "link": "https://www.orcarouter.ai/ko/blog/gemini-transcribe-1-launch",
+   "source": "OrcaRouter",
+   "published": "2026-12-10T20:35:40.000Z",
+   "lines": [
+    "Google은 2026년 12월 10일에 전사 기능을 배치 모델과 라이브 모델로 분리했습니다.",
+    "무엇이 바뀌었고, 비용은 얼마이며, 어떤 수치가 실제로 독립적인가?"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "한국어 AI 글 검사기 'GPT제로' 출시… 문장마다 AI 가능성 수치로 보여 준다",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE96OThxLWx0WHNlR3RqWFppVV9CQ195VVBMYTZKTE1uR3NLVnVfVXp2enl1OU0zcmdzdkpQZXppWFVmMmdpUWJJcEQ2dXk?oc=5",
+   "source": "한국IT산업뉴스",
+   "published": "2026-12-10T20:00:21.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Google, 최대 8시간 녹음용 Gemini Transcribe 1과 실시간 통화용 Live 1 출시",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE84NHluaVVkd1RPWm5vVzlhZDFIcEhGeHNjWG9mSkkwNWdua1FQMFhaVWozamw5TUFOV3BhcjRXa3JabHJRRENiNzJtYw?oc=5",
+   "source": "GeekNews",
+   "published": "2026-12-10T19:40:36.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Anthropic, Claude 아티팩트 앱 스토어 Explore 발표",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44N2ljVEV3YnQxdTZiaXFPWmVxdEp4SlBEMXl4bmRGZW9ialFRU05DOHpLUnlsdDlSQWdibmQyemhWTjBtSExfT00tbw?oc=5",
+   "source": "GeekNews",
+   "published": "2026-12-10T18:55:18.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "구글, 현실 세계 오디오를 위한 Gemini 전사 모델 출시",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42dl9QbXFqdWtrZVlmTGhpR01CcXFBc2hUcl9XMS05MjlsUURNTWtQNV9Kck1JY1hNci1MajhyVGdPUWFCNzVUSkRNNlVzZ2cwZnRXNVF3YmlCcnc3ek5Ka3A5RDlRVnhwM29WYmFhUF9rRnN3?oc=5",
+   "source": "blockchain.news",
+   "published": "2026-12-10T18:44:58.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Cox Automotive, Claude와 ChatGPT용 딜러 데이터 연결 기능 공개",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV2h6S1RDRm9ob212SkNWZXFkYXhlVHdjSks3aTVuaDFzdHJ1U0hMWVJCVjU3a1Q5S3FDaXZybkNNZFRtdTd2N1pONVlaTHlaOExQOEdobUJtZW5fQ1VUcGJUWHMtbThuSmN0eTlPOFR0MnFhT1lRaGR0M3NkWnU2UlVkTzd1RW9Gd0NuZVNfU216Zw?oc=5",
+   "source": "Unite.AI",
+   "published": "2026-12-10T18:41:02.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Gemini in Chrome, 채팅으로 스킬 만들기 및 자동 스킬 선택 기능 출시",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONFhBWnE3TWxkeU0xQThTMUxVVUo2UVVPaDVxSkVibjIzWUtvMVJ1akEzV0lGd1BDRFlpMDJtV1hMNVB5Q09NUGlYU2Nhb1lSVklSdW9jclI5X1NaQWNPNndGQ0YtSmNwaVBTa3d0UjJ0ZzgzQ0pNR0YyLTZRT0pESWlPcndTTGp6Z2l0VlNQeTAzQnJpUWNIbkJLYw?oc=5",
+   "source": "Unite.AI",
+   "published": "2026-12-10T18:21:03.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Google, 실시간 및 일괄 오디오용 Gemini Transcribe 모델 출시",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc2xCQ25HRTVMTlppRVF4eVFDYVJoQmZaTUJmOE1LZEdtSk84NE9fUGRZdlpHSnBlOGtSTldwb2NqX3ZCSU8tVFRMYXhwaFRSQmhhMEo3Z29uOTVVYl9MYUZzck5NLXN2WmhsUEJBaGdGNkFMWXN2dVpaZkgzUmdjX3ducENDYTA1cHpTdy11VDcweW16?oc=5",
+   "source": "Unite.AI",
+   "published": "2026-12-10T17:27:05.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "GoDaddy, Google Gemini에서 도메인 검색·구매 연결 앱 출시",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WVzI0bVJEUHZqSkVCTC05RVJHLUZqTFQzMzZFRkhmVElLSzdHMF93eUpReXh4anFPd29TMnlJaEI4MEk0M2NXY0RncVVVbnN4VDg0eml0UVk3QmVFWXlIal9ESkVIeXU3UTNLUlVRUFQ?oc=5",
+   "source": "Investing.com 한국어",
+   "published": "2026-12-10T17:13:00.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
    "date": "2026-12-10",
    "title": "구글, 기업용 ‘제미나이 에이전트’ 출시…클로드·GPT도 지원",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nREpzdXVFOEI1akNMSzVqaU9vZ3JGYXNOQ21HMjNBODBSMnh1N2drX2puWTVyb0RoUE41Mk1OWUlSc2hUamZuNVVJTjI1bVZMOEpHTFZEUzg2bXFYemRKM0otcFpLWE9Ca3Z5d25GYjQ5QUNx0gF0QVVfeXFMTWdESnN1dUU4QjVqQ0xLNWppT29nckZhc05DbUcyM0E4MFIyeHU3Z2tfam5ZNXJvRGhQTjUyTU5ZSVJzaFRqZm41VUlOMjVtVkw4SkdMVkRTODZtcVh6ZEozSi1wWktYT0Jrdnl3bkZiNDlBQ3E?oc=5",
@@ -52,162 +209,7 @@
     "오픈AI가 인공지능 모델 구동에 필요한 전력과 물 소비량을 측정한 첫 환경영향 보고서를 공개했습니다.",
     "현지시간 9일 공개된 보고서에 따르면, 챗GPT와 코딩 도구 코덱스의 질문 1건당 전력 소모 중간값은 0.33와트시(Wh)로, 전자레인지를 1분 돌릴 전력으로 질문 51건을 처리할 수 있는 수준입니다."
    ]
-  },
-  {
-   "date": "2026-12-10",
-   "title": "구글, '제미나이 에이전트' 출시…클로드·GPT도 쓴다",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OWEpZd1djYmpmM19Hd1VqRHZ3MllSUmJaN0RZNUtBanlTWFdNVW10V285VXQ5Vi1RYm1sQlA2c1huT0Z3YmVHazAtcFp3bTFOVkxKUlExTWJTdw?oc=5",
-   "source": "파이낸셜뉴스",
-   "published": "2026-12-10T02:00:00.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "title": "구글, 기업용 AI 에이전트 출시···클로드·GPT 품는다",
-   "link": "https://www.seoulfn.com/news/articleView.html?idxno=645449",
-   "source": "서울파이낸스",
-   "published": "2026-12-10T01:58:37.000Z",
-   "lines": [
-    "[서울파이낸스 이도경 기자] 구글이 기업용 인공지능(AI) 에이전트 서비스를 글로벌 시장으로 확대하며 AI 에이전트 시장 공략을 본격화한다.",
-    "반복 업무를 전담하는"
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "title": "구글, 기업용 ‘제미나이 에이전트’ 정식 출시…GPT·클로드도 지원",
-   "link": "https://www.joongangenews.com/news/articleView.html?idxno=570099",
-   "source": "중앙이코노미뉴스",
-   "published": "2026-12-10T01:30:00.000Z",
-   "lines": [
-    "[중앙이코노미뉴스 윤남웅] 구글이 이용자를 대신해 업무를 수행하는 인공지능(AI) 에이전트 서비스를 전 세계 기업 고객으로 확대한다.",
-    "외부 업무용 소프트웨어 연동"
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "title": "미디어밸릿, 챗GPT, 클로드와 브랜드 자산 연결하는 MCP 서버 공개",
-   "link": "https://aimatters.co.kr/news-report/65174/",
-   "source": "AI 매터스",
-   "published": "2026-12-10T01:03:41.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "title": "오픈AI가 공개한 챗GPT 전력 소비량…짧은 질문과 긴 작업 차이는",
-   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721871",
-   "source": "디지털투데이",
-   "published": "2026-12-10T00:50:45.000Z",
-   "lines": [
-    "[디지털투데이 홍진주 기자] 오픈AI가 챗GPT와 코덱스(Codex)의 요청당 전력 소비량 추정치를 공개했다.",
-    "일반적인 요청의 전력 사용량은 0.33와트시(Wh) 수준이지만, 처리 시간이 긴 작업이 포함되면 평균 사용량은 2.9와트시까지 높아지는 것으로 나타났다.",
-    "생성형 인공지능(AI) 서비스의 전력 소비가 요청의 길이와 복잡도에 따라 크게 달라질 수 있다는 점을 보여주는 수치다.9일(현지시간) 블록체인 매체 더 디파이언트에 따르면, 오픈AI는 자체 연구를 통해 챗GPT와…"
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "title": "구글 클라우드, 기업용 '제미나이 에이전트' 출시···특화 멀티모델 제공",
-   "link": "https://www.globale.co.kr/news/articleView.html?idxno=42163",
-   "source": "글로벌E",
-   "published": "2026-12-10T00:39:53.000Z",
-   "lines": [
-    "구글 클라우드가 세계 기업 고객을 대상으로 웹과 모바일 환경에서 작동하는 단일 범용 업무 솔루션 제미나이 에이전트(Gemini agent)를 출시하고, 특화 에이전트와 멀티 모델, 엔터프라이즈 보안 체계를 결합한…"
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "title": "‘세계 최고’라던 GPT-6, 출시 석 달 성적표···장애·성능·안전성 논란 가속",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wTnpjM2ZJZjdpNHJTM2NjRWpPOEZQVjRnWThUVzAtNXc3bDEtZWp2Mmtsc0FoNGwxa1lzUUREVFlaNTNac1R3LTZfaFozdGZiVE5PV2syZ1o0ckMtQUNFNDh3MjBfSVUyZzNiSVdCeGbSAXRBVV95cUxQTGsxN1phZk9ZSHc5b1JOZ3U0TmV1cHFEQ3ZXaVd5S2RQQ3lTU284S0VlMHhwWjZEVmEtNlVoRGpERDk4SkJIZ19neTFWdXgtNlE4X2lMMm1sVXFqUDdfbGtoaGt1X2RGVHVncVk5djhxa1gyaA?oc=5",
-   "source": "이뉴스투데이",
-   "published": "2026-12-09T23:00:00.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Anthropic, 공유 아티팩트 재사용을 위한 Claude Explore 베타 출시",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRVVNeXE0b3hNM1VYUnJYdG1wQzAwVXhldG5oMUxmVzBBZG1NcE5CTTBtTk15WGVNc0QybE83Ul8yVmRTekllVnJBYy1obEFZaW5UNnBoVEdRYzdCVVl1QU9uc0N1bWMxMjI3VmIxaDRoM2FOSUI2U19pUjJ2NW56Sl9pZUJpUWZJY2VmQzRRSGo0RGI2VkFj?oc=5",
-   "source": "Unite.AI",
-   "published": "2026-12-09T19:58:05.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Rivian, Claude 통합 추진하고 차량용 신규 AI 기능 미리 공개",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObG0yT2U4YnVwS0Y1Z1RrWVJ5SVZHaUdKTmljUm1Rd3g5bmRtRTNCZGo3anlHa2RUenhLVjZhY2Q5d2RRSkRhYTR3LVVFanhmMTFpNmVPY1FWRXJMUVRlLTVfTU14ajR3LV9Ra3NoZjNOTDJBZU9RNW5xcnJ1MHhvOHlRZjd4dVNTeEdXSno5TmNmcGtfQkFOTA?oc=5",
-   "source": "Unite.AI",
-   "published": "2026-12-09T19:20:03.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Google, 업무용 Gemini 에이전트 글로벌 단계적 출시 시작",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaURWcVdVLUhLUmJsMEhmODB5RDgtSk5PRVJhU3pfVDJzeXY2aHYwc2M5MGl1VUJoT1l6OTBlX2RqdmxZTlNuQ0I3OFVXc3ZSX01LWjB2eG9XQTFwSE9BMzZUQlBXMldrWjVmUGdicDdKV1UxbHduWDdXaHJBR3RLOU5haHk4ek9FT2o0akVB?oc=5",
-   "source": "Unite.AI",
-   "published": "2026-12-09T14:53:02.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "title": "ZoomInfo, Google Gemini agent용 플러그인 출시",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkT0pER1dtcldSS2gtZHQ2Ti1FMUFaMFI4cTRrbmxqZ3hkX0lhWllfbGVCTEpkeWlzWXFLemRSN01ZTjlxUWFaRDIzZFZUbjktazd4UHNwT2NtbHR6YklKcTRrY3JGUnBDY1BYNEhmTEM?oc=5",
-   "source": "Investing.com 한국어",
-   "published": "2026-12-09T14:53:00.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-   "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-   "source": "TechCrunch AI",
-   "published": "2026-12-09T14:30:00.000Z",
-   "lines": [
-    "Google has launched its own breed of cute little AI helpers."
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "title": "캐나다 총기난사 용의자와 챗GPT 대화 공개…\"범행 부추겨\"",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aNGRINmRpZEZmLWRkRlhlVGo3Y0RyS19sQ1BMdGF4Nm5GMTVfRmNDR21vemxDRTFBa2JBUUtJSkZUU1c0YnIxVll5QVZ4eDFYMmphUF9GNm1ZY3VXcTFfSGl3NGg2b3c50gFuQVVfeXFMUEsxeEZQLWM0cDBqYkhycWpSU3VUa09IZTIxUWcxN0tEWHViSHhtSGZLbUJIaGJaRnVCSFZFanlzWmhXc0stb1VTYmRSYnQtZ09ZOTJkZGhEeDBTUHB3VjJfZk9DanoxdW9ldVd2bXc?oc=5",
-   "source": "머니투데이",
-   "published": "2026-12-09T08:34:18.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "title": "카페24, 챗GPT 광고 연동 서비스 출시",
-   "link": "https://www.mt.co.kr/stock/2026/12/09/2026120914104443862",
-   "source": "머니투데이",
-   "published": "2026-12-09T05:58:55.000Z",
-   "lines": [
-    "글로벌 전자상거래 플랫폼 카페24는 AI(인공지능) 자사몰 운영자들이 챗GPT 기반 광고를 활용할 수 있는 서비스를 출시했다고 9일 밝혔다.",
-    "사업자는 카페24 쇼핑몰 관리자 내 '챗GPT 광고' 메뉴에서 챗GPT 광고 계정으로 로그인한 뒤 계정 조회·관리 권한을 승인하면 된다."
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "title": "카페24, 챗GPT 연동 광고 서비스 출시",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44YlJkRUVRMEJUaEhIOXFtQ19ubW5VX19hLWtRd1B5RXY3OVYyb0otNmQxQnZyQzZXTTBDY3BkTEN5eHBhUC10Y2lGb0NXYzBTbDhjb3ZrMTk4UUZoNzV2TVViU1lPVGZNM016NWlSRE85dE0?oc=5",
-   "source": "디지털투데이",
-   "published": "2026-12-09T04:58:29.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
   }
  ],
- "updated": "2026-12-10"
+ "updated": "2026-12-11"
 }
