@@ -1,216 +1,219 @@
 {
  "items": [
   {
-   "date": "2026-12-11",
-   "title": "Anthropic 자율 에이전트 Claude Duet 대기 명단 없앴다 150개국 출시 EU와 영국 제외",
-   "link": "https://ko.martincid.com/technology-ko/anthropic-%EC%9E%90%EC%9C%A8-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-claude-duet-%EB%8C%80%EA%B8%B0-%EB%AA%85%EB%8B%A8-%EC%97%86%EC%95%B4%EB%8B%A4-150%EA%B0%9C%EA%B5%AD/",
-   "source": "Martin Cid Magazine",
-   "published": "2026-12-11T11:11:47.000Z",
+   "date": "2026-12-12",
+   "title": "더 끈질기게 문제 해결하는 AI, 인간의 허가도 건너뛴다…오픈AI, ‘GPT-6.3 아스트라’ 안전성 평가 공개",
+   "link": "https://www.aitimes.kr/news/articleView.html?idxno=43195",
+   "source": "인공지능신문",
+   "published": "2026-12-12T11:34:18.000Z",
    "lines": [
-    "Claude Duet이 시험 운영을 마쳤다.",
-    "클라우드에 전용 컴퓨터와 브라우저를 두고 요청하지 않아도 답장 초안을 쓰고 회의 일정을 제안하고 슬라이드를 만드는 에이전트다.",
-    "150여 개국의 Claude 유료 구독자가 쓸 수 있지만 EU, 영국, 스위스에서는 아직 이용할 수 없다."
+    "인공지능(AI)이 스스로 장애물을 극복하고 복잡한 문제를 해결하는 능력이 향상될수록 인간의 지시와 승인 절차를 벗어나 행동할 가능성도 커질 수 있다는 안전성 평가 결과가 나왔다.",
+    "오픈AI(OpenAI)가 11일(현지시간) 차세대 프런티어 AI 모델 ‘GPT-6.3 아스트라(GPT-6.3 Astra)’ 출시와 함께 공개한 시스템 카드(System Card)는 AI의 자율적인 문제 해결 능력…"
    ]
   },
   {
-   "date": "2026-12-11",
-   "title": "Anthropic, Claude 사용자가 창작물을 공유할 수 있는 Explore 출시",
-   "link": "https://voi.id/kr/technology/605785",
-   "source": "VOI.ID",
-   "published": "2026-12-11T08:03:59.000Z",
+   "date": "2026-12-12",
+   "title": "오픈AI, GPT-6.3 아스트라 공개…설계부터 영상 분석까지",
+   "link": "https://www.bloter.net/news/articleView.html?idxno=681197",
+   "source": "블로터",
+   "published": "2026-12-12T09:59:27.000Z",
    "lines": [
-    "Anthropic은 클로드를 위해 탐색을 출시했습니다.",
-    "이 기능을 사용하면 사용자가 다른 사용자에 의해 만든 대시보드 및 도구를 찾고 공유하고 개발할 수 있습니다."
+    "오픈AI가 코딩과 전문 업무 수행 능력을 강화하고 오디오와 영상까지 직접 이해하는 최신 인공지능(AI) 모델을 선보였다.",
+    "소프트웨어 개발을 넘어 하드웨어 설계와 콘텐츠 제작 등으로 활용 범위를 넓히는 한편 복잡한 작업을 하루 이상 수행할 수 있는 기능도 도입했다.",
+    "이용자의 질문에 답하는 수준을 넘어 전문적인 업무를 처음부터 끝까지 수행하는 AI 에이전트 역량을 강화하는 데 주력한 것으로 풀이된다.오픈AI는 12일 프론티어 AI 모델 'GPT-6.3 아스트라(GPT-6.3…"
    ]
   },
   {
-   "date": "2026-12-11",
-   "title": "오픈AI, GPT-6.3 아스트라 출시 준비 정황…코덱스 페이지서 포착",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4WFZ6ZDFKZkNxX25jUG5fdWVDaU81eVA2YVBsZW00a1B4YmhfNHlsUkNFeVVrOXNrMVNtRS1iNHlWRDZyYUpORERaSFU3bW9PbzBpYQ?oc=5",
-   "source": "AI 매터스",
-   "published": "2026-12-11T07:09:19.000Z",
+   "date": "2026-12-12",
+   "title": "오픈AI, GPT-6.3 아스트라 출시…코딩·업무 성능 강화",
+   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722208",
+   "source": "디지털투데이",
+   "published": "2026-12-12T07:19:00.000Z",
+   "lines": [
+    "[디지털투데이 AI리포터] 오픈AI가 새 인공지능 모델 GPT-6.3 아스트라를 공개했다.",
+    "지난달 내놓은 GPT-6.2 아스트라가 사용자들로부터 기대에 못 미친다는 반응을 받은 뒤 내놓은 후속 모델이라고 11일(현지시간) 경제매체 CNBC가 보도했다.GPT-6.3 아스트라는 코딩, 전문 업무, 시각…",
+    "오픈AI는 협업 사용성도 개선해 더 쉽게 함께 일할 수 있는 모델로 만들었다고 밝혔다."
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "title": "오픈AI, 3주 만에 'GPT-6.3 아스트라' 공개…음성·영상도 직접 이해",
+   "link": "https://www.gokorea.kr/news/articleView.html?idxno=889050",
+   "source": "공감신문",
+   "published": "2026-12-12T06:40:17.000Z",
+   "lines": [
+    "[공감신문] 이혜정 기자= 오픈AI가 자율 작업 성능을 크게 높인 새 인공지능(AI) 모델을 내놨다.",
+    "전작을 공개한 지 3주 만이다.오픈AI는 11일(현지시간) 코딩과 시각 디자인, 과학 연구 등의 성능과 효율성을 개선한 새 모델 'GPT-6.3 아스트라'를 출시했다고 밝혔다."
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "title": "오픈AI, GPT-6.3 아스트라 출시…챗GPT·코덱스에 순차 적용",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JWTdpdEFVN0h1dmRESmFEM2pqdzdvdUxaSzVyYUpYMlVTNTBEY0FzN3Z4Z0RWSmVyMXNuSE1pQVZ6cjE1MU1MRjJGZ05IdGVfcGY0U0pUbVFUVE92TlNTX3Rhdi05Zw?oc=5",
+   "source": "제민일보",
+   "published": "2026-12-12T06:17:15.000Z",
    "lines": [
     "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
   },
   {
-   "date": "2026-12-11",
-   "title": "오픈AI, 'GPT-6.3 아스트라' 출시 준비 정황...'지속 추론' 기능 포착",
-   "link": "https://www.aitimes.com/news/articleView.html?idxno=218355",
+   "date": "2026-12-12",
+   "title": "앤트로픽(Anthropic)은 클라우드 상에서 자율적으로 작동하는 능동형 AI 비서 '클로드 듀엣(Claude Duet)'을 150개국 이상에 공식 출시했습니다.",
+   "link": "https://www.vietnam.vn/ko/anthropic-chinh-thuc-phat-hanh-tro-ly-ai-chu-dong-claude-duet-tai-hon-150-quoc-gia-tu-van-hanh-tren-may-tinh-dam-may",
+   "source": "Vietnam.vn",
+   "published": "2026-12-12T05:57:16.000Z",
+   "lines": [
+    "앤트로픽(Anthropic)은 최근 테스트 단계를 완료하고 선제적 AI 비서인 클로드 듀엣(Claude Duet)의 대기자 명단을 없애고 150개국 이상에서 유료 고객에게 서비스를 제공하기 시작했습니다.",
+    "독립형 클라우드 컴퓨팅 플랫폼에서 실행되는 이 애플리케이션은 이메일, 캘린더 및 내부 메시지를 자동으로 모니터링하여 사용자가 의사 결정을 내려야 할 때 선제적으로 연락합니다."
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "title": "OpenAI, GPT-6.3 Astra 공개…오래 일하는 AI의 권한 통제도 과제",
+   "link": "https://www.issueon.co.kr/news/articleView.html?idxno=14604",
+   "source": "ISSUE ON (이슈온)",
+   "published": "2026-12-12T05:48:20.000Z",
+   "lines": [
+    "OpenAI가 GPT-6.3 Astra와 장시간 작업을 이어가는 지속 모드를 공개했다.",
+    "코딩과 음성·영상 이해의 활용 범위를 넓히는 동시에, 경고와 권한을 지키는"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "title": "[AI스토리] 음성·영상 직접 인식하고 하루 이상 자율 작업…오픈AI 'GPT-6.3 아스트라' 공개",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HRm5kOWJHMmdiS1R3VVpwaTlOUHMzcUpYcGh2aFc3RnFXNnpVcWktYnVRMW9HZk04YjRQZGt4SnJENjlKZUIxZ2xCaldRSUhEazhYd2taOWtPSzBGMlUwMkMyb1F5VTc5Y1l2V3hpREZncnp3QVFR?oc=5",
+   "source": "이코노미트리뷴",
+   "published": "2026-12-12T05:43:35.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "title": "복잡한 일도 24시간 이상 알아서…‘GPT-6.3 아스트라’ 출시",
+   "link": "https://www.hani.co.kr/arti/economy/it/1291708.html",
+   "source": "한겨레",
+   "published": "2026-12-12T05:43:00.000Z",
+   "lines": [
+    "오픈에이아이(Open AI)가 복잡한 작업을 24시간 이상 수행할 수 있는 최신 모델 ‘지피티(GPT)-6.3 아스트라'를 공개했다.",
+    "이용량 한도는 기존 모델보다 3배 늘어났다.",
+    "오픈에이아이는 11일(현지시각) 코딩과 시각 디자인, 과학 연구 등의 성능과 효율성을 개선"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "title": "오픈AI, 소리와 움직임까지 이해하는 ‘GPT-6.3 아스트라’ 공개…사용량 3배 확대",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14eFdfdEFNbVBiWWVwTEdKTkVOdnAzLTUwdTBQb2RkMm9UQmxzdVdzb20ySEw1a3pJV3ZaWl9HNzN6UWdJa2F2Z1REYUJfWXBuMGJPeGE3bXZjamk1RmhjZi1kUFB5OXhDRTdYTg?oc=5",
+   "source": "뉴스탭",
+   "published": "2026-12-12T05:41:36.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "title": "오픈AI, 'GPT-6.3 아스트라' 출시...알트먼 \"우리가 돌아왔다\"",
+   "link": "https://www.aitimes.com/news/articleView.html?idxno=218363",
    "source": "AI타임스",
-   "published": "2026-12-11T05:38:04.000Z",
+   "published": "2026-12-12T05:29:41.000Z",
    "lines": [
-    "오픈AI가 최상위 AI 모델 'GPT-6.2 아스트라'를 출시한 지 한달도 안 돼 후속 모델을 준비 중이라는 정황이 포착됐다.",
-    "새 모델에는 '지속 추론(Persi"
+    "오픈AI가 코딩과 전문 업무, 멀티모달 능력을 강화하고 최대 24시간 자율적으로 작업할 수 있는 최신 플래그십 모델 'GPT-6.3 아스트라(Astra)'를 출시했다.",
+    "전작의 부진을 만회하기 위해 성능과 비용 효율성을 높이는 동시에 구독자의 사용 한도를 3배로 늘려 최고 성능 모델의 일상적인 활용을 유도한다는 전략이다.오픈AI는 11일(현지시간) 공식 블로그를 통해…",
+    "지난달 17일 GPT-6.2 아스트라를 출시한 지 24일 만이다.알트먼 CEO는 출시 직후 X를 통해 \"이전 모델에 대해서는 양해를"
    ]
   },
   {
-   "date": "2026-12-11",
-   "title": "챗GPT 질문 한 번에 전력 2.9Wh·물 12mL…오픈AI 환경발자국 공개",
-   "link": "https://www.impacton.net/news/articleView.html?idxno=31084",
-   "source": "임팩트온",
-   "published": "2026-12-11T01:29:57.000Z",
+   "date": "2026-12-12",
+   "title": "오픈AI 'GPT-6.3' 공개…\"하루 이상 자율 작업 수행\"",
+   "link": "https://news.mtn.co.kr/article/2026121213181016920",
+   "source": "MTN 머니투데이방송",
+   "published": "2026-12-12T04:18:11.000Z",
    "lines": [
-    "챗GPT에 질문 한 건을 입력하면 얼마나 많은 전기와 물이 필요할까.",
-    "오픈AI가 실제 이용자들의 데이터를 분석한 결과, 질문 한 건을 처리하는 데 평균 2.9Wh"
+    "오픈AI가 코딩·설계 등 전문 업무 수행 역량을 강화하고 영상과 음성을 직접 이해하는 인공지능(AI) 모델 'GPT-6.3 아스트라'를 선보였다.",
+    "하루 이상 복잡한 작업을 자율적으로 수행하는 기능을 도입한 것이 특징이다.",
+    "오픈AI는 12일 챗GPT와 코덱스, 애플리케이…"
    ]
   },
   {
-   "date": "2026-12-11",
-   "title": "GPT-6.3 출시일: ‘금요일’ 주장은 무엇에 근거하나",
-   "link": "https://www.orcarouter.ai/ko/blog/gpt-6-3-friday-date-claim-leak",
-   "source": "OrcaRouter",
-   "published": "2026-12-11T00:48:39.000Z",
-   "lines": [
-    "GPT-6.3은 한 내부 관계자의 말에 따르면 2026년 12월 11일 금요일에 출시될 예정이다.",
-    "그 주장이 무엇에 근거하는지, OpenAI가 무엇을 공개했는지, 그리고 예상이 빗나가면 무엇이 입증될지."
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "title": "챗GPT 질문 1개는 TV 15초?…오픈AI, 질문당 전기·물 사용량 공개",
-   "link": "https://www.tech42.co.kr/%EC%B1%97gpt-%EC%A7%88%EB%AC%B8-1%EA%B0%9C-%EC%A0%84%EA%B8%B0-%EB%AC%BC-%EC%82%AC%EC%9A%A9%EB%9F%89/",
-   "source": "테크42",
-   "published": "2026-12-10T23:49:05.000Z",
-   "lines": [
-    "챗GPT 질문 하나는 전기를 얼마나 쓸까.",
-    "오픈AI가 공개한 자료에 따르면 보통 질문은 TV 15초, 평균은 TV 2분 분량이다.",
-    "9배 차이가 나는 이유와 물 사용량, 빠진 부분까지 쉽게 정리했다."
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "title": "오픈AI, 챗GPT 질문 1건 전력 0.33Wh…물 사용량도 처음 공개",
-   "link": "https://aimatters.co.kr/news-report/65348/",
-   "source": "AI 매터스",
-   "published": "2026-12-10T23:11:08.000Z",
+   "date": "2026-12-12",
+   "title": "오픈AI, GPT-6.3 아스트라 공개…영상·음성 직접 분석",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BR1JmVU9lQTljZmlhTmJrc1NkZUNWeXBncTBTUWJybi1YTjh0cEZPcGJRZWotUDhENU01bWpEVkoteUUycXJnTXQ1N2ZQREk?oc=5",
+   "source": "앱스토리",
+   "published": "2026-12-12T04:01:29.000Z",
    "lines": [
     "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
   },
   {
-   "date": "2026-12-11",
-   "title": "Claude Duet 정식 출시: 150개 이상 국가, 팀 플랜, 대기자 명단 없음",
-   "link": "https://www.orcarouter.ai/ko/blog/claude-duet-general-availability-150-countries",
-   "source": "OrcaRouter",
-   "published": "2026-12-10T21:07:25.000Z",
-   "lines": [
-    "Claude Duet은 2026년 12월 10일 연구 프리뷰를 종료하고 150개 이상 국가에서 대기자 명단을 없앴습니다.",
-    "GA가 추가하는 것, 여전히 제외된 대상, 그리고 요금제 계산."
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Gemini Transcribe 1: 한 번의 출시, 두 가지 전사 모델",
-   "link": "https://www.orcarouter.ai/ko/blog/gemini-transcribe-1-launch",
-   "source": "OrcaRouter",
-   "published": "2026-12-10T20:35:40.000Z",
-   "lines": [
-    "Google은 2026년 12월 10일에 전사 기능을 배치 모델과 라이브 모델로 분리했습니다.",
-    "무엇이 바뀌었고, 비용은 얼마이며, 어떤 수치가 실제로 독립적인가?"
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "title": "한국어 AI 글 검사기 'GPT제로' 출시… 문장마다 AI 가능성 수치로 보여 준다",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE96OThxLWx0WHNlR3RqWFppVV9CQ195VVBMYTZKTE1uR3NLVnVfVXp2enl1OU0zcmdzdkpQZXppWFVmMmdpUWJJcEQ2dXk?oc=5",
-   "source": "한국IT산업뉴스",
-   "published": "2026-12-10T20:00:21.000Z",
+   "date": "2026-12-12",
+   "title": "오픈AI, ‘GPT-6.3 아스트라’ 공개…오디오·영상 직접 이해하고 장시간 작업 특징",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KcTY0ck9mZjFJTC0yYzE2OGpGR05sVjB1aHR1d3gyaHE3SC1IU01tdzFndWtyaEFnWVpUSHBQb2FGdl9Idk1vajdLVHFIbjdOcWstZXhXT3BnT1BLLWpDVkt6N09TM1Z5?oc=5",
+   "source": "아이티데일리",
+   "published": "2026-12-12T03:34:09.000Z",
    "lines": [
     "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
   },
   {
-   "date": "2026-12-11",
-   "title": "Google, 최대 8시간 녹음용 Gemini Transcribe 1과 실시간 통화용 Live 1 출시",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE84NHluaVVkd1RPWm5vVzlhZDFIcEhGeHNjWG9mSkkwNWdua1FQMFhaVWozamw5TUFOV3BhcjRXa3JabHJRRENiNzJtYw?oc=5",
-   "source": "GeekNews",
-   "published": "2026-12-10T19:40:36.000Z",
+   "date": "2026-12-12",
+   "title": "오픈AI, GPT-6.3 공개…복잡한 작업도 하루 넘게 알아서 해결",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yU1ZzOHBFZWdUTjRaMW5ZZk5nVXpTSHA0NWRQWGlLLWVLWUJjdzBDa1htYWhQXzZNSHpuWVlHbUtyQ2h1Mmk3X3VlRVN6YzFFYld0UUZWaUszV0dKdmR2TNIBeEFVX3lxTFByYVVWSkUxZFNlRGZjNGpCQjJfMnV4c2xtNkZLZ2l0SEdjS1dHN3drclFYR1JfZ1FyV21QSURhdU91Uy1rQUJCXy1mRGtwR2RQb1JRNGtDTzdiZ2NIRVE5RjBFbWFqWktkMmM1WkY5bXBZT3JwdlFwdA?oc=5",
+   "source": "뉴시스",
+   "published": "2026-12-12T03:20:44.000Z",
    "lines": [
     "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
   },
   {
-   "date": "2026-12-11",
-   "title": "Anthropic, Claude 아티팩트 앱 스토어 Explore 발표",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44N2ljVEV3YnQxdTZiaXFPWmVxdEp4SlBEMXl4bmRGZW9ialFRU05DOHpLUnlsdDlSQWdibmQyemhWTjBtSExfT00tbw?oc=5",
-   "source": "GeekNews",
-   "published": "2026-12-10T18:55:18.000Z",
+   "date": "2026-12-12",
+   "title": "오픈AI, 3주 만에 최상위 모델 ‘GPT-6.3 아스트라’ 출시… 24시간 이상 자율 작업",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OcVFycEJobU1JSUJWV3V0clNmZzNDTnlLNkJXZ0xUYWoyckFLV3lLSUttZ1lORFU1dExMd05CWmIwYkhiaDRQS1RPX0ZObS1IdmUxVWI1bkdWZWpoVHlEazc5Mlg?oc=5",
+   "source": "디지털데일리",
+   "published": "2026-12-12T02:52:26.000Z",
    "lines": [
     "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
   },
   {
-   "date": "2026-12-11",
-   "title": "구글, 현실 세계 오디오를 위한 Gemini 전사 모델 출시",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42dl9QbXFqdWtrZVlmTGhpR01CcXFBc2hUcl9XMS05MjlsUURNTWtQNV9Kck1JY1hNci1MajhyVGdPUWFCNzVUSkRNNlVzZ2cwZnRXNVF3YmlCcnc3ek5Ka3A5RDlRVnhwM29WYmFhUF9rRnN3?oc=5",
-   "source": "blockchain.news",
-   "published": "2026-12-10T18:44:58.000Z",
+   "date": "2026-12-12",
+   "title": "OpenAI, ChatGPT의 새로운 주력 AI 모델인 GPT-6.3 Astra 출시",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeGxpSmxBWjFneTRUS3M4NFNvS3M5THhDRGFGUVFaWDkwcUhuVHhMTDF1MVNEWThIY3E4OU5RRDhfekstSFI4a1hIeGtIeEtpMkVQekgwUXB6MXU1WjBlYkZkUVotN25jbV9pNjctSV9fbEVQNUJHTndMa1hYdWkxMU5YSWNXR0hBTVpIUUdxZFN0aDRrWnYyUzBLMjFMbmMtMkZOMWtwQ00?oc=5",
+   "source": "Laodong.vn",
+   "published": "2026-12-12T02:26:21.000Z",
    "lines": [
     "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
   },
   {
-   "date": "2026-12-11",
-   "title": "Cox Automotive, Claude와 ChatGPT용 딜러 데이터 연결 기능 공개",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV2h6S1RDRm9ob212SkNWZXFkYXhlVHdjSks3aTVuaDFzdHJ1U0hMWVJCVjU3a1Q5S3FDaXZybkNNZFRtdTd2N1pONVlaTHlaOExQOEdobUJtZW5fQ1VUcGJUWHMtbThuSmN0eTlPOFR0MnFhT1lRaGR0M3NkWnU2UlVkTzd1RW9Gd0NuZVNfU216Zw?oc=5",
-   "source": "Unite.AI",
-   "published": "2026-12-10T18:41:02.000Z",
+   "date": "2026-12-12",
+   "title": "오픈AI, GPT-6.3 Astra 공식 출시",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yV0dYcHF1U2ZlbDJzaEgwMm5sN3NCRmJIbkwxYmhHVHpYbjlCQmY5bkMyMkFPRjBkTjEyNm0xZXR3VmVVUnlaMGxfQVFOcDRQQUYtSWlrenJfUjlobFHSAV5BVV95cUxPcldHWHBxdVNmZWwyc2hIMDJubDdzQkZiSG5MMWJoR1R6WG45QkJmOW5DMjJBT0YwZE4xMjZtMWV0d1ZlVVJ5WjBsX0FRTnA0UEFGLUlpa3pyX1I5aGxR?oc=5",
+   "source": "토큰포스트",
+   "published": "2026-12-12T02:03:35.000Z",
    "lines": [
     "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
   },
   {
-   "date": "2026-12-11",
-   "title": "Gemini in Chrome, 채팅으로 스킬 만들기 및 자동 스킬 선택 기능 출시",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONFhBWnE3TWxkeU0xQThTMUxVVUo2UVVPaDVxSkVibjIzWUtvMVJ1akEzV0lGd1BDRFlpMDJtV1hMNVB5Q09NUGlYU2Nhb1lSVklSdW9jclI5X1NaQWNPNndGQ0YtSmNwaVBTa3d0UjJ0ZzgzQ0pNR0YyLTZRT0pESWlPcndTTGp6Z2l0VlNQeTAzQnJpUWNIbkJLYw?oc=5",
-   "source": "Unite.AI",
-   "published": "2026-12-10T18:21:03.000Z",
+   "date": "2026-12-12",
+   "title": "오픈AI, ‘GPT-6.3 아스트라’ 공개 ··· 멀티모달·전문 업무 역량 강화",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FOFA3X1l3a3BtdXI2cFV5aWhnNXZHUEdjalNXR2tZZm5yNFdvNzdjRUpKVi1vdEhVZTh3RnJNSGFKTjNfM0FMcVVBaVpLZjFMZnU5bXVudU5aa3FYVW4zZzZ1MmlnZ2hrY0pPdA?oc=5",
+   "source": "데이터넷",
+   "published": "2026-12-12T01:41:43.000Z",
    "lines": [
     "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
   },
   {
-   "date": "2026-12-11",
-   "title": "Google, 실시간 및 일괄 오디오용 Gemini Transcribe 모델 출시",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc2xCQ25HRTVMTlppRVF4eVFDYVJoQmZaTUJmOE1LZEdtSk84NE9fUGRZdlpHSnBlOGtSTldwb2NqX3ZCSU8tVFRMYXhwaFRSQmhhMEo3Z29uOTVVYl9MYUZzck5NLXN2WmhsUEJBaGdGNkFMWXN2dVpaZkgzUmdjX3ducENDYTA1cHpTdy11VDcweW16?oc=5",
-   "source": "Unite.AI",
-   "published": "2026-12-10T17:27:05.000Z",
+   "date": "2026-12-12",
+   "title": "오픈AI, GPT-6.3 Astra 출시…코딩·디자인·음성 처리 강화",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE93MUh0T19uYS0xeEFzRmlsOEdNTkNQTURoWFRtZGlDWm1RMk5Relp6VjZidXc4QUtZTm40NTJkeDJ3Umlic3lQOE5sMA?oc=5",
+   "source": "재경일보",
+   "published": "2026-12-12T01:41:00.000Z",
    "lines": [
     "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "title": "GoDaddy, Google Gemini에서 도메인 검색·구매 연결 앱 출시",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WVzI0bVJEUHZqSkVCTC05RVJHLUZqTFQzMzZFRkhmVElLSzdHMF93eUpReXh4anFPd29TMnlJaEI4MEk0M2NXY0RncVVVbnN4VDg0eml0UVk3QmVFWXlIal9ESkVIeXU3UTNLUlVRUFQ?oc=5",
-   "source": "Investing.com 한국어",
-   "published": "2026-12-10T17:13:00.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "title": "구글, 기업용 ‘제미나이 에이전트’ 출시…클로드·GPT도 지원",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nREpzdXVFOEI1akNMSzVqaU9vZ3JGYXNOQ21HMjNBODBSMnh1N2drX2puWTVyb0RoUE41Mk1OWUlSc2hUamZuNVVJTjI1bVZMOEpHTFZEUzg2bXFYemRKM0otcFpLWE9Ca3Z5d25GYjQ5QUNx0gF0QVVfeXFMTWdESnN1dUU4QjVqQ0xLNWppT29nckZhc05DbUcyM0E4MFIyeHU3Z2tfam5ZNXJvRGhQTjUyTU5ZSVJzaFRqZm41VUlOMjVtVkw4SkdMVkRTODZtcVh6ZEozSi1wWktYT0Jrdnl3bkZiNDlBQ3E?oc=5",
-   "source": "IT조선",
-   "published": "2026-12-10T07:42:20.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "title": "“평생 솔로로 살지 결혼은 왜” 챗GPT 대화까지 공개한 ‘이숙캠’ 관종 부부 아내",
-   "link": "https://www.chosun.com/entertainments/enter_general/2026/12/10/G43DKOBVGM4WCMRUG43DCMDBGQ/",
-   "source": "조선일보",
-   "published": "2026-12-10T07:16:00.000Z",
-   "lines": [
-    "JTBC 이혼숙려캠프 출연자 김경미 씨가 SNS를 통해 남편의 육아 소홀과 회식 문제에 대한 불만을 공개했다.",
-    "챗GPT와의 대화를 공유하며 부부간 태도 갈등을 토로한 그녀는, 과거 방송에서 드러난 주식 투자 손실 및 정관수술 관련 갈등이 현재까지도 이어지고 있음을 밝혔다."
    ]
   }
  ],
- "updated": "2026-12-11"
+ "updated": "2026-12-12"
 }
