@@ -1,212 +1,210 @@
 {
  "items": [
   {
-   "date": "2026-12-14",
-   "title": "'모두의 AI', 챗GPT 무료 버전급 성능으로 공개",
-   "link": "https://www.mydailybyte.com/littlebit/news/715fba49-b2c9-4cf0-bc9c-8e6961fa7e3d?iscd=017670",
-   "source": "데일리바이트(DAILY BYTE)",
-   "published": "2026-12-14T08:51:19.000Z",
+   "date": "2026-12-15",
+   "title": "네오사피엔스 AI 음성 ‘타입캐스트’, 챗GPT 플러그인 출시",
+   "link": "https://www.sentv.co.kr/article/view/sentv202612150168",
+   "source": "서울경제TV",
+   "published": "2026-12-15T06:05:47.000Z",
+   "lines": [
+    "대화형 보이스 인공지능(AI) 기업 네오사피엔스는 자사 AI 목소리 콘텐츠 제작 플랫폼 ‘타입캐스트’가 챗GPT에 플러그인으로 추가됐다고 15일 밝"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "title": "오픈AI(OpenAI), 말 한마디로 PC 움직인다…챗GPT ‘스카이다이브’ 공개",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=851989",
+   "source": "제민일보",
+   "published": "2026-12-15T04:39:48.000Z",
+   "lines": [
+    "생성형 인공지능 시장을 주도해 온 오픈AI(OpenAI)가 컴퓨터 사용 방식 자체를 바꾸는 새로운 기술을 선보였다.",
+    "질문에 답하거나 문서를 작성하는 수준을 넘어 이용자의 음성 지시를 받아 소프트웨어를 직접 조작하는 단계로 사업 영역을 확장했다.오픈AI는 14일(현지시간) 공식 홈페이지를 통해 챗GPT(ChatGPT)의 신규…",
+    "애플의 맥OS 환경에서 먼저 서비스를 시작하고 마이크로소프트의 윈도우 운영체제로 지원 범위를 확대할 계획이다.스카이다이브의 핵심은 실시간 화면 인"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "title": "\"말만 하면 맥이 알아서\"…오픈AI, 챗GPT '스카이다이브' 공개",
+   "link": "https://www.ittimes.com/news/articleView.html?idxno=88506",
+   "source": "IT타임스",
+   "published": "2026-12-15T04:31:05.000Z",
+   "lines": [
+    "오픈AI(OpenAI)가 이용자의 말 한마디로 컴퓨터 화면을 스스로 파악하고 복잡한 작업을 수행하는 차세대 인공지능(AI) 인터페이스를 공개했다.",
+    "마우스와 키보드로 작업 단계를 조작하는 대신, 원하는 일을 말하고 실행 과정을 지켜보며 필요한 내용을 추가로 요청할 수 있는 시스템이다.오픈AI는 맥(Mac)용 챗GPT 데스크톱 앱에서 화면 내용을 실시간으로…"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "title": "오픈AI 챗GPT ‘스카이다이브’ 공개…한국 맥 이용자는 프로부터",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HekZTWjI0T3ZWenFMNTh5YU9qVUlPTDRIS0REYzgzek9yTW15b29EWDlZWW5RTVNZenZvNnFiTHpMY25vbEhFbEtKMVJyZTJzRW9DXzNQN2xtZzJmOG1rVTV4alI2V0U?oc=5",
+   "source": "제민일보",
+   "published": "2026-12-15T04:07:52.000Z",
    "lines": [
     "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
   },
   {
-   "date": "2026-12-14",
-   "title": "오픈AI, GPT-6.3 아스트라 공개…영상·음성 직접 이해하고 장시간 작업",
-   "link": "https://www.youthassembly.kr/news/1071718",
-   "source": "유스연합",
-   "published": "2026-12-14T03:35:09.000Z",
+   "date": "2026-12-15",
+   "title": "생성형 AI 기반 모델 랭킹 2026 발표. 종합 1위는 GPT, 급상승 1위는 올해 등장한 Meta의 Muse",
+   "link": "https://note.jp/n/ne6123e31af99?hl=ko",
+   "source": "note株式会社",
+   "published": "2026-12-15T04:00:00.000Z",
    "lines": [
-    "자료사진 (출처: Pixabay/namair).",
-    "기사에 등장한 서비스나 실제 현장 사진이 아닙니다.오픈AI가 11일 새 주력 모델 ‘GPT-6.3 아스트라’를 공개했다.",
-    "코딩과 시각 디자인, 전문 업무의 복합 과제를 겨냥한 모델로, 챗GPT와 코덱스, 개발자용 API에 순차적으로 제공한다."
+    "note에 게시된 기사를 바탕으로 집계한 생성형 AI 기반 모델 랭킹 2026을 발표했습니다.",
+    "종합 부문 1위는 GPT(ChatGPT, Codex 등)로, 2년 연속 선두를 차지했습니다.",
+    "작년 4위였던 Claude는 2위로 올라섰으며, 기사를 작성한 사람의 수는 전년 대비 약 11배 증가했습니다."
    ]
   },
   {
-   "date": "2026-12-14",
-   "title": "오픈AI GPT-6.3 아스트라 출시···나스닥100 편입 앞둔 앤트로픽 주식에 관심 집중",
-   "link": "https://kr.benzinga.com/news/usa/stocks/%EC%98%A4%ED%94%88ai-gpt-6-3-%EC%95%84%EC%8A%A4%ED%8A%B8%EB%9D%BC-%EC%B6%9C%EC%8B%9C%EB%82%98%EC%8A%A4%EB%8B%A5100-%ED%8E%B8%EC%9E%85-%EC%95%9E%EB%91%94-%EC%95%A4%ED%8A%B8%EB%A1%9C/",
-   "source": "Benzinga",
-   "published": "2026-12-14T02:26:15.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "title": "오픈AI GPT-6.3 아스트라 공개, 영상과 음성 직접 분석에 24시간 자율 작업 지원",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1MU8ySmZCdGpidGJWN0lCUDZvR2JPellaUWp4R3VOdVhoOWpCa3pWR3JfUGZfODROSWEzc1Nwem51N01IREZmMEx2czk5aGZ5SndlYUpwbjR1TjBndXU2cldzdw?oc=5",
-   "source": "보드나라",
-   "published": "2026-12-14T01:18:50.000Z",
+   "date": "2026-12-15",
+   "title": "오픈AI ‘스카이다이브’ 공개…챗GPT가 맥 화면 실시간 조작",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zcGxyNmhrQkl3QlJzUURpNVBXSHFvcVdBVHpJV1Jqb2dzUjQyLVFBZXRDa1o3WXRWdFc4c0plTE5WTzZ3dmszTk5kbGJIY1FjNDRHMFZZV09idDZ0QVFqZGFkcmJSaUw3LUN0elVnV1Rxdw?oc=5",
+   "source": "사이언스모니터",
+   "published": "2026-12-15T02:38:18.000Z",
    "lines": [
     "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
   },
   {
-   "date": "2026-12-14",
-   "title": "오픈AI, GPT-6.3 아스트라 공개…AI 기기 연내 공개는 미뤄",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hYThTdHBzdnVCNkg0Tk1tZWJaV0lTRHlSTkVMLWgzVGdMNlRaVEZNNHVDRnU5T25KUHhRVzBHX211dEF2RzdxNzZmMDVXUHRqVnZZMzQzYXFhMkJ3eWc?oc=5",
-   "source": "스타트업레시피",
-   "published": "2026-12-14T01:00:03.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "title": "주간 기술 뉴스: 브로드컴의 AI 급등세, 오픈AI의 GPT-6.3 아스트라 출시 외",
-   "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQOVcySlhQMW5UaXpGaUt1U1pEbmhDWXh6U3V2S3UzQ2hpNXhYMEYzcTBrMnJja1dQeUxXd3MzVy1kRVc5aWpYdGpvd0t3UzJ6VnlUWE1zNjh6amx6UmlnVmFXanRaclpmM2xwZnJRbFZFNmNESS1hWHE3UG1RRmpXbGp4ZUtITWswNDRrSFFBVEM1N0FsZEI3bVJ0b054QzA1eFY5UXBYZnhhcEpObm53RkFxUUpVd3VsaHVOTjZNcjkyT05INk0yT0NjMndDc241bjNxaDFYOU1zaHVHd2VDTkZTMlg3SzhDMTdMZl96endkT0NYU2pXN05ib2NxWXZSUjM5ZS1ua0wwVmU4SlVEcVBWNlBIY242dERiaC1wdHphakJ2d1dVWl9BMnhOVW5EQW01cFNVUzRlNFZ2RTVNdkJvbDV4UGR4dmNmTHVBaHQ?oc=5",
-   "source": "Benzinga",
-   "published": "2026-12-14T00:18:32.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "title": "오픈AI, ‘GPT-6.3 아스트라’ 공개…오디오·영상 직접 인식",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ESjlMTUlqcFdBdFZpWUNGSmtURXJKS1hGWEN2MkUtSllHWDNxSVc1UHdoZWd1RTBLeERRS1I1MzY3RjZfZzBKSkx5anN1YkU1a0gzT1d3?oc=5",
-   "source": "e4ds news",
-   "published": "2026-12-13T23:57:00.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "title": "오픈AI, GPT-6.3 아스트라 전격 공개",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DOTNYZXRTQXNfQTdmUU9YRGd6N2lMaEFTN0hCVlBNbEhlcURvbVl4NWpWTFE3SXdWazNaMC1GT3NmZk5Md20tWTNIdWtuNlNVVTRUVFZGX25LYVY2SU5icHdqRVJiM1VqZVVZ?oc=5",
-   "source": "kmjournal",
-   "published": "2026-12-13T22:28:44.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "title": "오픈AI, 영상·음성 직접 이해하는 'GPT-6.3 아스트라' 공개",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CYzJXZ2U0MEg3TnJvSzM5cUxlNUFCZW1LOXVzTWtJcW5MV29sX3VvYk04UjF1SlVkV2tyWGZIWEprREFtSlZSdW52TlFNZ2k0cHctLUl6Mk9aMFUwaUJ3?oc=5",
-   "source": "포커스온경제",
-   "published": "2026-12-13T21:54:05.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "title": "[해설] 챗GPT ‘GPT-6.3 아스트라’ 공개…회의 녹음·보고서에 어떻게 쓰나",
-   "link": "https://www.outsourcing.co.kr/news/articleView.html?idxno=204595",
-   "source": "아웃소싱타임스",
-   "published": "2026-12-13T21:17:56.000Z",
-   "lines": [
-    "[아웃소싱타임스 김민수 기자] 오픈AI가 복잡한 문서 분석과 소프트웨어 개발에 쓰는 ‘GPT-6.3 아스트라’를 공개했다.",
-    "새 모델은 영상 속 움직임과 소리를 함"
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "title": "오픈AI, 'GPT-6.3 아스트라' 공개…코딩·설계부터 오디오·영상 분석도",
-   "link": "https://www.efnews.co.kr/news/articleView.html?idxno=134739",
-   "source": "파이낸셜신문",
-   "published": "2026-12-13T08:38:40.000Z",
-   "lines": [
-    "오픈AI가 코딩과 시각 디자인, 전문 업무 수행 능력을 강화하고 오디오와 영상까지 직접 이해하는 차세대 인공지능(AI) 모델을 선보였다.",
-    "장시간 자율적으로 작업을 수행하는 기능도 도입해 AI의 실무 활용 범위를 확대한다는 전략이다.오픈AI는 12일(현지시간) 프론티어 AI 모델 'GPT-6.3 아스트라(GPT-6.3 Astra)'를 공개했다고…",
-    "신제품은 복잡한 과제를 처음부터 끝까지 수행하는 능력과 이용자의 의도 및 피드백을 반영하는 협업 능력을 강화한 것이 특징이다.챗GPT(ChatGPT)와 코덱스(Codex), A"
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "title": "오픈AI, 소리와 영상 직접 이해하는 'GPT-6.3 아스트라' 공개",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DaXVaMjdsWDNTSHAwSnNtRjRNWmFOUmlKdXZ4X2ZxWUlCOFkxNDNHUDN5ZVpIeF93YXdGM2lIckRjakZRNzRIWXBBREZ5cmg1OGk0WW1xNkdMc3hsZWdkS3V2UlZvd1FBT1HSAW9BVV95cUxOR0RCcS1wMTRaMVdxcnJuQ19obElWOTB1aXFfM29qbkdyb1FUVTdGbWg1akFKYUJpSEVLUENycTNuNm5hR3lzeUliOEN4QlFHVnlCNUpMaWU5M0w1aVlLZDBhMU9SNEc2NnNQN3o4LVE?oc=5",
-   "source": "테크수다",
-   "published": "2026-12-13T07:30:44.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "title": "오픈AI, GPT-6.3 Astra 공개… 장시간 자율 작업하는 AI 에이전트 기능 강화",
-   "link": "https://newsyonhap.com/news/146177",
-   "source": "뉴스N연합",
-   "published": "2026-12-13T07:30:41.000Z",
-   "lines": [
-    "오픈AI가 복잡한 코딩과 전문 업무를 수행하고 장시간에 걸쳐 작업을 이어갈 수 있는 새로운 플래그십 인공지능(AI) 모델을 공개했다.오디오와 영상을 분석하고 복잡한 과제를 장시간 수행하는 차세대 AI 에이전트의…",
-    "(AI 생성 이미지) 오픈AI는 11일 코딩과 시각 디자인, 엔지니어링, 전문 업무 수행 능력을 강화한 'GPT-6.3 As"
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "title": "[AI서머리] 오픈AI, ‘GPT-6.3 아스트라’ 공개‧바우투유, 아시아 9개 도시 웨딩 플랫폼 확장",
-   "link": "https://startuprecipe.co.kr/archives/5844697",
-   "source": "스타트업레시피",
-   "published": "2026-12-13T05:56:37.000Z",
-   "lines": [
-    "오픈AI, ‘GPT-6.3 아스트라’ 공개 오픈AI가 코딩·시각 디자인·전문 업무 성능을 끌어올리고 오디오와 영상을 직접 인식하는 프론티어 모델 ‘GPT-6.3 아스트라(GPT-6.3 Astra)’를 12일"
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "title": "오픈AI, GPT-6.3 Astra 공개… 코딩·분석부터 장시간 프로젝트까지",
-   "link": "https://www.eanews.kr/news/1080378",
-   "source": "얼리어답터뉴스",
-   "published": "2026-12-13T05:22:04.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "title": "오픈AI GPT-6.3 아스트라 공개 “소리·움직임 직접 이해\"",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJYXNTYmFjcWtPbzJLY1BNYWJPNWo0V3RQUF9MTWdvc05rTXR4MElBNjUzWS1FOFFRMlhXVzBjb3dIZVFLdmhGU0VaSnpNSXJOTkRIMjhiNzgyWU4xaVpsbHI1NmFzaHB6NEJNeg?oc=5",
+   "date": "2026-12-15",
+   "title": "타입캐스트 목소리 챗GPT 안으로 들어가…네오사피엔스 공식 플러그인 출시",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IYjhzcEFxNzdJVVUxOTJpd3VwSk1LYjQtS0h5aGpnVVJHMkRQeTh2dkFWNVlid2pnSWZVMUNQTEJRamNCazdQUlpvN1phSzV6dTBBaTNDUkNNelVhWDAwQVNhV0JLcWdfSjZsdQ?oc=5",
    "source": "ER 이코노믹리뷰",
-   "published": "2026-12-13T03:58:46.000Z",
+   "published": "2026-12-15T02:30:00.000Z",
    "lines": [
     "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
   },
   {
-   "date": "2026-12-13",
-   "title": "오픈AI, GPT-6.3 공개···복잡한 작업 최대 24시간 수행",
-   "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=410184",
-   "source": "투데이코리아",
-   "published": "2026-12-13T02:38:41.000Z",
+   "date": "2026-12-15",
+   "title": "\"말로 컴퓨터 조작\" 오픈AI, 챗GPT ‘스카이다이브’ 공개…주요 기능 살펴보니",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFByUXRzcGJpdzRmdUZRdmZ5RWNFeERLYWUybVRpTFlFYTZIOTZQaHpBN1BZZkRDZzd3aHgzNW5Vd2Z0ZXZWamJrVk9OVGhSYm1XZTZtWjNsMzE?oc=5",
+   "source": "블록미디어",
+   "published": "2026-12-15T01:48:42.000Z",
    "lines": [
-    "투데이코리아=이다인 기자 | 오픈AI가 영상과 음성을 직접 분석하고 코딩·설계 성능을 높인 새 인공지능(AI) 모델을 공개했다.",
-    "한 번 맡긴 작업을 수 시간 이어"
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
   },
   {
-   "date": "2026-12-14",
-   "title": "게시 버튼 누르기 전 마지막 독자가 되어 본다, GPT제로로 살피는 공개 직전 원고의 허술한 구석",
-   "link": "https://www.patrontimes.co.kr/news/585050",
-   "source": "패트론타임스",
-   "published": "2026-12-13T02:05:20.000Z",
+   "date": "2026-12-15",
+   "title": "말만 하면 알아서 척척…챗GPT·제미나이 ‘신기능’ 공개",
+   "link": "https://news.jtbc.co.kr/shorts/ND10784959",
+   "source": "JTBC",
+   "published": "2026-12-15T01:48:19.000Z",
    "lines": [
-    "붙여넣기 한 번으로 전체 수치와 감지된 문장을 확인하고, 하루 3회 무료와 1만 자 한도, 참고용 추정치라는 한계까지 짚는다"
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
   },
   {
-   "date": "2026-12-13",
-   "title": "오픈AI, GPT-6.3 아스트라 공개…오디오·영상 직접 인식",
-   "link": "https://www.ajunews.com/view/20261213103717091",
-   "source": "아주경제",
-   "published": "2026-12-13T01:41:36.000Z",
+   "date": "2026-12-15",
+   "title": "타입캐스트 챗GPT 플러그인 출시…“30대 여성 음성 만들어 줘”",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0waUZoT09BVGFzcGpLSDhsMlZlSjZyYWNRZ29wcW56XzRKV01ZM01Hb0cxbG96VHN2Z0xBYW9BQkx6SUJjbUs4VDNLSjJzNmJLMVBHcTJlUFEyVUdaOTZXRzdzRS0?oc=5",
+   "source": "디지털데일리",
+   "published": "2026-12-15T01:37:46.000Z",
    "lines": [
-    "인공지능(AI) 기업 오픈AI가 코딩·시각 디자인·전문 업무 성능을 높이고 오디오, 영상까지 이해하는 AI 모델 GPT-6.3 아스트라를..."
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
   },
   {
-   "date": "2026-12-13",
-   "title": "오픈AI, 영상·음성 직접 이해하는 ‘GPT-6.3 아스트라’ 공개",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTm11YUNzOVdzR1ZqU2J6Z3Y1WVFwVzZYd0Q5b2k0SHdlc1p3ZWRiOHdZWUhBS2NQQ0tlZVVxdFNIVkdCNWx3T19oeDYwUEYxMUFHZEstdHVlOEZGWFItVWxEa1RVQ1hmUXJhMFFSX0Vva0RIcVJ5WmVfd2dkUDhESGhn0gGWAUFVX3lxTFAyaC1WNzl6d1FHN0JCUzRDb1V6M2FxOFZxU2xjUWpzUmphZ3ZKTWx4VGNCeVZ0UFRTV1hDNkpsOU95MXFGTVZCQUI2VlhJRkpycnlpN1BBUHVZS25uNlpNMVZrd29ZenFXY2JJZnpuY1h1cDZOLThTck9ubHNGblBPbG4zdlQ2dy1iYmZQUGlhcTJVb0JMQQ?oc=5",
+   "date": "2026-12-15",
+   "title": "[특징주] 네오사피엔스, 타입캐스트 챗GPT 플러그인 출시.. '상한가'",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTWxERHVIcG5mcWJ3WndudGs0R3p5UWkwM21sbWM3NFpra2FBSFNLbFgtTlN6Sy1lX0wxeHNYQ2EtOF9xSWNqSkJKRU5NSExES3VUV3BKVWViNnF1WU1DNzZxaGROODNFcFdobm1qbmg5aERpRDdzTE5UM0NyR2s2akNyc1I?oc=5",
+   "source": "글로벌이코노믹",
+   "published": "2026-12-15T01:37:29.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "title": "네오사피엔스, 챗GPT 연동 음성 변환 기능 공개에 상한가 기록",
+   "link": "https://www.datatooza.com/article/202612151035587625e62bbd475_80",
+   "source": "데이터투자",
+   "published": "2026-12-15T01:36:17.000Z",
+   "lines": [
+    "AI 음성 플랫폼 타입캐스트의 챗GPT 플러그인 공식 출시 발표15일 장 시작과 동시에 매수세 몰리며 가격제한폭까지 급등챗GPT 대화창 내 실시간 오디오 콘텐츠 생성 및 제작 효율 강화네오사피엔스는 15일 장이…"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "title": "오픈AI GPT-6.3 아스트라 공개…작업비용 4.4달러",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9DbDUtaGFXWEpBclNWbWpFWU9LMzFvTjM4bHNOZzRjbUd4aDdjLW1uRVZQT3B0c0dXbm90ZExXbGxfLUFHT2lyZzRPMA?oc=5",
+   "source": "재경일보",
+   "published": "2026-12-15T01:26:46.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "title": "[특징주] 네오사피엔스, ‘타입캐스트’ 챗GPT 플러그인 출시 소식에 ‘上’",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVENXRWdMVVVEX3doNUhHSUhwNkNGbGc4UXlndDhoZU5YRHR1ZXkwR1AyTjMwaTZOX3JzUDFoLWZHNFNDMlZHdWZzWlFrNFBsNTdoUjF4SThTNHVsbzhzOThnTF84dkhUZm9PUFl3dHhOWmtyU1ZXdXBhdmV1cmNhbThPN1VKcHJJ0gGcAUFVX3lxTE84dUlBLUVyRUlzdGRydFdyVVNsdGwzNW1qdElDVF9iSzdJSXNnUkg5NlBXZUZEcUVHSm5nb0hzZ0NVYnZ2VTU0RHRHdWI1NF9neXhQSmtFekd5bXphVWhYY0pkbHFOTzg4YnQ4NHZpZVRCNTljaGxaWHhSNmpkc3FTU1dqcldfb0ZxcXZqZW93a0tuOE1WRUZOR0pOLQ?oc=5",
    "source": "Chosunbiz",
-   "published": "2026-12-13T01:31:00.000Z",
+   "published": "2026-12-15T00:48:00.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "title": "말만 하면 알아서 척척…챗GPT·제미나이 ‘신기능’ 공개 [소셜픽]",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZZXh3cWE4OHNDdXNBRWRwN0R6a196bE43Z2VqZnNyeDc3MXZfTm92YUVJanBZZ0FRdFZQNDRCeDA1QkRoOHJhektXMjNCME1PNWc?oc=5",
+   "source": "JTBC",
+   "published": "2026-12-15T00:20:38.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "title": "챗GPT에 음성으로 PC 작업 지시...오픈AI, 새 AI 도구 '스카이다이브' 공개",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYRFgySV8yZ0o1dE5abExUamtCbFZnTjgyMTRaRmt5U3NIV3M4aF84c1R3SUxpUUhqdDBld3ZIX29ob2Fudk1JR3hiN0pUODZZYjdLVldfN2FIS0lhYUtRelFlUDJWLXRtTU1Ecg?oc=5",
+   "source": "생생비즈플러스",
+   "published": "2026-12-15T00:19:37.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "title": "기획·조사부터 음성 생성까지…‘타입캐스트’, 챗GPT 플러그인 출시",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44UFRhb2hrX1RzeTFteE1uY1N5NnJLYnhBbXNQVk9RWGZON0lmWDZDRHdXbV9VOGpqbllSSmhzelpqbE4wbzBwSUl1bUdZLWxFamQ4alFB?oc=5",
+   "source": "지디넷코리아",
+   "published": "2026-12-14T23:57:34.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Anthropic, 일본 및 한국에서 Claude 리셀러 프로그램 출시",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMGRyb0ZzUEVxbHZFTzh5ZDBtRzQwYVpFb0ZJVGQyR08wMzhKZngyeHJOQWRzSHBOanBCTndvbE0tMmlOTy1zZW9BSkhleFlkajY5Snl3dkZzVVFaSFpUN1BEcmxIcmVUbmtuVE1Gd1llWnAyU1JBQXoydVdsMWN4V3B0SEFMZkk?oc=5",
+   "source": "blockchain.news",
+   "published": "2026-12-14T21:55:02.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "title": "오픈AI 챗GPT, 실시간 화면 보며 PC 조작…`스카이다이브` 공개",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Rcm5PN3l1dUwxSHp3dXFvVVVrRk8xazdOVnpDd2EzMFJreHNJaWVkNVJiVEdzX0lhdXBkUHVaN2lrQTJHaFVJV2RseGVhN2VJczBTRi1nRFMwWWlFUWJMd1c1VjU?oc=5",
+   "source": "디지털데일리",
+   "published": "2026-12-14T21:16:51.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "title": "[단독] 오픈AI, 말로 컴퓨터 조작하는 챗GPT 기능 출시｜Global Money Club",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxeHZSbEZhUkg4NWg4cnkxS1duZk5jSkhUM3d1LUp6c09QblVEX1EzakM4RTUxS3pQbnl3V2NSQktJSW9fOTlxcnRERG96MHJBTnZsSFJlYTZXSmc?oc=5",
+   "source": "중앙일보",
+   "published": "2026-12-14T19:51:52.000Z",
    "lines": [
     "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
   }
  ],
- "updated": "2026-12-14"
+ "updated": "2026-12-15"
 }
