@@ -2,6 +2,57 @@
  "items": [
   {
    "date": "2026-12-16",
+   "title": "오픈AI, 맥 화면 음성으로 조작하는 챗GPT ‘스카이다이브’ 공개",
+   "link": "https://news.appstory.co.kr/ai19777",
+   "source": "앱스토리",
+   "published": "2026-12-16T02:13:36.000Z",
+   "lines": [
+    "오픈AI가 현지시간 14일 음성과 텍스트 지시로 맥의 앱을 조작하는 챗GPT 기능 ‘스카이다이브(Skydive)’를 공개했..."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "title": "챗GPT가 내 브랜드를 얼마나 추천할까…스토어링크 ‘GEO링크’ 출시",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ReDJvWF9SZk5OVjc0Qmw1Q2pRbjh5Mlh6a0wwS2pFWTdfaDBJUmVHN2NzeXVjeGxLcUlOLUtQbWZRVE5zQjBmMkViOWNQc0NRR2FfSW9SZW8ydHBUZ282NlRpeDB0dW5OdEQ1aA?oc=5",
+   "source": "뉴스탭",
+   "published": "2026-12-15T23:18:38.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Google, 향상된 정확도와 속도를 가진 Gemini Decision 2 모델 출시",
+   "link": "https://blockchain.news/ko/news/google-gemini-decision-2-launch-ko",
+   "source": "blockchain.news",
+   "published": "2026-12-15T22:46:40.000Z",
+   "lines": [
+    "Google이 $0.10 당 1M 입력 토큰으로 더 빠르고 정확한 다중 모드 및 긴 맥락 평가를 제공하는 최첨단 결정 모델 Gemini Decision 2를 공개했습니다."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Google, 확률 기반 AI 의사결정을 위한 Gemini Decision 2 출시",
+   "link": "https://www.unite.ai/ko/google-releases-gemini-decision-2-for-probability-based-ai-decisions/",
+   "source": "Unite.AI",
+   "published": "2026-12-15T22:28:04.000Z",
+   "lines": [
+    "이제 개발자는 Google의 Gemini Decision 2를 사용해 텍스트, 이미지, 오디오, 동영상, PDF를 확률 기반 답변으로 변환하고, 이를 요청 라우팅, 정책 검사 적용, 콘텐츠 점수 산정에 활용할 수…",
+    "Google은 2026년 12월 15일 이 모델을 출시해 Google AI Studio의 Gemini Decisions API와 Google Cloud의 Gemini fo..."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Anthropic, Claude 창작물을 공유하는 ‘Explore’ 출시…사용자 이름 선점 가능 [U]",
+   "link": "https://www.toldrop.com/ko/articles/u_N2HX7e7ihDWalf59",
+   "source": "Toldrop",
+   "published": "2026-12-15T20:23:05.000Z",
+   "lines": [
+    "Anthropic이 웹과 데스크톱에서 Claude 창작물을 공유하고 재사용하는 베타 디렉터리 Explore를 선보였다."
+   ]
+  },
+  {
+   "date": "2026-12-16",
    "title": "구글 Gemini 에이전트 한국 포함 4개국 무료 출시",
    "link": "https://ko.martincid.com/technology-ko/%EA%B5%AC%EA%B8%80-gemini-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%ED%95%9C%EA%B5%AD-%ED%8F%AC%ED%95%A8-4%EA%B0%9C%EA%B5%AD-%EB%AC%B4%EB%A3%8C-%EC%B6%9C%EC%8B%9C/",
    "source": "Martin Cid Magazine",
@@ -33,6 +84,26 @@
   },
   {
    "date": "2026-12-16",
+   "title": "Kyndryl, Anthropic의 Claude Mythos 기반 AI 보안 서비스 출시",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QUGx0WThIWElfVUZsZG81N0tiYW5vaE16T0FKYmRNTlBsa3YyQ2pmd3NVMlhpQ3FRWXJjeHVmanYxcEpWSkMyYU5SRlNhZnU0Tm1XYmI3TXlrancyX1ZzWGExajZ4OVhZNlNTSVFMaU4?oc=5",
+   "source": "Investing.com 한국어",
+   "published": "2026-12-15T14:00:00.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "title": "GPT-6 아스트라 출시 당일 비공개 언론 브리핑에서 'AGI 시대에 오신 걸 환영한다'고 말한 오픈AI 인물은 누구일까요?",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmbkVkbXJxektUQzdmYllKeHE1eGI4UXF1Y0pYVnBuQU13VzcwV1dCalVIdVJiXzBvY3kxMUY1OEU5MlZ3UkJEeGRVRlp4blpOLUJoemJOVVZhYWcxY0ZZMnZDZGZrcy1jbWdYc3ZB?oc=5",
+   "source": "스브스프리미엄",
+   "published": "2026-12-15T07:52:53.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-16",
    "title": "챗GPT 출시 이후 2026년 6월까지 대졸 청년과 전문대졸 이하 청년의 평균 실업률 차이는 몇 %p일까요?",
    "link": "https://premium.sbs.co.kr/squiz/quiz/6b11407a4f651b6615ff5636",
    "source": "스브스프리미엄",
@@ -40,6 +111,16 @@
    "lines": [
     "보기: 1.2%p / 0.8%p / 0.4%p / 1.6%p.",
     "관련 기사: \"너보다 AI가 잘해\" 신입 잘랐는데…회사만 몰랐던 치명적 문제"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "title": "​브레인드, 네이버 AI 브리핑부터 챗GPT까지 AI 답변 뉴스 인용 리포트 공개",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZYS1jUVJIUFBCM2dzVWszU2R3bmQxdWJoQ250Q0pzWkVVUFN4U1FQdUZ4dVJjZTk3OERDNzU2b2ExQWhMM3ZpWkdLdVRXanZpbmREUkZwdTItZnhnbkpDSmhvbGUtSWtYWDkySjNUY0JNQkk?oc=5",
+   "source": "디지털투데이",
+   "published": "2026-12-15T06:19:42.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
   },
   {
@@ -123,86 +204,6 @@
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFByUXRzcGJpdzRmdUZRdmZ5RWNFeERLYWUybVRpTFlFYTZIOTZQaHpBN1BZZkRDZzd3aHgzNW5Vd2Z0ZXZWamJrVk9OVGhSYm1XZTZtWjNsMzE?oc=5",
    "source": "블록미디어",
    "published": "2026-12-15T01:48:42.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "title": "말만 하면 알아서 척척…챗GPT·제미나이 ‘신기능’ 공개",
-   "link": "https://news.jtbc.co.kr/shorts/ND10784959",
-   "source": "JTBC",
-   "published": "2026-12-15T01:48:19.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "title": "타입캐스트 챗GPT 플러그인 출시…“30대 여성 음성 만들어 줘”",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0waUZoT09BVGFzcGpLSDhsMlZlSjZyYWNRZ29wcW56XzRKV01ZM01Hb0cxbG96VHN2Z0xBYW9BQkx6SUJjbUs4VDNLSjJzNmJLMVBHcTJlUFEyVUdaOTZXRzdzRS0?oc=5",
-   "source": "디지털데일리",
-   "published": "2026-12-15T01:37:46.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "title": "[특징주] 네오사피엔스, 타입캐스트 챗GPT 플러그인 출시.. '상한가'",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTWxERHVIcG5mcWJ3WndudGs0R3p5UWkwM21sbWM3NFpra2FBSFNLbFgtTlN6Sy1lX0wxeHNYQ2EtOF9xSWNqSkJKRU5NSExES3VUV3BKVWViNnF1WU1DNzZxaGROODNFcFdobm1qbmg5aERpRDdzTE5UM0NyR2s2akNyc1I?oc=5",
-   "source": "글로벌이코노믹",
-   "published": "2026-12-15T01:37:29.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "title": "네오사피엔스, 챗GPT 연동 음성 변환 기능 공개에 상한가 기록",
-   "link": "https://www.datatooza.com/article/202612151035587625e62bbd475_80",
-   "source": "데이터투자",
-   "published": "2026-12-15T01:36:17.000Z",
-   "lines": [
-    "AI 음성 플랫폼 타입캐스트의 챗GPT 플러그인 공식 출시 발표15일 장 시작과 동시에 매수세 몰리며 가격제한폭까지 급등챗GPT 대화창 내 실시간 오디오 콘텐츠 생성 및 제작 효율 강화네오사피엔스는 15일 장이…"
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "title": "오픈AI GPT-6.3 아스트라 공개…작업비용 4.4달러",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9DbDUtaGFXWEpBclNWbWpFWU9LMzFvTjM4bHNOZzRjbUd4aDdjLW1uRVZQT3B0c0dXbm90ZExXbGxfLUFHT2lyZzRPMA?oc=5",
-   "source": "재경일보",
-   "published": "2026-12-15T01:26:46.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "title": "[특징주] 네오사피엔스, ‘타입캐스트’ 챗GPT 플러그인 출시 소식에 ‘上’",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVENXRWdMVVVEX3doNUhHSUhwNkNGbGc4UXlndDhoZU5YRHR1ZXkwR1AyTjMwaTZOX3JzUDFoLWZHNFNDMlZHdWZzWlFrNFBsNTdoUjF4SThTNHVsbzhzOThnTF84dkhUZm9PUFl3dHhOWmtyU1ZXdXBhdmV1cmNhbThPN1VKcHJJ0gGcAUFVX3lxTE84dUlBLUVyRUlzdGRydFdyVVNsdGwzNW1qdElDVF9iSzdJSXNnUkg5NlBXZUZEcUVHSm5nb0hzZ0NVYnZ2VTU0RHRHdWI1NF9neXhQSmtFekd5bXphVWhYY0pkbHFOTzg4YnQ4NHZpZVRCNTljaGxaWHhSNmpkc3FTU1dqcldfb0ZxcXZqZW93a0tuOE1WRUZOR0pOLQ?oc=5",
-   "source": "Chosunbiz",
-   "published": "2026-12-15T00:48:00.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "title": "말만 하면 알아서 척척…챗GPT·제미나이 ‘신기능’ 공개 [소셜픽]",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZZXh3cWE4OHNDdXNBRWRwN0R6a196bE43Z2VqZnNyeDc3MXZfTm92YUVJanBZZ0FRdFZQNDRCeDA1QkRoOHJhektXMjNCME1PNWc?oc=5",
-   "source": "JTBC",
-   "published": "2026-12-15T00:20:38.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "title": "챗GPT에 음성으로 PC 작업 지시...오픈AI, 새 AI 도구 '스카이다이브' 공개",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYRFgySV8yZ0o1dE5abExUamtCbFZnTjgyMTRaRmt5U3NIV3M4aF84c1R3SUxpUUhqdDBld3ZIX29ob2Fudk1JR3hiN0pUODZZYjdLVldfN2FIS0lhYUtRelFlUDJWLXRtTU1Ecg?oc=5",
-   "source": "생생비즈플러스",
-   "published": "2026-12-15T00:19:37.000Z",
    "lines": [
     "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
