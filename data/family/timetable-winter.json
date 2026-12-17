@@ -1,7 +1,7 @@
 {
  "app": "onieum-timetable",
  "v": 1,
- "rev": 4,
+ "rev": 5,
  "tables": [
   {
    "id": "tw02027",
@@ -493,11 +493,11 @@
     },
     {
      "day": "수",
-     "row": 4,
+     "row": 3,
      "span": 1,
      "time": "",
      "title": "재능 국어·수학",
-     "place": "12:30\n🏠 12:00 혼자 하교",
+     "place": "12:00\n🏠 11:30 혼자 하교",
      "ink": "blue",
      "bg": "sky"
     },
@@ -557,7 +557,7 @@
      "span": 1,
      "time": "",
      "title": "라엘음악학원",
-     "place": "16:00",
+     "place": "16:00\n🚗 17:00 돌봄선생님 픽업",
      "ink": "black",
      "bg": "none"
     },
@@ -607,7 +607,7 @@
      "span": 1,
      "time": "",
      "title": "태권도",
-     "place": "15시경\n🚗 16:00 돌봄선생님 픽업",
+     "place": "15시경",
      "ink": "green",
      "bg": "none"
     },
