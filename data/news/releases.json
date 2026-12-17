@@ -1,6 +1,105 @@
 {
  "items": [
   {
+   "date": "2026-12-17",
+   "title": "Google, 실시간 AI 대화를 위한 Gemini Live Duplex 1 출시",
+   "link": "https://www.unite.ai/ko/google-launches-gemini-live-duplex-1-for-real-time-ai-conversation/",
+   "source": "Unite.AI",
+   "published": "2026-12-16T20:18:06.000Z",
+   "lines": [
+    "Google은 2026년 12월 16일 Gemini Live Duplex 1을 출시해, 개발자들이 실시간 카메라 영상이나 화면 영상을 처리하면서 듣고 말할 수 있는 모델을 선보였다.",
+    "프로덕션 음성 에이전트를 위한 업그레이드인 Gemini Live 1도 함께 공개됐으며, 두 모델 모두 Google AI Studio에서 테스트하거나 Live Interactions API를 통해 이용할 수…"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Gemini Live Duplex 1·Live 1 공개, 말하며 보는 음성 모델",
+   "link": "https://ameet-media.com/official/990c9b23-ace2-45bc-99eb-bde83244a0cf",
+   "source": "AMEET MEDIA",
+   "published": "2026-12-16T20:03:00.000Z",
+   "lines": [
+    "Google DeepMind가 12월 17일 05시(한국 시각, 12월 16일 20:03 UTC) 실시간 음성·영상 대화 모델 Gemini Live Duplex 1과 Gemini Live 1을 발표했습니다.",
+    "Gemini Live Duplex 1은 보고, 듣고, 말하기를 동..."
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Google, Gemini Notebook용 몰입형 오디오 개요 베타 출시",
+   "link": "https://www.unite.ai/ko/google-rolls-out-immersive-audio-overviews-beta-for-gemini-notebook/",
+   "source": "Unite.AI",
+   "published": "2026-12-16T19:17:02.000Z",
+   "lines": [
+    "Google은 몰입형 오디오 개요 베타를 Gemini Notebook에 도입합니다.",
+    "이를 통해 사용자는 노트북의 자료를 원하는 대로 조정할 수 있는 오디오 프레젠테이션으로 만들 수 있습니다.",
+    "이 형식은 앞으로 몇 주에 걸쳐 웹과 모바일에서, 만 18세 이상 사용자 중 이용 자격을 갖춘 개인 계정, Workspace 계정 및 교육 계정에 순차적으로 제공됩니다."
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Anthropic, 모든 유료 요금제에서 Claude for Outlook 출시",
+   "link": "https://www.unite.ai/ko/anthropic-launches-claude-for-outlook-across-all-paid-plans/",
+   "source": "Unite.AI",
+   "published": "2026-12-16T17:55:05.000Z",
+   "lines": [
+    "Anthropic은 2026년 12월 16일 모든 유료 Claude 요금제에서 Claude for Outlook을 정식 제공하기 시작했다.",
+    "이에 따라 Microsoft 365 추가 기능이 Excel, PowerPoint, Word를 넘어 Outlook으로 확대됐다.",
+    "Outlook 추가 기능은 받은 편지함을 정리하고, 답장을 작성하고, 일정을 준비할 수 있지만 이메일이나 일정 초대장을 직접 보..."
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Google, 사이버 방어 특화 모델 Gemini Titanium 공개",
+   "link": "https://news.hada.io/topic?id=39125",
+   "source": "GeekNews",
+   "published": "2026-12-16T17:38:54.000Z",
+   "lines": [
+    "Google이 취약점 발견부터 악용 가능성 검증, 패치 생성까지 지원하는 사이버 보안 모델 Gemini Titanium을 공개함 Chrome 보안팀의 Chromium 테스트에서 Titanium이 발견한 검증된…"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Google, 고급 사이버 방어를 위한 Gemini Titanium 발표",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9lMlJOcWRhUXVRY2VPQXhJUWt3VFk1aVdnQ1hXNHBqR21vUGJDY3Y2NGhDZGNKYTN3WTlhQVV0bHJoZmFVSjdCQ1RoOW15eFRuWGVYNllrQ1NiR0xZYUlud2lkR0IwWDFZdDZvcHVsZVAzTGVsc2t0elBJOA?oc=5",
+   "source": "blockchain.news",
+   "published": "2026-12-16T17:23:49.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Anthropic, 플러그인 및 앱용 Sign in with Claude 베타 출시",
+   "link": "https://www.unite.ai/ko/anthropic-launches-sign-in-with-claude-beta-for-plugins-and-apps/",
+   "source": "Unite.AI",
+   "published": "2026-12-16T17:23:07.000Z",
+   "lines": [
+    "Claude Free, Pro, Max, Ultra 및 Team 요금제 사용자는 이제 Claude 계정으로 지원되는 플러그인에 가입하거나 로그인할 수 있습니다.",
+    "Claude가 도구를 추천할 때 별도의 로그인 정보를 만들 필요가 없습니다.",
+    "Anthropic은 2026년 12월 16일 Sign in with Claude를 베타 버전으로 출시했으며, 개발자는 자체 앱이나 웹사이트의 로그인 페이지에..."
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Google, 사이버 방어 모델 Gemini Titanium 공개…승인 파트너 한정",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RLUhsX3B4SHRYMWdHMmJRXzZDUlJQN1JNeURzYm1NYnRhTEh6SzJMemZiY1YxMlBzWG5USXFrbFRvNU9hWTI0MHVTSVExZ1ZmREhZVUxfeml3X0UwX0JPdlRVTTZ2bDVVWDZHbDFleXhPMHVFa0dKcw?oc=5",
+   "source": "AMEET MEDIA",
+   "published": "2026-12-16T16:00:00.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Gemini Titanium 공개, 승인된 파트너에 입력 100만 토큰당 $6",
+   "link": "https://ameet-media.com/official/49a35cbd-bba5-4e19-a234-3c08f2608a25",
+   "source": "AMEET MEDIA",
+   "published": "2026-12-16T16:00:00.000Z",
+   "lines": [
+    "Google DeepMind가 12월 17일 01시(한국 시각, 12월 16일 16:00 UTC) 사이버 방어 특화 모델 Gemini Titanium을 공개했습니다.",
+    "새로 만든 Fairwind Beacon 등급을 통해 승인된 파트너에게만 제공하며, 취약점 발견·패치·침투 ..."
+   ]
+  },
+  {
    "date": "2026-12-16",
    "title": "[주간스타트업동향] 네오사피엔스 ‘타입캐스트’, 챗GPT 플러그인 출시 外",
    "link": "https://www.donga.com/news/It/article/all/20261216/135213389/1",
@@ -108,102 +207,6 @@
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmbkVkbXJxektUQzdmYllKeHE1eGI4UXF1Y0pYVnBuQU13VzcwV1dCalVIdVJiXzBvY3kxMUY1OEU5MlZ3UkJEeGRVRlp4blpOLUJoemJOVVZhYWcxY0ZZMnZDZGZrcy1jbWdYc3ZB?oc=5",
    "source": "스브스프리미엄",
    "published": "2026-12-15T07:52:53.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "title": "챗GPT 출시 이후 2026년 6월까지 대졸 청년과 전문대졸 이하 청년의 평균 실업률 차이는 몇 %p일까요?",
-   "link": "https://premium.sbs.co.kr/squiz/quiz/6b11407a4f651b6615ff5636",
-   "source": "스브스프리미엄",
-   "published": "2026-12-15T06:41:59.000Z",
-   "lines": [
-    "보기: 1.2%p / 0.8%p / 0.4%p / 1.6%p.",
-    "관련 기사: \"너보다 AI가 잘해\" 신입 잘랐는데…회사만 몰랐던 치명적 문제"
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "title": "​브레인드, 네이버 AI 브리핑부터 챗GPT까지 AI 답변 뉴스 인용 리포트 공개",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZYS1jUVJIUFBCM2dzVWszU2R3bmQxdWJoQ250Q0pzWkVVUFN4U1FQdUZ4dVJjZTk3OERDNzU2b2ExQWhMM3ZpWkdLdVRXanZpbmREUkZwdTItZnhnbkpDSmhvbGUtSWtYWDkySjNUY0JNQkk?oc=5",
-   "source": "디지털투데이",
-   "published": "2026-12-15T06:19:42.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "title": "네오사피엔스 AI 음성 ‘타입캐스트’, 챗GPT 플러그인 출시",
-   "link": "https://www.sentv.co.kr/article/view/sentv202612150168",
-   "source": "서울경제TV",
-   "published": "2026-12-15T06:05:47.000Z",
-   "lines": [
-    "대화형 보이스 인공지능(AI) 기업 네오사피엔스는 자사 AI 목소리 콘텐츠 제작 플랫폼 ‘타입캐스트’가 챗GPT에 플러그인으로 추가됐다고 15일 밝"
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "title": "오픈AI(OpenAI), 말 한마디로 PC 움직인다…챗GPT ‘스카이다이브’ 공개",
-   "link": "https://www.jemin.com/news/articleView.html?idxno=851989",
-   "source": "제민일보",
-   "published": "2026-12-15T04:39:48.000Z",
-   "lines": [
-    "생성형 인공지능 시장을 주도해 온 오픈AI(OpenAI)가 컴퓨터 사용 방식 자체를 바꾸는 새로운 기술을 선보였다.",
-    "질문에 답하거나 문서를 작성하는 수준을 넘어 이용자의 음성 지시를 받아 소프트웨어를 직접 조작하는 단계로 사업 영역을 확장했다.오픈AI는 14일(현지시간) 공식 홈페이지를 통해 챗GPT(ChatGPT)의 신규…",
-    "애플의 맥OS 환경에서 먼저 서비스를 시작하고 마이크로소프트의 윈도우 운영체제로 지원 범위를 확대할 계획이다.스카이다이브의 핵심은 실시간 화면 인"
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "title": "\"말만 하면 맥이 알아서\"…오픈AI, 챗GPT '스카이다이브' 공개",
-   "link": "https://www.ittimes.com/news/articleView.html?idxno=88506",
-   "source": "IT타임스",
-   "published": "2026-12-15T04:31:05.000Z",
-   "lines": [
-    "오픈AI(OpenAI)가 이용자의 말 한마디로 컴퓨터 화면을 스스로 파악하고 복잡한 작업을 수행하는 차세대 인공지능(AI) 인터페이스를 공개했다.",
-    "마우스와 키보드로 작업 단계를 조작하는 대신, 원하는 일을 말하고 실행 과정을 지켜보며 필요한 내용을 추가로 요청할 수 있는 시스템이다.오픈AI는 맥(Mac)용 챗GPT 데스크톱 앱에서 화면 내용을 실시간으로…"
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "title": "오픈AI 챗GPT ‘스카이다이브’ 공개…한국 맥 이용자는 프로부터",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HekZTWjI0T3ZWenFMNTh5YU9qVUlPTDRIS0REYzgzek9yTW15b29EWDlZWW5RTVNZenZvNnFiTHpMY25vbEhFbEtKMVJyZTJzRW9DXzNQN2xtZzJmOG1rVTV4alI2V0U?oc=5",
-   "source": "제민일보",
-   "published": "2026-12-15T04:07:52.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "title": "생성형 AI 기반 모델 랭킹 2026 발표. 종합 1위는 GPT, 급상승 1위는 올해 등장한 Meta의 Muse",
-   "link": "https://note.jp/n/ne6123e31af99?hl=ko",
-   "source": "note株式会社",
-   "published": "2026-12-15T04:00:00.000Z",
-   "lines": [
-    "note에 게시된 기사를 바탕으로 집계한 생성형 AI 기반 모델 랭킹 2026을 발표했습니다.",
-    "종합 부문 1위는 GPT(ChatGPT, Codex 등)로, 2년 연속 선두를 차지했습니다.",
-    "작년 4위였던 Claude는 2위로 올라섰으며, 기사를 작성한 사람의 수는 전년 대비 약 11배 증가했습니다."
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "title": "오픈AI ‘스카이다이브’ 공개…챗GPT가 맥 화면 실시간 조작",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zcGxyNmhrQkl3QlJzUURpNVBXSHFvcVdBVHpJV1Jqb2dzUjQyLVFBZXRDa1o3WXRWdFc4c0plTE5WTzZ3dmszTk5kbGJIY1FjNDRHMFZZV09idDZ0QVFqZGFkcmJSaUw3LUN0elVnV1Rxdw?oc=5",
-   "source": "사이언스모니터",
-   "published": "2026-12-15T02:38:18.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "title": "타입캐스트 목소리 챗GPT 안으로 들어가…네오사피엔스 공식 플러그인 출시",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IYjhzcEFxNzdJVVUxOTJpd3VwSk1LYjQtS0h5aGpnVVJHMkRQeTh2dkFWNVlid2pnSWZVMUNQTEJRamNCazdQUlpvN1phSzV6dTBBaTNDUkNNelVhWDAwQVNhV0JLcWdfSjZsdQ?oc=5",
-   "source": "ER 이코노믹리뷰",
-   "published": "2026-12-15T02:30:00.000Z",
    "lines": [
     "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]

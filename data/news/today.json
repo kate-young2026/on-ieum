@@ -1,39 +1,74 @@
 {
  "date": "2026-12-17",
- "generatedAt": "2026-12-16T22:36:02.621Z",
+ "generatedAt": "2026-12-17T02:43:52.604Z",
  "summary": "extract",
- "headline": "오늘 뉴스 10개가 도착했어요. AI 4 · IT 1 · EDU 2 · 교육정책 3",
+ "headline": "오늘 뉴스 10개가 도착했어요. AI 출시 3 · AI 2 · IT 1 · EDU 2 · 교육정책 2",
  "items": [
   {
-   "cat": "정책",
-   "title": "교육부, 대학 AI 기본교육 20개교 추가 모집",
-   "link": "https://www.dginclusion.com/news/1612",
-   "source": "디지털포용뉴스",
-   "published": "2026-12-16T22:19:02.000Z",
+   "cat": "출시",
+   "title": "Google, Gemini Notebook용 몰입형 오디오 개요 베타 출시",
+   "link": "https://www.unite.ai/ko/google-rolls-out-immersive-audio-overviews-beta-for-gemini-notebook/",
+   "source": "Unite.AI",
+   "published": "2026-12-16T19:17:02.000Z",
    "lines": [
-    "교육부와 한국대학교육협의회가 2026년 12월 16일 대학 AI 기본교육과정 개발 지원사업 참여대학을 모집한다.",
-    "20개교를 추가해 총 40개교를 지원하고 비전공 학생의 전공 연계 AI 활용 교육을 강화한다."
+    "Google은 몰입형 오디오 개요 베타를 Gemini Notebook에 도입합니다.",
+    "이를 통해 사용자는 노트북의 자료를 원하는 대로 조정할 수 있는 오디오 프레젠테이션으로 만들 수 있습니다.",
+    "이 형식은 앞으로 몇 주에 걸쳐 웹과 모바일에서, 만 18세 이상 사용자 중 이용 자격을 갖춘 개인 계정, Workspace 계정 및 교육 계정에 순차적으로 제공됩니다."
+   ]
+  },
+  {
+   "cat": "출시",
+   "title": "Google, 실시간 AI 대화를 위한 Gemini Live Duplex 1 출시",
+   "link": "https://www.unite.ai/ko/google-launches-gemini-live-duplex-1-for-real-time-ai-conversation/",
+   "source": "Unite.AI",
+   "published": "2026-12-16T20:18:06.000Z",
+   "lines": [
+    "Google은 2026년 12월 16일 Gemini Live Duplex 1을 출시해, 개발자들이 실시간 카메라 영상이나 화면 영상을 처리하면서 듣고 말할 수 있는 모델을 선보였다.",
+    "프로덕션 음성 에이전트를 위한 업그레이드인 Gemini Live 1도 함께 공개됐으며, 두 모델 모두 Google AI Studio에서 테스트하거나 Live Interactions API를 통해 이용할 수…"
+   ]
+  },
+  {
+   "cat": "출시",
+   "title": "Gemini Live Duplex 1·Live 1 공개, 말하며 보는 음성 모델",
+   "link": "https://ameet-media.com/official/990c9b23-ace2-45bc-99eb-bde83244a0cf",
+   "source": "AMEET MEDIA",
+   "published": "2026-12-16T20:03:00.000Z",
+   "lines": [
+    "Google DeepMind가 12월 17일 05시(한국 시각, 12월 16일 20:03 UTC) 실시간 음성·영상 대화 모델 Gemini Live Duplex 1과 Gemini Live 1을 발표했습니다.",
+    "Gemini Live Duplex 1은 보고, 듣고, 말하기를 동..."
    ]
   },
   {
    "cat": "정책",
-   "title": "충북교육청, 겨울방학 학생 맞춤형 진학 지원 강화",
-   "link": "https://www.megaccnews.com/news/articleView.html?idxno=25161",
-   "source": "메가충청뉴스",
-   "published": "2026-12-16T21:29:33.000Z",
+   "title": "수능 'AI 커닝' 6명 10년간 응시자격 박탈…대학별고사도 제한",
+   "link": "https://www.specialtimes.co.kr/news/articleView.html?idxno=499424",
+   "source": "스페셜타임스",
+   "published": "2026-12-17T02:39:39.000Z",
    "lines": [
-    "[메가충청뉴스] 충청북도교육청은 17일 청주 리움컨벤션에서 도내 일반고와 특수목적고등학교의 학교별 대입지원팀 250여명을 대상으로 ‘2026.",
-    "학교별 대입지원팀"
+    "교육부는 지난 3일과 16일 수능 부정행위 심의위원회를 열어 2027학년도 대학수학능력시험 부정행위 475건을 심의한 결과를 17일 발표했다.",
+    "스마트폰·초소형카메라·스마트안경 등 통신 기능이 있는 전자기기를 시험 중 사용한 '중대 부정행위' 수험생 6명은 2027학년도 수능이 무효 처"
    ]
   },
   {
    "cat": "정책",
-   "title": "서울시 교통문화상 대상에 도로교통공단 서울지부 안전교육부",
-   "link": "https://www.yna.co.kr/view/AKR20261216173400004",
-   "source": "연합뉴스",
-   "published": "2026-12-16T21:00:04.000Z",
+   "title": "AI안경·문제 촬영까지…수능 부정행위 6명, 10년간 대입 길 막혔다",
+   "link": "https://www.mt.co.kr/policy/2026/12/17/2026121711095171627",
+   "source": "머니투데이",
+   "published": "2026-12-17T02:26:00.000Z",
    "lines": [
-    "(서울=연합뉴스) 김준태 기자 = 서울시는 안전한 교통환경 조성과 교통문화 발전에 기여한 시민과 단체를 대상으로 '2026년 서울특별시 교통문화..."
+    "2027학년도 대학수학능력시험(수능)에서 중대한 부정행위로 적발된 6명이 10년간 수능과 대학별고사를 볼 수 없게 됐다.",
+    "단순 스마트기기 소지가 확인된 88명은 내년까지 수능 응시가 제한됐다."
+   ]
+  },
+  {
+   "cat": "EDU",
+   "title": "‘무치지치(無恥之恥)’의 시대, ‘똑똑한 괴물’을 길러낸 우리 교육에 대한 성찰",
+   "link": "https://www.educhang.co.kr/news/articleView.html?idxno=10584",
+   "source": "교육언론[창]",
+   "published": "2026-12-16T22:40:42.000Z",
+   "lines": [
+    "맹자(孟子)는 《진심(盡心)》 상편에서 “사람은 부끄러움이 없어서는 안 되니, 부끄러움이 없음을 부끄러워하면 부끄러움이 없게 된다(人不可以無恥, 無恥之恥, 無恥矣)”라고 설파했다.",
+    "수천 년 전 맹자의 이런 일갈이 이제 대한민국 지성계와 교육계에 서늘한 자화상으로 소환되고 있다."
    ]
   },
   {
@@ -49,68 +84,35 @@
    ]
   },
   {
-   "cat": "EDU",
-   "title": "[한국의 평생교육] (42) 평생교육 관련 용어(Ⅷ): 학습사회(Learning Society)",
-   "link": "https://www.edpl.co.kr/news/articleView.html?idxno=22338",
-   "source": "교육플러스",
-   "published": "2026-12-16T15:01:56.000Z",
+   "cat": "AI",
+   "title": "DIP, 지역 AI·SW 교육 성과 공유···강사 103명 양성",
+   "link": "https://www.kbsm.net/news/view.php?idx=546418",
+   "source": "경북신문",
+   "published": "2026-12-17T02:34:58.000Z",
    "lines": [
-    "평생교육은 이제 학교교육의 보완재를 넘어, 개인의 자아실현과 삶의 질을 결정짓는 핵심적 권리로 자리 잡았다.",
-    "우리나라는 1980년 개정 헌법을 통해 국가의 평생교육 진흥 의무를 명시하며 그 공공성을 선언했고, 1999년 「평생교육법」 제정을 통해 전 생애에 걸친 배움의 기틀을 마련했다.",
-    "본지는 한국 평생교육 분야의 학문적 선도자인 차갑부 명지전문대학 명예교수의 [한국의 평생교육] 시리즈를 연재한다."
+    "대구디지털혁신진흥원(DIP)이 올해 지역 초·중·고등학생 1만4165명에게 AI·소프트웨어(SW) 교육을 제공했다.DIP는 지난 3일 태양홀에서 ‘2026 대구SW미래채움 사업’의 운영 성과를 공유하는 성과교류회…"
    ]
   },
   {
    "cat": "AI",
-   "title": "대학생 구독료 부담 없이 생성형 AI 이용··· ‘대학생 AI 공동구독 지원사업’ 추진 : 네이버 블로그",
-   "link": "https://blog.naver.com/PostView.naver?blogId=mcst_pr&logNo=224517255192&redirect=Dlog",
-   "source": "Blog Naver",
-   "published": "2026-12-16T15:54:01.000Z",
+   "title": "AI 배웠더니 “종이책 더 읽고 싶다”… 강남구 ‘AI 질문력 수업’ 1,576명 호응",
+   "link": "https://www.sejungfocus.com/news/articleView.html?idxno=24770",
+   "source": "세정포커스",
+   "published": "2026-12-17T02:06:52.000Z",
    "lines": [
-    "▶ 내년 3월부터 대학생 AI 구독료 지원사업 추진 ▶ 정부 200억 원 지원 및 대학 구독 비용 분담 ▶ 지..."
-   ]
-  },
-  {
-   "cat": "AI",
-   "title": "서울대 연구팀, 구글급 AI 기상예측 모델 개발…연산자원 90% 절감",
-   "link": "https://www.aitimes.com/news/articleView.html?idxno=218504",
-   "source": "AI타임스",
-   "published": "2026-12-16T13:39:18.000Z",
-   "lines": [
-    "국내 연구진이 구글 딥마인드의 AI 기상예측 모델 '젠캐스트(GenCast)'와 대등한 성능을 내면서도 학습에 드는 연산자원은 10분의 1 수준으로 줄인 AI 기상예측 모델을 개발했다.과학기술정보통신부와…",
-    "이번 성과는 연구재단 한계도전전략센터(ASTRA)가 운영하는 한계도전 R&D 프로젝트를 통해 이뤄졌다.아스트라 웨더는 지구 전체를 위·경도 0.25도(적도 기준 약"
-   ]
-  },
-  {
-   "cat": "AI",
-   "title": "경북전문대, 영주소방서 직원 20명에 생성형 AI 교육…공문·홍보물 제작 실습",
-   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3784460",
-   "source": "국제뉴스",
-   "published": "2026-12-16T13:36:20.000Z",
-   "lines": [
-    "(영주=국제뉴스) 백성호 기자 = 경북전문대학교(총장 최재혁)가 지난 15일 교내 공학1관 4층 AI실습실에서 영주소방서 직원들에게 생성형 AI를 소방 행정업무에 적용하는 교육을 진행했다.오범식 영주소방서장과…"
-   ]
-  },
-  {
-   "cat": "AI",
-   "title": "경북전문대, 영주소방서 재직자 AI 교육…겨울철 화재 예방 홍보물 제작",
-   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3784434",
-   "source": "국제뉴스",
-   "published": "2026-12-16T13:10:31.000Z",
-   "lines": [
-    "(영주=국제뉴스) 백성호 기자 = 경북전문대학교(총장 최재혁)가 지난 15일 교내 공학1관 4층 AI실습실에서 생성형 AI 활용 교육을 열었다.영주소방서 내근 직원과 오범식 영주소방서장 등 총 20명이 참여해…"
+    "강남구는 지난 7월부터 12월까지 초등학교 5학년부터 고등학교 2학년을 대상으로 운영한 ‘독서로 배우는 AI 질문력 수업’을 성황리에 마무리했다고 밝혔다."
    ]
   },
   {
    "cat": "IT",
-   "title": "줌라이언의 휴머노이드 로봇 Z01 및 RobotOps 플랫폼, 2026 로보컵 아시아퍼시픽 창사 초청대회에 지원",
-   "link": "https://zdnet.co.kr/view/?no=20261216221013",
-   "source": "ZDNet Korea",
-   "published": "2026-12-16T13:10:13.000Z",
+   "title": "수능 부정행위 6명 '10년 응시 제한' 확정…대학별 고사도 적용",
+   "link": "https://www.etnews.com/20261217000179",
+   "source": "전자신문",
+   "published": "2026-12-17T01:39:38.000Z",
    "lines": [
-    "[지디넷코리아]창사, 중국, 2026년 12월 16일 /PRNewswire/ -- 줌라이언 중공업 과학기술(Zoomlion Heavy Industry Science & Technology Co., Ltd., 이하…",
-    "두 제품은 대회에 맞게 조정되어 각각 참가팀의 공통 하드웨어 및 소프트웨어 플랫폼으로 활용된다.",
-    "이번 대회에는 중국, 브라질, 포르투갈, 말레이시아, 태국 등 5개국에서 12개 팀이 참가한다."
+    "교육부가 2027학년도 대학수학능력시험(수능)에서 스마트기기를 활용해 부정행위를 한 수험생 6명에 대해 10년간 응시 자격을 제한한다.",
+    "개정 고등교육법에 따라 대학별 고사 응시 자격도 동일하게 제한된다.",
+    "교육부는 2027학년도 수능 부정행위 심의위원회 심의 결과를 해당 수험생에게 통보한다고 17일 밝혔다."
    ]
   }
  ],
@@ -154,8 +156,8 @@
   {
    "name": "구글 뉴스 · AI 모델 출시",
    "cat": "출시",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "n": 65
   },
   {
    "name": "AI타임스",
@@ -179,7 +181,7 @@
    "name": "구글 뉴스 · 생성형 AI",
    "cat": "AI",
    "ok": true,
-   "n": 94
+   "n": 91
   },
   {
    "name": "ZDNet Korea",
@@ -227,7 +229,7 @@
    "name": "구글 뉴스 · 에듀테크",
    "cat": "EDU",
    "ok": true,
-   "n": 27
+   "n": 18
   },
   {
    "name": "한국교육신문",
