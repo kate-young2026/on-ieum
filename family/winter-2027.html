@@ -43,6 +43,8 @@ tr.lunch td.tm{background:none;color:#c2a868}
 .ty-tu{background:#d6455d;color:#fff}
 .go{display:inline-block;margin-top:4px;background:#e5484d;color:#fff!important;font-weight:800;font-size:12.5px;padding:2px 8px;border-radius:7px}
 .pk{display:inline-block;margin-top:3px;background:#3e6de0;color:#fff!important;font-weight:800;font-size:11.5px;padding:1px 7px;border-radius:7px}
+.fd,.nb{display:inline-block;margin-top:3px;color:#fff!important;font-weight:800;font-size:12px;padding:1px 8px;border-radius:7px}
+.fd{background:#1d8cc0}.nb{background:#e2558a}
 .lg .sep{width:1px;height:14px;background:#ddd}
 .as{--bg:#fff5d9;--ac:#e2a300}
 .dol{--bg:#e9f6ee;--ac:#2f9d5d}
@@ -68,8 +70,8 @@ const kids=[
 {name:'정예서',grade:'6학년',c:'#5b7fd6',h:'#e3e9f8',a:'#fff6dc',ac:'#7a4a00',ev:[
  [0,2,1,'통기타(월금)C','10:40~11:20 · 월요일만<br>방과후실3(B동4층)','as'],
  [0,9,1,'재능수학(셈)','17:10','jn'],
- [2,2,2,'스포츠캠프','10:30~11:50<br>1.6~1.15 플라잉디스크<br>1.20~2.12 넷볼','sp'],
- [4,2,2,'스포츠캠프','10:30~11:50<br>1.6~1.15 플라잉디스크<br>1.20~2.12 넷볼','sp'],
+ [2,2,2,'스포츠캠프','10:30~11:50<br><span class="fd">1.6~1.15 플라잉디스크</span><br><span class="nb">1.20~2.12 넷볼</span>','sp'],
+ [4,2,2,'스포츠캠프','10:30~11:50<br><span class="fd">1.6~1.15 플라잉디스크</span><br><span class="nb">1.20~2.12 넷볼</span>','sp'],
  [2,5,1,'쎈수학 과외','13:00','tu'],
  [2,8,4,'청담어학원','16시~19시<br><span class="blue">차량탑승 15:30<br>하차 19:27</span>','aca'],
  [4,8,4,'청담어학원','16시~19시<br><span class="blue">차량탑승 15:30<br>하차 19:27</span>','aca'],
@@ -103,10 +105,10 @@ const kids=[
  [1,4,3,'학교돌봄','점심 포함<br><span class="go">🏠 14:50 혼자 하교</span>','dol'],
  [3,4,3,'학교돌봄','점심 포함<br><span class="go">🏠 14:50 혼자 하교</span>','dol'],
  [4,4,3,'학교돌봄','점심 포함<br><span class="go">🏠 14:50 혼자 하교</span>','dol'],
- [0,8,1,'라엘음악학원','16:00','aca'],[3,8,1,'라엘음악학원','16:00<br><span class="pk">🚗 17:00 돌봄선생님 픽업</span>','aca'],[4,8,1,'라엘음악학원','16:00','aca'],
+ [0,8,1,'라엘음악학원','16:00','aca'],[3,8,1,'라엘음악학원','16:00','aca'],[4,8,1,'라엘음악학원','16:00','aca'],
  [2,7,1,'태권도','15시경<br><span class="pk">🚗 16:00 돌봄선생님 픽업</span>','tk'],
  [0,7,1,'태권도','15시경','tk'],[1,7,1,'태권도','15시경<br><span class="pk">🚗 16:00 돌봄선생님 픽업</span>','tk'],
- [3,7,1,'태권도','15시경','tk'],[4,7,1,'태권도','15시경','tk'],
+ [3,7,1,'태권도','15시경<br><span class="pk">🚗 16:00 돌봄선생님 픽업</span>','tk'],[4,7,1,'태권도','15시경','tk'],
 ],notes:[]},
 ];
 const SUB={영어:['#2f7fd1','#e4f0fc'],수학:['#e07a10','#fff0de'],국어:['#d6455d','#fde8ec'],음악:['#a34fc9','#f4e8fb'],운동:['#2f9d5d','#e6f5ec'],'과학·코딩':['#138a8a','#e0f3f3'],'바둑·보드게임':['#9a7b1c','#f8f1d9'],돌봄:['#7a8691','#eef1f3']};
