@@ -310,6 +310,13 @@
   if (root.fetch) root.fetch('../data/family/timetable-winter.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
     if (!d || !d.tables) return;
     S.seen = S.seen || [];
+    // 올려 둔 시간표가 새 판(rev)이면 같은 id 탭을 새 판으로 바꾼다
+    if ((d.rev || 0) > (S.winterRev || 0)) {
+      var changed = false;
+      d.tables.forEach(function (t) { S.tables.forEach(function (x, i) { if (x.id === t.id) { S.tables[i] = t; changed = true; } }); });
+      S.winterRev = d.rev || 0;
+      if (changed) { editIdx = -1; save(); all(); }
+    }
     var add = d.tables.filter(function (t) { return S.seen.indexOf(t.id) < 0 && !S.tables.some(function (x) { return x.id === t.id; }); });
     d.tables.forEach(function (t) { if (S.seen.indexOf(t.id) < 0) S.seen.push(t.id); });
     if (!add.length) return save();
