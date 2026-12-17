@@ -305,4 +305,15 @@
     rd.readAsText(f); this.value = '';
   });
   all();
+
+  // 온이음에 올려 둔 시간표(data/family/timetable-winter.json)를 한 번만 탭으로 더한다. 지운 탭은 다시 넣지 않는다.
+  if (root.fetch) root.fetch('../data/family/timetable-winter.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+    if (!d || !d.tables) return;
+    S.seen = S.seen || [];
+    var add = d.tables.filter(function (t) { return S.seen.indexOf(t.id) < 0 && !S.tables.some(function (x) { return x.id === t.id; }); });
+    d.tables.forEach(function (t) { if (S.seen.indexOf(t.id) < 0) S.seen.push(t.id); });
+    if (!add.length) return save();
+    if (S.isSample) { S.tables = []; S.isSample = false; S.cur = 0; }
+    S.tables = S.tables.concat(add); editIdx = -1; save(); all();
+  }).catch(function () {});
 })(typeof window !== 'undefined' ? window : this);
