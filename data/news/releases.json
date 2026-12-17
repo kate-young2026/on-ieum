@@ -1,6 +1,91 @@
 {
  "items": [
   {
+   "date": "2026-12-18",
+   "title": "Anthropic, 실험실 검증 보조금과 함께 Claude Conjectures 공개",
+   "link": "https://www.unite.ai/ko/anthropic-launches-claude-conjectures-with-grants-for-lab-testing/",
+   "source": "Unite.AI",
+   "published": "2026-12-17T17:37:21.000Z",
+   "lines": [
+    "Anthropic은 Claude 에이전트가 생성하고 인간 과학자들이 다듬은 수백 건의 생물학적 주장을 담은 공개 카탈로그인 Claude Conjectures를 공개했으며, 외부 연구자들이 이를 검증할 수 있도록…",
+    "대부분의 주장은 아직 실험으로 확인되지 않아, 2026년 12월 17일 공개 이후 결정적인 증거를 제시할 책임은 외부 연구실에 남아 있다."
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Introducing EmbeddingGemma for Biomedicine",
+   "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "source": "Google AI",
+   "published": "2026-12-17T17:00:00.000Z",
+   "lines": [
+    "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for…"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "title": "구글, 듣고 보면서 동시에 말하는 AI 음성 모델 ‘Gemini Live Duplex 1’ 공개",
+   "link": "https://welaunch.kr/post/welaunch/evD6IQLrw4uc9FH9DFX3",
+   "source": "위런치",
+   "published": "2026-12-17T05:13:11.000Z",
+   "lines": [
+    "보고·듣고·말하기 동시 처리하는 첫 풀듀플렉스 모델 선보여…어색한 침묵 없이 끼어들기·실시간 반응 구현 다국어·에이전트 중심 ‘Gemini Live 1’ 동시 출격…‘타우-벤치 3.0 보이스’ 과업 완료율…"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "title": "“보안용 파쇄 문서도 20분 만에 완벽 복원”… 스탠퍼드대생, GPT-6.3 아스트라 실험 결과 공개",
+   "link": "https://www.news21tongsin.co.kr/news/313276",
+   "source": "뉴스21 통신",
+   "published": "2026-12-17T04:55:10.000Z",
+   "lines": [
+    "사진=구글 제미나이 인포그래픽 그래픽 카드.",
+    "추현욱 기자 [뉴스21 통신=추현욱 ]인공지능(AI)의 발전이 기존의 물리적 보안 체계를 위협하는 수준에 이르렀다는 실험 결과가 나왔다.",
+    "보안용 문서 파쇄기로 잘게 잘린 문서가 최신 AI 모델에 의해 단 20분 만에 완벽하게 복원된 것이다.미국 캘리포니아주 스탠퍼드대학교에 재학 중인 타이스 시모니언은 지난 16일(현지시간) 자신의 소셜미디어…"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Anthropic, Claude API용 Rust SDK 공개 베타…타입 안전·스트리밍 지원",
+   "link": "https://www.didimkorea.net/news/625224",
+   "source": "https://www.didimkorea.net/",
+   "published": "2026-12-17T03:50:39.000Z",
+   "lines": [
+    "자료사진 (출처: Pixabay/9sdworld).",
+    "기사에 등장한 실제 현장이나 제품 사진이 아닙니다.Anthropic이 12월 16일 Claude API를 Rust에서 호출할 수 있는 SDK를 공개 베타로 출시했다.",
+    "공식 릴리스 노트는 타입이 지정된 요청과 응답, 스트리밍, 구조화된 출력, 재시도, 페이지네이션, OpenTelemetry 추적을 주요 기능"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "title": "구글, 최고수준 보안AI 제미나이 티타늄 출시…GPT·클로드 제쳐",
+   "link": "https://www.yna.co.kr/view/AKR20261217068100091",
+   "source": "연합뉴스",
+   "published": "2026-12-17T01:27:58.000Z",
+   "lines": [
+    "(샌프란시스코=연합뉴스) 권영전 특파원 = 인공지능(AI)을 이용한 사이버 공격이 급증하는 가운데 구글이 최고 수준의 방어 성능을 제공하는 보안..."
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "title": "구글, 사이버 보안 모델 ‘제미나이 티타늄’ 공개",
+   "link": "https://wowtale.net/2026/12/17/269855/",
+   "source": "와우테일",
+   "published": "2026-12-17T00:54:42.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "title": "구글 딥마인드, 실시간 대화 모델 Gemini Live 1·Live Duplex 1 공개",
+   "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxONXpybThUa05PYUY1R0RxT3BWQkV3dDdwSUxkN3l2cGtidDVnWlliUXYzLUhhSEQ2OTlhTHBqMWZDUWNobUVYLURiLUE5aUZQZ0JpLXE0VGUyZVRUSGs0ZkNVZ3M4OUFlVVhxSVJGTjN6czI4RTJtdk15ZlZFaDREOVAtMTc0VjBIZ1ZrMWVra3JRRlVZU1Vpak1ONmdmU25oMm9aVHAwUV9qb1U3a1dYTEwxdXpKU000cmJzNFZxSUZZNkVjNmpleDVMZU9pSFh5bDMteFZjSURnV2NoZ1pRaGdUWVVRQjZmRDBBOEx0Zl91Q1FaanNRbHYzTFVadEo3WFVLLVBGQ1poVm45alJBRm9xYzd6cDRTQzVMcG02b2VFYjRDbHlDZTRuVGhfNFZKNXMzdnVGdUpBclo2NXc?oc=5",
+   "source": "사이언스모니터",
+   "published": "2026-12-16T22:16:25.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
    "date": "2026-12-17",
    "title": "Google, 실시간 AI 대화를 위한 Gemini Live Duplex 1 출시",
    "link": "https://www.unite.ai/ko/google-launches-gemini-live-duplex-1-for-real-time-ai-conversation/",
@@ -128,89 +213,7 @@
    "lines": [
     "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Google, 향상된 정확도와 속도를 가진 Gemini Decision 2 모델 출시",
-   "link": "https://blockchain.news/ko/news/google-gemini-decision-2-launch-ko",
-   "source": "blockchain.news",
-   "published": "2026-12-15T22:46:40.000Z",
-   "lines": [
-    "Google이 $0.10 당 1M 입력 토큰으로 더 빠르고 정확한 다중 모드 및 긴 맥락 평가를 제공하는 최첨단 결정 모델 Gemini Decision 2를 공개했습니다."
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Google, 확률 기반 AI 의사결정을 위한 Gemini Decision 2 출시",
-   "link": "https://www.unite.ai/ko/google-releases-gemini-decision-2-for-probability-based-ai-decisions/",
-   "source": "Unite.AI",
-   "published": "2026-12-15T22:28:04.000Z",
-   "lines": [
-    "이제 개발자는 Google의 Gemini Decision 2를 사용해 텍스트, 이미지, 오디오, 동영상, PDF를 확률 기반 답변으로 변환하고, 이를 요청 라우팅, 정책 검사 적용, 콘텐츠 점수 산정에 활용할 수…",
-    "Google은 2026년 12월 15일 이 모델을 출시해 Google AI Studio의 Gemini Decisions API와 Google Cloud의 Gemini fo..."
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Anthropic, Claude 창작물을 공유하는 ‘Explore’ 출시…사용자 이름 선점 가능 [U]",
-   "link": "https://www.toldrop.com/ko/articles/u_N2HX7e7ihDWalf59",
-   "source": "Toldrop",
-   "published": "2026-12-15T20:23:05.000Z",
-   "lines": [
-    "Anthropic이 웹과 데스크톱에서 Claude 창작물을 공유하고 재사용하는 베타 디렉터리 Explore를 선보였다."
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "title": "구글 Gemini 에이전트 한국 포함 4개국 무료 출시",
-   "link": "https://ko.martincid.com/technology-ko/%EA%B5%AC%EA%B8%80-gemini-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%ED%95%9C%EA%B5%AD-%ED%8F%AC%ED%95%A8-4%EA%B0%9C%EA%B5%AD-%EB%AC%B4%EB%A3%8C-%EC%B6%9C%EC%8B%9C/",
-   "source": "Martin Cid Magazine",
-   "published": "2026-12-15T15:17:50.000Z",
-   "lines": [
-    "구글이 Gemini 앱에 새 Agent 탭을 추가해 아침 브리핑을 보내고 Gmail 답장을 작성하며 일정을 정리하는 Gemini 에이전트를 미국, 캐나다, 호주, 한국에서 무료로 내놓았다.",
-    "매장에 대신 전화하는 기능은 한국에서는 아직 쓸 수 없다."
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "title": "스티펠, 구글 Gemini 에이전트 출시 후 알파벳 ‘보유’ 의견 유지",
-   "link": "https://kr.investing.com/news/analyst-ratings/article-93CH-2210546",
-   "source": "Investing.com 한국어",
-   "published": "2026-12-15T14:09:00.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Kyndryl, Anthropic의 Claude Mythos 기반 AI 보안 서비스 출시 By Investing.com",
-   "link": "https://kr.investing.com/news/stock-market-news/article-2210505",
-   "source": "Investing.com 한국어",
-   "published": "2026-12-15T14:00:00.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Kyndryl, Anthropic의 Claude Mythos 기반 AI 보안 서비스 출시",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QUGx0WThIWElfVUZsZG81N0tiYW5vaE16T0FKYmRNTlBsa3YyQ2pmd3NVMlhpQ3FRWXJjeHVmanYxcEpWSkMyYU5SRlNhZnU0Tm1XYmI3TXlrancyX1ZzWGExajZ4OVhZNlNTSVFMaU4?oc=5",
-   "source": "Investing.com 한국어",
-   "published": "2026-12-15T14:00:00.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "title": "GPT-6 아스트라 출시 당일 비공개 언론 브리핑에서 'AGI 시대에 오신 걸 환영한다'고 말한 오픈AI 인물은 누구일까요?",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmbkVkbXJxektUQzdmYllKeHE1eGI4UXF1Y0pYVnBuQU13VzcwV1dCalVIdVJiXzBvY3kxMUY1OEU5MlZ3UkJEeGRVRlp4blpOLUJoemJOVVZhYWcxY0ZZMnZDZGZrcy1jbWdYc3ZB?oc=5",
-   "source": "스브스프리미엄",
-   "published": "2026-12-15T07:52:53.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
   }
  ],
- "updated": "2026-12-17"
+ "updated": "2026-12-18"
 }
