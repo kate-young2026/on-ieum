@@ -73,7 +73,7 @@ const kids=[
  [2,5,1,'쎈수학 과외','13:00','tu'],
  [2,8,4,'청담어학원','16시~19시<br><span class="blue">차량탑승 15:30<br>하차 19:27</span>','aca'],
  [4,8,4,'청담어학원','16시~19시<br><span class="blue">차량탑승 15:30<br>하차 19:27</span>','aca'],
-],notes:['<b style="color:#0f6e80">1.8(금)~1.10(일) 스키캠프 · 하이원리조트</b>','스포츠캠프 6학년 여자반(추첨)']},
+],notes:['<b style="color:#0f6e80">1.8(금)~1.10(일) 스키캠프 · 하이원리조트</b>']},
 {name:'정예봄',grade:'3학년',c:'#8e5bb5',h:'#ece4f4',a:'#efe6f7',ac:'#6a3a92',ev:[
  [1,0,2,'코딩①(화)A','9:10~10:30<br>A동2층 컴퓨터실','as'],
  [1,2,2,'보드게임①(화)B','10:40~12:00<br>A동3층 방과후실2','as'],
@@ -111,7 +111,7 @@ const kids=[
 ];
 const SUB={영어:['#2f7fd1','#e4f0fc'],수학:['#e07a10','#fff0de'],국어:['#d6455d','#fde8ec'],음악:['#a34fc9','#f4e8fb'],운동:['#2f9d5d','#e6f5ec'],'과학·코딩':['#138a8a','#e0f3f3'],'바둑·보드게임':['#9a7b1c','#f8f1d9'],돌봄:['#7a8691','#eef1f3']};
 const subj=t=>/English|영어|어학원/.test(t)?'영어':/국어·수학/.test(t)?'수학':/국어/.test(t)?'국어':/수학|시매쓰|뉴기프티드/.test(t)?'수학':/피아노|음악학원|통기타/.test(t)?'음악':/태권도|배드민턴|스포츠|줄넘기|축구/.test(t)?'운동':/과학|코딩|드론/.test(t)?'과학·코딩':/바둑|보드게임/.test(t)?'바둑·보드게임':'돌봄';
-const TYPE={as:'방과후',sp:'방과후',aca:'학원',tk:'학원',jn:'재능',tu:'과외'};
+const TYPE={as:'방과후',aca:'학원',tk:'학원',jn:'재능',tu:'과외'};
 const root=document.getElementById('root');
 for(const k of kids){
  const grid=ROWS.map(()=>DAYS.map(()=>null));
@@ -127,7 +127,7 @@ for(const k of kids){
    h+=`<td class="ev" rowspan="${s}" style="--bg:${SUB[sj][1]};--ac:${SUB[sj][0]}">${ty?`<em class="ty ty-${cls==='sp'?'as':cls==='tk'?'aca':cls}">${ty}</em>`:''}<b>${t}</b>${sub?`<small>${sub}</small>`:''}</td>`;});
   h+='</tr>';});
  const used=[...new Set(k.ev.filter(e=>e[3]).map(e=>subj(e[3])))];
- const tys=[...new Set(k.ev.filter(e=>e[3]&&TYPE[e[5]]).map(e=>e[5]==='sp'?'as':e[5]==='tk'?'aca':e[5]))];
+ const tys=[...new Set(k.ev.filter(e=>e[3]&&TYPE[e[5]]).map(e=>e[5]==='tk'?'aca':e[5]))];
  h+=`</table><div class="lg">${used.map(n=>`<span><i style="background:${SUB[n][0]}"></i>${n}</span>`).join('')}<span class="sep"></span>${tys.map(c=>`<em class="ty ty-${c}">${TYPE[c]}</em>`).join('')}${k.notes.length?`<span class="nt">${k.notes.join(' · ')}</span>`:''}</div></div>`;
  root.insertAdjacentHTML('beforeend','<div class="fit">'+h+'</div>');
 }
