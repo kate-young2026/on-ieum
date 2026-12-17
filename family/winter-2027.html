@@ -5,13 +5,14 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;800&display=swap"><style>
 html{background:#f1efea}
 .bar{max-width:1123px;margin:0 auto;padding:14px 16px;display:flex;gap:10px;font:14px 'Noto Sans KR',sans-serif}
-.bar a,.bar button{color:#1f2328;background:#fff;border:1px solid #ddd;border-radius:999px;padding:6px 14px;text-decoration:none;cursor:pointer;font:inherit}
+.bar a,.bar button{-webkit-tap-highlight-color:transparent;color:#1f2328;background:#fff;border:1px solid #ddd;border-radius:999px;padding:6px 14px;text-decoration:none;cursor:pointer;font:inherit}
 .fit{margin:0 auto 18px;transform-origin:top left}
 .fit .page{border-radius:14px;box-shadow:0 2px 14px rgba(0,0,0,.06)}
-@media print{html{background:#fff}.bar{display:none}.fit{transform:none!important;height:auto!important;margin:0!important}.fit .page{border-radius:0;box-shadow:none}}
+@page{size:A4 landscape;margin:0}
+@media print{html,body{background:#fff;margin:0}.fit .page{page-break-after:always;break-after:page}.bar{display:none}.fit{transform:none!important;height:auto!important;margin:0!important}.fit .page{border-radius:0;box-shadow:none}}
 
 @page{size:A4 landscape;margin:0}
-*{box-sizing:border-box}body{margin:0;font-family:'Noto Sans KR',sans-serif;color:#1f2328;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}body{margin:0;font-family:'Noto Sans KR',sans-serif;color:#1f2328;-webkit-font-smoothing:antialiased}
 .page{width:1123px;height:794px;padding:26px 48px 20px;page-break-after:always;background:#fff;display:flex;flex-direction:column;overflow:hidden}
 .hd{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:10px}
 .who{font-size:14px;font-weight:700;color:var(--c);letter-spacing:.5px;margin-bottom:2px}
@@ -31,7 +32,7 @@ td{border-radius:8px;background:#f6f6f4;text-align:left;vertical-align:top;paddi
 td.tm{background:none;text-align:right;vertical-align:middle;font-size:12.5px;font-weight:700;color:#9aa0a6;padding:0 8px 0 0}
 tr.lunch td:not(.ev){background:#fbf8ef;padding:0}
 tr.lunch td.tm{background:none;color:#c2a868}
-.ev{background:var(--bg);box-shadow:inset 3px 0 0 var(--ac)}
+.ev{background:var(--bg);border-left:4px solid var(--ac);padding-left:7px}
 .ev b{display:block;font-size:14.5px;color:#1f2328;margin-bottom:1px;line-height:1.25;padding-right:44px}
 .ev small{display:block;font-size:11.5px;color:#4a4f55}
 .ev{position:relative}
@@ -53,14 +54,14 @@ tr.lunch td.tm{background:none;color:#c2a868}
 .tk{--bg:#e4f4f4;--ac:#178a8a}
 .aca{--bg:#f0edfb;--ac:#7656c9}
 .sp{--bg:#e3f2fa;--ac:#1d8cc0}
-.memo{background:#f6f6f4!important;box-shadow:none!important} .memo small{color:#3e6de0;font-weight:700;font-size:12.5px}
+.memo{background:#f6f6f4!important;border-left:0!important} .memo small{color:#3e6de0;font-weight:700;font-size:12.5px}
 .blue{color:#3e6de0!important}
 .lg{display:flex;gap:16px;margin-top:12px;font-size:11.5px;color:#6b7075;align-items:center;flex-wrap:wrap}
 .lg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
 .nt{margin-left:auto;color:#1f2328}
 .note{margin-top:6px;font-size:12px;color:#1f2328}
 </style></head><body>
-<div class="bar"><a href="../rooms/timetable.html">← 시간표 방</a><button onclick="print()">인쇄 · PDF</button></div>
+<div class="bar"><a href="../rooms/timetable.html">← 시간표 방</a><button onclick="print()">🖨 인쇄하기</button><a href="winter-2027.pdf" download="겨울방학_시간표.pdf">⬇ PDF 저장</a></div>
 <div id="root"></div>
 <script>
 const ROWS=['9:00~9:40','9:50~10:30','10:40~11:20','11:30~12:10','점심시간','13시','14시','15시','16시','17시','18시','19시'];
