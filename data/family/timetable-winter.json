@@ -1,7 +1,7 @@
 {
  "app": "onieum-timetable",
  "v": 1,
- "rev": 2,
+ "rev": 3,
  "tables": [
   {
    "id": "tw02027",
@@ -557,7 +557,7 @@
      "span": 1,
      "time": "",
      "title": "라엘음악학원",
-     "place": "15:45\n🚗 끝나면 돌봄선생님 픽업",
+     "place": "16:00\n🚗 17:00 돌봄선생님 픽업",
      "ink": "black",
      "bg": "none"
     },
@@ -577,7 +577,7 @@
      "span": 1,
      "time": "",
      "title": "태권도",
-     "place": "15시경\n🚗 끝나면 돌봄선생님 픽업",
+     "place": "15시경\n🚗 16:00 돌봄선생님 픽업",
      "ink": "green",
      "bg": "none"
     },
@@ -597,7 +597,7 @@
      "span": 1,
      "time": "",
      "title": "태권도",
-     "place": "15시경\n🚗 끝나면 돌봄선생님 픽업",
+     "place": "15시경\n🚗 16:00 돌봄선생님 픽업",
      "ink": "green",
      "bg": "none"
     },
