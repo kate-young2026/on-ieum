@@ -236,7 +236,7 @@
      "span": 2,
      "time": "",
      "title": "학교돌봄",
-     "place": "점심 포함",
+     "place": "점심 포함\n🏠 14시경 하교 → 태권도",
      "ink": "green",
      "bg": "mint"
     },
@@ -246,7 +246,7 @@
      "span": 2,
      "time": "",
      "title": "학교돌봄",
-     "place": "점심 포함",
+     "place": "점심 포함\n🏠 14시경 하교 → 태권도",
      "ink": "green",
      "bg": "mint"
     },
@@ -435,7 +435,7 @@
      "row": 0,
      "span": 1,
      "time": "",
-     "title": "Fun English(월수)A",
+     "title": "Fun English A",
      "place": "9:00~9:40 · A동3층 방과후실1",
      "ink": "red",
      "bg": "yellow"
@@ -475,7 +475,7 @@
      "row": 0,
      "span": 1,
      "time": "",
-     "title": "Fun English(월수)A",
+     "title": "Fun English A",
      "place": "9:00~9:40 · A동3층 방과후실1",
      "ink": "red",
      "bg": "yellow"
@@ -495,48 +495,48 @@
      "row": 4,
      "span": 1,
      "time": "",
-     "title": "12시 혼자 하교",
-     "place": "12:30 재능 국어·수학",
+     "title": "재능 국어·수학",
+     "place": "12:30\n🏠 12:00 혼자 하교",
      "ink": "blue",
      "bg": "sky"
     },
     {
      "day": "월",
      "row": 4,
-     "span": 2,
+     "span": 3,
      "time": "",
      "title": "학교돌봄",
-     "place": "점심 포함\n혼자 하교 14:00",
+     "place": "점심 포함\n🏠 14:30 혼자 하교",
      "ink": "green",
      "bg": "mint"
     },
     {
      "day": "화",
      "row": 4,
-     "span": 2,
+     "span": 3,
      "time": "",
      "title": "학교돌봄",
-     "place": "점심 포함\n혼자 하교 14:00",
+     "place": "점심 포함\n🏠 14:30 혼자 하교",
      "ink": "green",
      "bg": "mint"
     },
     {
      "day": "목",
      "row": 4,
-     "span": 2,
+     "span": 3,
      "time": "",
      "title": "학교돌봄",
-     "place": "점심 포함\n혼자 하교 14:00",
+     "place": "점심 포함\n🏠 14:30 혼자 하교",
      "ink": "green",
      "bg": "mint"
     },
     {
      "day": "금",
      "row": 4,
-     "span": 2,
+     "span": 3,
      "time": "",
      "title": "학교돌봄",
-     "place": "점심 포함\n혼자 하교 14:00",
+     "place": "점심 포함\n🏠 14:30 혼자 하교",
      "ink": "green",
      "bg": "mint"
     },
@@ -572,11 +572,11 @@
     },
     {
      "day": "수",
-     "row": 6,
+     "row": 7,
      "span": 1,
      "time": "",
      "title": "태권도",
-     "place": "14:00",
+     "place": "15시경",
      "ink": "green",
      "bg": "none"
     },
@@ -592,21 +592,21 @@
     },
     {
      "day": "월",
-     "row": 6,
+     "row": 7,
      "span": 1,
      "time": "",
      "title": "태권도",
-     "place": "14:00",
+     "place": "15시경",
      "ink": "green",
      "bg": "none"
     },
     {
      "day": "화",
-     "row": 6,
+     "row": 7,
      "span": 1,
      "time": "",
      "title": "태권도",
-     "place": "14:00",
+     "place": "15시경",
      "ink": "green",
      "bg": "none"
     },
@@ -622,11 +622,11 @@
     },
     {
      "day": "목",
-     "row": 6,
+     "row": 7,
      "span": 1,
      "time": "",
      "title": "태권도",
-     "place": "14:00",
+     "place": "15시경",
      "ink": "green",
      "bg": "none"
     },
@@ -642,11 +642,11 @@
     },
     {
      "day": "금",
-     "row": 6,
+     "row": 7,
      "span": 1,
      "time": "",
      "title": "태권도",
-     "place": "14:00",
+     "place": "15시경",
      "ink": "green",
      "bg": "none"
     }
