@@ -1,6 +1,7 @@
 {
  "app": "onieum-timetable",
  "v": 1,
+ "rev": 2,
  "tables": [
   {
    "id": "tw02027",
@@ -506,7 +507,7 @@
      "span": 3,
      "time": "",
      "title": "학교돌봄",
-     "place": "점심 포함\n🏠 14:30 혼자 하교",
+     "place": "점심 포함\n🏠 14:50 혼자 하교",
      "ink": "green",
      "bg": "mint"
     },
@@ -516,7 +517,7 @@
      "span": 3,
      "time": "",
      "title": "학교돌봄",
-     "place": "점심 포함\n🏠 14:30 혼자 하교",
+     "place": "점심 포함\n🏠 14:50 혼자 하교",
      "ink": "green",
      "bg": "mint"
     },
@@ -526,7 +527,7 @@
      "span": 3,
      "time": "",
      "title": "학교돌봄",
-     "place": "점심 포함\n🏠 14:30 혼자 하교",
+     "place": "점심 포함\n🏠 14:50 혼자 하교",
      "ink": "green",
      "bg": "mint"
     },
@@ -536,7 +537,7 @@
      "span": 3,
      "time": "",
      "title": "학교돌봄",
-     "place": "점심 포함\n🏠 14:30 혼자 하교",
+     "place": "점심 포함\n🏠 14:50 혼자 하교",
      "ink": "green",
      "bg": "mint"
     },
@@ -556,7 +557,7 @@
      "span": 1,
      "time": "",
      "title": "라엘음악학원",
-     "place": "15:45",
+     "place": "15:45\n🚗 끝나면 돌봄선생님 픽업",
      "ink": "black",
      "bg": "none"
     },
@@ -576,18 +577,8 @@
      "span": 1,
      "time": "",
      "title": "태권도",
-     "place": "15시경",
+     "place": "15시경\n🚗 끝나면 돌봄선생님 픽업",
      "ink": "green",
-     "bg": "none"
-    },
-    {
-     "day": "수",
-     "row": 9,
-     "span": 1,
-     "time": "",
-     "title": "17시 돌봄선생님",
-     "place": "",
-     "ink": "black",
      "bg": "none"
     },
     {
@@ -606,18 +597,8 @@
      "span": 1,
      "time": "",
      "title": "태권도",
-     "place": "15시경",
+     "place": "15시경\n🚗 끝나면 돌봄선생님 픽업",
      "ink": "green",
-     "bg": "none"
-    },
-    {
-     "day": "화",
-     "row": 10,
-     "span": 1,
-     "time": "",
-     "title": "18시 돌봄선생님",
-     "place": "",
-     "ink": "black",
      "bg": "none"
     },
     {
@@ -628,16 +609,6 @@
      "title": "태권도",
      "place": "15시경",
      "ink": "green",
-     "bg": "none"
-    },
-    {
-     "day": "목",
-     "row": 10,
-     "span": 1,
-     "time": "",
-     "title": "18시 돌봄선생님",
-     "place": "",
-     "ink": "black",
      "bg": "none"
     },
     {
