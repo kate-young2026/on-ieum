@@ -1,0 +1,656 @@
+{
+ "app": "onieum-timetable",
+ "v": 1,
+ "tables": [
+  {
+   "id": "tw02027",
+   "grade": "6학년",
+   "name": "정예서 겨울방학",
+   "start": "2027.1.6부터 · 1.8(금)~1.10(일) 스키캠프(하이원리조트)",
+   "theme": "blue",
+   "weekend": "없음",
+   "rows": [
+    {
+     "label": "9:00~9:40",
+     "kind": "free"
+    },
+    {
+     "label": "9:50~10:30",
+     "kind": "free"
+    },
+    {
+     "label": "10:40~11:20",
+     "kind": "free"
+    },
+    {
+     "label": "11:30~12:10",
+     "kind": "free"
+    },
+    {
+     "label": "점심시간",
+     "kind": "lunch"
+    },
+    {
+     "label": "13시",
+     "kind": "free"
+    },
+    {
+     "label": "14시",
+     "kind": "free"
+    },
+    {
+     "label": "15시",
+     "kind": "free"
+    },
+    {
+     "label": "16시",
+     "kind": "free"
+    },
+    {
+     "label": "17시",
+     "kind": "free"
+    },
+    {
+     "label": "18시",
+     "kind": "free"
+    },
+    {
+     "label": "19시",
+     "kind": "free"
+    }
+   ],
+   "entries": [
+    {
+     "day": "월",
+     "row": 2,
+     "span": 1,
+     "time": "",
+     "title": "통기타(월금)C",
+     "place": "10:40~11:20 · 월요일만\n방과후실3(B동4층)",
+     "ink": "black",
+     "bg": "yellow"
+    },
+    {
+     "day": "월",
+     "row": 9,
+     "span": 1,
+     "time": "",
+     "title": "재능수학(셈)",
+     "place": "17:10",
+     "ink": "blue",
+     "bg": "sky"
+    },
+    {
+     "day": "수",
+     "row": 2,
+     "span": 2,
+     "time": "",
+     "title": "스포츠캠프",
+     "place": "10:30~11:50\n1.6~1.15 플라잉디스크\n1.20~2.12 넷볼",
+     "ink": "blue",
+     "bg": "sky"
+    },
+    {
+     "day": "금",
+     "row": 2,
+     "span": 2,
+     "time": "",
+     "title": "스포츠캠프",
+     "place": "10:30~11:50\n1.6~1.15 플라잉디스크\n1.20~2.12 넷볼",
+     "ink": "blue",
+     "bg": "sky"
+    },
+    {
+     "day": "수",
+     "row": 5,
+     "span": 1,
+     "time": "",
+     "title": "쎈수학 과외",
+     "place": "13:00",
+     "ink": "red",
+     "bg": "pink"
+    },
+    {
+     "day": "수",
+     "row": 8,
+     "span": 4,
+     "time": "",
+     "title": "청담어학원",
+     "place": "16시~19시\n차량탑승 15:30\n하차 19:27",
+     "ink": "black",
+     "bg": "none"
+    },
+    {
+     "day": "금",
+     "row": 8,
+     "span": 4,
+     "time": "",
+     "title": "청담어학원",
+     "place": "16시~19시\n차량탑승 15:30\n하차 19:27",
+     "ink": "black",
+     "bg": "none"
+    }
+   ]
+  },
+  {
+   "id": "tw12027",
+   "grade": "3학년",
+   "name": "정예봄 겨울방학",
+   "start": "2027.1.6부터",
+   "theme": "purple",
+   "weekend": "없음",
+   "rows": [
+    {
+     "label": "9:00~9:40",
+     "kind": "free"
+    },
+    {
+     "label": "9:50~10:30",
+     "kind": "free"
+    },
+    {
+     "label": "10:40~11:20",
+     "kind": "free"
+    },
+    {
+     "label": "11:30~12:10",
+     "kind": "free"
+    },
+    {
+     "label": "점심시간",
+     "kind": "lunch"
+    },
+    {
+     "label": "13시",
+     "kind": "free"
+    },
+    {
+     "label": "14시",
+     "kind": "free"
+    },
+    {
+     "label": "15시",
+     "kind": "free"
+    },
+    {
+     "label": "16시",
+     "kind": "free"
+    },
+    {
+     "label": "17시",
+     "kind": "free"
+    },
+    {
+     "label": "18시",
+     "kind": "free"
+    },
+    {
+     "label": "19시",
+     "kind": "free"
+    }
+   ],
+   "entries": [
+    {
+     "day": "화",
+     "row": 0,
+     "span": 2,
+     "time": "",
+     "title": "코딩①(화)A",
+     "place": "9:10~10:30\nA동2층 컴퓨터실",
+     "ink": "purple",
+     "bg": "violet"
+    },
+    {
+     "day": "화",
+     "row": 2,
+     "span": 2,
+     "time": "",
+     "title": "보드게임①(화)B",
+     "place": "10:40~12:00\nA동3층 방과후실2",
+     "ink": "purple",
+     "bg": "violet"
+    },
+    {
+     "day": "목",
+     "row": 2,
+     "span": 2,
+     "time": "",
+     "title": "음악줄넘기①(목)B",
+     "place": "10:40~12:00\nB동4층 소강당",
+     "ink": "purple",
+     "bg": "violet"
+    },
+    {
+     "day": "수",
+     "row": 3,
+     "span": 1,
+     "time": "",
+     "title": "재능국어",
+     "place": "11:30",
+     "ink": "blue",
+     "bg": "sky"
+    },
+    {
+     "day": "화",
+     "row": 4,
+     "span": 2,
+     "time": "",
+     "title": "학교돌봄",
+     "place": "점심 포함\n🏠 14시경 하교 → 태권도",
+     "ink": "green",
+     "bg": "mint"
+    },
+    {
+     "day": "목",
+     "row": 4,
+     "span": 2,
+     "time": "",
+     "title": "학교돌봄",
+     "place": "점심 포함\n🏠 14시경 하교 → 태권도",
+     "ink": "green",
+     "bg": "mint"
+    },
+    {
+     "day": "월",
+     "row": 7,
+     "span": 2,
+     "time": "",
+     "title": "시매쓰",
+     "place": "15:30~17:25\n차량탑승 15:10",
+     "ink": "black",
+     "bg": "none"
+    },
+    {
+     "day": "화",
+     "row": 8,
+     "span": 1,
+     "time": "",
+     "title": "라라피아노",
+     "place": "16:30",
+     "ink": "black",
+     "bg": "none"
+    },
+    {
+     "day": "수",
+     "row": 6,
+     "span": 1,
+     "time": "",
+     "title": "영어(서후네)",
+     "place": "14:00",
+     "ink": "black",
+     "bg": "none"
+    },
+    {
+     "day": "수",
+     "row": 7,
+     "span": 1,
+     "time": "",
+     "title": "라라피아노",
+     "place": "15:30",
+     "ink": "black",
+     "bg": "none"
+    },
+    {
+     "day": "목",
+     "row": 6,
+     "span": 1,
+     "time": "",
+     "title": "태권도",
+     "place": "14시경",
+     "ink": "green",
+     "bg": "none"
+    },
+    {
+     "day": "월",
+     "row": 2,
+     "span": 1,
+     "time": "",
+     "title": "영어(서후네)",
+     "place": "11:00",
+     "ink": "black",
+     "bg": "none"
+    },
+    {
+     "day": "목",
+     "row": 9,
+     "span": 3,
+     "time": "",
+     "title": "시매쓰 뉴기프티드",
+     "place": "17:30~\n탑승 16:45\n하차 19:15",
+     "ink": "black",
+     "bg": "none"
+    },
+    {
+     "day": "금",
+     "row": 7,
+     "span": 1,
+     "time": "",
+     "title": "영어(서후네)",
+     "place": "15:00",
+     "ink": "black",
+     "bg": "none"
+    },
+    {
+     "day": "월",
+     "row": 6,
+     "span": 1,
+     "time": "",
+     "title": "태권도",
+     "place": "14시경",
+     "ink": "green",
+     "bg": "none"
+    },
+    {
+     "day": "화",
+     "row": 6,
+     "span": 1,
+     "time": "",
+     "title": "태권도",
+     "place": "14시경",
+     "ink": "green",
+     "bg": "none"
+    },
+    {
+     "day": "수",
+     "row": 10,
+     "span": 1,
+     "time": "",
+     "title": "태권도",
+     "place": "",
+     "ink": "green",
+     "bg": "none"
+    },
+    {
+     "day": "금",
+     "row": 6,
+     "span": 1,
+     "time": "",
+     "title": "태권도",
+     "place": "14시경",
+     "ink": "green",
+     "bg": "none"
+    }
+   ]
+  },
+  {
+   "id": "tw22027",
+   "grade": "1학년",
+   "name": "정예건 겨울방학",
+   "start": "2027.1.6부터",
+   "theme": "green",
+   "weekend": "없음",
+   "rows": [
+    {
+     "label": "9:00~9:40",
+     "kind": "free"
+    },
+    {
+     "label": "9:50~10:30",
+     "kind": "free"
+    },
+    {
+     "label": "10:40~11:20",
+     "kind": "free"
+    },
+    {
+     "label": "11:30~12:10",
+     "kind": "free"
+    },
+    {
+     "label": "점심시간",
+     "kind": "lunch"
+    },
+    {
+     "label": "13시",
+     "kind": "free"
+    },
+    {
+     "label": "14시",
+     "kind": "free"
+    },
+    {
+     "label": "15시",
+     "kind": "free"
+    },
+    {
+     "label": "16시",
+     "kind": "free"
+    },
+    {
+     "label": "17시",
+     "kind": "free"
+    },
+    {
+     "label": "18시",
+     "kind": "free"
+    },
+    {
+     "label": "19시",
+     "kind": "free"
+    }
+   ],
+   "entries": [
+    {
+     "day": "월",
+     "row": 0,
+     "span": 1,
+     "time": "",
+     "title": "Fun English A",
+     "place": "9:00~9:40 · A동3층 방과후실1",
+     "ink": "red",
+     "bg": "yellow"
+    },
+    {
+     "day": "월",
+     "row": 2,
+     "span": 2,
+     "time": "",
+     "title": "바둑①(월)B",
+     "place": "10:40~12:00\nB동4층 과학실3",
+     "ink": "red",
+     "bg": "yellow"
+    },
+    {
+     "day": "화",
+     "row": 1,
+     "span": 1,
+     "time": "",
+     "title": "배드민턴(화)A",
+     "place": "9:50~10:30 · A동2층 대강당",
+     "ink": "red",
+     "bg": "yellow"
+    },
+    {
+     "day": "화",
+     "row": 2,
+     "span": 2,
+     "time": "",
+     "title": "창의과학(화)B",
+     "place": "10:40~12:00\nA동3층 과학실2",
+     "ink": "red",
+     "bg": "yellow"
+    },
+    {
+     "day": "수",
+     "row": 0,
+     "span": 1,
+     "time": "",
+     "title": "Fun English A",
+     "place": "9:00~9:40 · A동3층 방과후실1",
+     "ink": "red",
+     "bg": "yellow"
+    },
+    {
+     "day": "금",
+     "row": 0,
+     "span": 2,
+     "time": "",
+     "title": "드론과학(금)A",
+     "place": "9:10~10:30\nA동3층 과학실2",
+     "ink": "red",
+     "bg": "yellow"
+    },
+    {
+     "day": "수",
+     "row": 4,
+     "span": 1,
+     "time": "",
+     "title": "재능 국어·수학",
+     "place": "12:30\n🏠 12:00 혼자 하교",
+     "ink": "blue",
+     "bg": "sky"
+    },
+    {
+     "day": "월",
+     "row": 4,
+     "span": 3,
+     "time": "",
+     "title": "학교돌봄",
+     "place": "점심 포함\n🏠 14:30 혼자 하교",
+     "ink": "green",
+     "bg": "mint"
+    },
+    {
+     "day": "화",
+     "row": 4,
+     "span": 3,
+     "time": "",
+     "title": "학교돌봄",
+     "place": "점심 포함\n🏠 14:30 혼자 하교",
+     "ink": "green",
+     "bg": "mint"
+    },
+    {
+     "day": "목",
+     "row": 4,
+     "span": 3,
+     "time": "",
+     "title": "학교돌봄",
+     "place": "점심 포함\n🏠 14:30 혼자 하교",
+     "ink": "green",
+     "bg": "mint"
+    },
+    {
+     "day": "금",
+     "row": 4,
+     "span": 3,
+     "time": "",
+     "title": "학교돌봄",
+     "place": "점심 포함\n🏠 14:30 혼자 하교",
+     "ink": "green",
+     "bg": "mint"
+    },
+    {
+     "day": "월",
+     "row": 8,
+     "span": 1,
+     "time": "",
+     "title": "라엘음악학원",
+     "place": "16:00",
+     "ink": "black",
+     "bg": "none"
+    },
+    {
+     "day": "목",
+     "row": 8,
+     "span": 1,
+     "time": "",
+     "title": "라엘음악학원",
+     "place": "15:45",
+     "ink": "black",
+     "bg": "none"
+    },
+    {
+     "day": "금",
+     "row": 8,
+     "span": 1,
+     "time": "",
+     "title": "라엘음악학원",
+     "place": "16:00",
+     "ink": "black",
+     "bg": "none"
+    },
+    {
+     "day": "수",
+     "row": 7,
+     "span": 1,
+     "time": "",
+     "title": "태권도",
+     "place": "15시경",
+     "ink": "green",
+     "bg": "none"
+    },
+    {
+     "day": "수",
+     "row": 9,
+     "span": 1,
+     "time": "",
+     "title": "17시 돌봄선생님",
+     "place": "",
+     "ink": "black",
+     "bg": "none"
+    },
+    {
+     "day": "월",
+     "row": 7,
+     "span": 1,
+     "time": "",
+     "title": "태권도",
+     "place": "15시경",
+     "ink": "green",
+     "bg": "none"
+    },
+    {
+     "day": "화",
+     "row": 7,
+     "span": 1,
+     "time": "",
+     "title": "태권도",
+     "place": "15시경",
+     "ink": "green",
+     "bg": "none"
+    },
+    {
+     "day": "화",
+     "row": 10,
+     "span": 1,
+     "time": "",
+     "title": "18시 돌봄선생님",
+     "place": "",
+     "ink": "black",
+     "bg": "none"
+    },
+    {
+     "day": "목",
+     "row": 7,
+     "span": 1,
+     "time": "",
+     "title": "태권도",
+     "place": "15시경",
+     "ink": "green",
+     "bg": "none"
+    },
+    {
+     "day": "목",
+     "row": 10,
+     "span": 1,
+     "time": "",
+     "title": "18시 돌봄선생님",
+     "place": "",
+     "ink": "black",
+     "bg": "none"
+    },
+    {
+     "day": "금",
+     "row": 7,
+     "span": 1,
+     "time": "",
+     "title": "태권도",
+     "place": "15시경",
+     "ink": "green",
+     "bg": "none"
+    }
+   ]
+  }
+ ]
+}
