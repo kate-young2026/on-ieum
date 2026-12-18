@@ -2,6 +2,36 @@
  "items": [
   {
    "date": "2026-12-18",
+   "title": "Gemini Live Duplex 1 vs Gemini Live 1: 어떤 것을 출시할까",
+   "link": "https://www.orcarouter.ai/ko/blog/gemini-live-duplex-1-vs-gemini-live-1",
+   "source": "OrcaRouter",
+   "published": "2026-12-17T21:05:20.000Z",
+   "lines": [
+    "Duplex 1은 Speech to Speech Index에서 90.9점으로 1위를 차지했고, Gemini Live 1은 작업 성공률과 70개 이상의 언어 지원에서 우세하며 시간당 비용도 $8.12 대비…"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Claude, 빠른 쓰기 및 실시간 번역 베타 버전 출시",
+   "link": "https://blockchain.news/ko/news/claude-quick-write-live-translation-beta-ko",
+   "source": "blockchain.news",
+   "published": "2026-12-17T20:20:07.000Z",
+   "lines": [
+    "Anthropic이 Claude에 빠른 쓰기 및 실시간 번역 기능을 도입하여 앱 내 음성 입력 및 실시간 다국어 통신을 가능하게 합니다."
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Anthropic, Claude 빠른 쓰기와 실시간 번역 베타 출시",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNHE5b2NfTlpRcVBpeWNvejYwd3JNZmJZWjAydTFaNDcwSDlKYkVIdVliMEJOUVBydzJaV1RfVTVzTlZLZ3o0UUpyUWczNXk5dnVTcUZBb3hBVm1LSUN1WnVad0JTQzNGdzhJS2VSNF8za21OOEt3SVNRTTdZRG5lSzdPT3c5c1JybFg0cnNSR2NPV3lnX1E?oc=5",
+   "source": "Unite.AI",
+   "published": "2026-12-17T18:23:03.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-18",
    "title": "Anthropic, 실험실 검증 보조금과 함께 Claude Conjectures 공개",
    "link": "https://www.unite.ai/ko/anthropic-launches-claude-conjectures-with-grants-for-lab-testing/",
    "source": "Unite.AI",
@@ -19,6 +49,17 @@
    "published": "2026-12-17T17:00:00.000Z",
    "lines": [
     "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for…"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Gemini 에이전트에 컨텍스트 제공: 20개 이상의 파트너 플러그인과 300개 이상의 커넥터 출시",
+   "link": "https://cloud.google.com/blog/ko/topics/partners/introducing-partner-plugins",
+   "source": "Google Cloud",
+   "published": "2026-12-17T06:02:33.000Z",
+   "lines": [
+    "Gemini 에이전트를 위한 20개 이상의 검증된 파트너 플러그인과 300개 이상의 MCP 커넥터를 살펴보세요.",
+    "엔터프라이즈 도구 전반에 걸쳐 거버넌스가 적용된 다단계 워크플로를 실행합니다."
    ]
   },
   {
@@ -53,6 +94,16 @@
     "자료사진 (출처: Pixabay/9sdworld).",
     "기사에 등장한 실제 현장이나 제품 사진이 아닙니다.Anthropic이 12월 16일 Claude API를 Rust에서 호출할 수 있는 SDK를 공개 베타로 출시했다.",
     "공식 릴리스 노트는 타입이 지정된 요청과 응답, 스트리밍, 구조화된 출력, 재시도, 페이지네이션, OpenTelemetry 추적을 주요 기능"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "title": "한국AI통신, Chat GPT 플러그인 정식 출시",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1raTltaGdSd3hLT0t3UEhULVBNY01JSGJfalJobjVSenFEZXNPbFJhOWkxLXJTeFQ4RTQ2OVdfMXJodXJtNFJlSDFOMVJEUQ?oc=5",
+   "source": "www.dt.co.kr",
+   "published": "2026-12-17T02:19:22.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
   },
   {
@@ -161,57 +212,6 @@
     "Claude Free, Pro, Max, Ultra 및 Team 요금제 사용자는 이제 Claude 계정으로 지원되는 플러그인에 가입하거나 로그인할 수 있습니다.",
     "Claude가 도구를 추천할 때 별도의 로그인 정보를 만들 필요가 없습니다.",
     "Anthropic은 2026년 12월 16일 Sign in with Claude를 베타 버전으로 출시했으며, 개발자는 자체 앱이나 웹사이트의 로그인 페이지에..."
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Google, 사이버 방어 모델 Gemini Titanium 공개…승인 파트너 한정",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RLUhsX3B4SHRYMWdHMmJRXzZDUlJQN1JNeURzYm1NYnRhTEh6SzJMemZiY1YxMlBzWG5USXFrbFRvNU9hWTI0MHVTSVExZ1ZmREhZVUxfeml3X0UwX0JPdlRVTTZ2bDVVWDZHbDFleXhPMHVFa0dKcw?oc=5",
-   "source": "AMEET MEDIA",
-   "published": "2026-12-16T16:00:00.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Gemini Titanium 공개, 승인된 파트너에 입력 100만 토큰당 $6",
-   "link": "https://ameet-media.com/official/49a35cbd-bba5-4e19-a234-3c08f2608a25",
-   "source": "AMEET MEDIA",
-   "published": "2026-12-16T16:00:00.000Z",
-   "lines": [
-    "Google DeepMind가 12월 17일 01시(한국 시각, 12월 16일 16:00 UTC) 사이버 방어 특화 모델 Gemini Titanium을 공개했습니다.",
-    "새로 만든 Fairwind Beacon 등급을 통해 승인된 파트너에게만 제공하며, 취약점 발견·패치·침투 ..."
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "title": "[주간스타트업동향] 네오사피엔스 ‘타입캐스트’, 챗GPT 플러그인 출시 外",
-   "link": "https://www.donga.com/news/It/article/all/20261216/135213389/1",
-   "source": "동아일보",
-   "published": "2026-12-16T08:30:39.000Z",
-   "lines": [
-    "스타트업이 선보인 새 상품이나 서비스, 인사와 수상, 행사 참여와 간담회 개최 소식 등 최신 동정을 한 눈에 보기 쉽게 전해드립니다.네오사피엔스, 챗GPT 안에서 바로 AI 목소리 만든다…‘타입캐스트’ 플러그인…"
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "title": "오픈AI, 맥 화면 음성으로 조작하는 챗GPT ‘스카이다이브’ 공개",
-   "link": "https://news.appstory.co.kr/ai19777",
-   "source": "앱스토리",
-   "published": "2026-12-16T02:13:36.000Z",
-   "lines": [
-    "오픈AI가 현지시간 14일 음성과 텍스트 지시로 맥의 앱을 조작하는 챗GPT 기능 ‘스카이다이브(Skydive)’를 공개했..."
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "title": "챗GPT가 내 브랜드를 얼마나 추천할까…스토어링크 ‘GEO링크’ 출시",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ReDJvWF9SZk5OVjc0Qmw1Q2pRbjh5Mlh6a0wwS2pFWTdfaDBJUmVHN2NzeXVjeGxLcUlOLUtQbWZRVE5zQjBmMkViOWNQc0NRR2FfSW9SZW8ydHBUZ282NlRpeDB0dW5OdEQ1aA?oc=5",
-   "source": "뉴스탭",
-   "published": "2026-12-15T23:18:38.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
   }
  ],
