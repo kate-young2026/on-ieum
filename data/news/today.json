@@ -1,116 +1,115 @@
 {
- "date": "2026-12-18",
- "generatedAt": "2026-12-18T01:40:45.246Z",
+ "date": "2026-12-19",
+ "generatedAt": "2026-12-18T19:40:49.507Z",
  "summary": "extract",
  "headline": "오늘 뉴스 10개가 도착했어요. AI 출시 3 · AI 2 · IT 1 · EDU 2 · 교육정책 2",
  "items": [
   {
    "cat": "출시",
-   "title": "Gemini Live Duplex 1 vs Gemini Live 1: 어떤 것을 출시할까",
-   "link": "https://www.orcarouter.ai/ko/blog/gemini-live-duplex-1-vs-gemini-live-1",
-   "source": "OrcaRouter",
-   "published": "2026-12-17T21:05:20.000Z",
+   "title": "구글 딥마인드, 차세대 AI 모델 '제미나이 헬륨' 공개",
+   "link": "https://www.minsimnews.com/news/articleView.html?idxno=108179",
+   "source": "민심뉴스",
+   "published": "2026-12-18T17:21:13.000Z",
    "lines": [
-    "Duplex 1은 Speech to Speech Index에서 90.9점으로 1위를 차지했고, Gemini Live 1은 작업 성공률과 70개 이상의 언어 지원에서 우세하며 시간당 비용도 $8.12 대비…"
+    "모델명 API 가격 컨텍스트 창 성능 향상 소스 (서울=민심뉴스) 구글 딥마인드가 새로운"
    ]
   },
   {
    "cat": "출시",
-   "title": "Introducing EmbeddingGemma for Biomedicine",
-   "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-   "source": "Google AI",
-   "published": "2026-12-17T17:00:00.000Z",
+   "title": "Google, 대규모 AI 워크로드용 Gemini Helium 출시",
+   "link": "https://www.unite.ai/ko/google-releases-gemini-helium-for-high-volume-ai-workloads/",
+   "source": "Unite.AI",
+   "published": "2026-12-18T16:23:07.000Z",
    "lines": [
-    "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for…"
+    "이제 개발자는 무료 및 유료 요금제에서 대규모 에이전트 작업과 코딩 작업을 위한 정식 제공 모델로 Google의 Gemini Helium 을 사용할 수 있습니다.",
+    "2026년 12월 18일 변경 로그에는 통합 컨텍스트 창과 지원되는 동기식 요청의 자동 동영상 처리를 제공하는 이 모델이 Google AI Studio와 Interactions API 및 를 통한 Gemini…"
    ]
   },
   {
    "cat": "출시",
-   "title": "Claude, 빠른 쓰기 및 실시간 번역 베타 버전 출시",
-   "link": "https://blockchain.news/ko/news/claude-quick-write-live-translation-beta-ko",
-   "source": "blockchain.news",
-   "published": "2026-12-17T20:20:07.000Z",
+   "title": "Sundar Pichai Unveils Gemini Titanium, a “Frontier Cybersecurity Model.” Palo Alto Has a New Kind of Rival",
+   "link": "https://www.tikr.com/ko/blog/gemini-titanium-cybersecurity-model-palo-alto-rival",
+   "source": "TIKR.com",
+   "published": "2026-12-18T15:50:15.000Z",
    "lines": [
-    "Anthropic이 Claude에 빠른 쓰기 및 실시간 번역 기능을 도입하여 앱 내 음성 입력 및 실시간 다국어 통신을 가능하게 합니다."
+    "Palo Alto, at 106x forward earnings, now faces a rival that is also its supplier."
    ]
   },
   {
    "cat": "정책",
-   "title": "대구교육청, 2028년 대입 개편 분석 영상 20편 제작",
-   "link": "https://www.newsis.com/view/NISX20261218_0003914580",
-   "source": "뉴시스",
-   "published": "2026-12-18T01:11:28.000Z",
+   "title": "전남광주특별시교육청-전남대, 지역책임 대입전형 도입 논의 > 뉴스",
+   "link": "https://www.thekorea.kr/news/578458",
+   "source": "더코리아",
+   "published": "2026-12-18T15:04:43.000Z",
    "lines": [
-    "[대구=뉴시스] 박준 기자 = 대구시교육청이 2028년 대입 개편을 앞두고 대학별 주요 사항을 분석한 영상을 제작했다.",
-    "2028학년도 대입은 통합형 수능 도입과 고교 내신 5등급제 적용으로 큰 변화를 맞는다.",
-    "18일 대구교육청에 따르면 20편으로 제작된 이 영상에는 현직 고등학교 진로진학 담당 교사들이 직접 출연해 2028학년도 대학별 입학전형 변화를 짚어.."
+    "인터넷뉴스신문 홈페이지, 다양한 디자인,레이아웃 - 넷프로!!",
+    "인터넷뉴스 홈페이지는 넷프로에서 구축하세요~"
    ]
   },
   {
    "cat": "정책",
-   "title": "\"AI 커닝 감독만으론 한계\"… 국교위, 수능 자격고사화·서논술형·대입 면접 개편 본격 논의",
-   "link": "https://www.koreaiin.com/news/1005060",
-   "source": "한국IT산업뉴스",
-   "published": "2026-12-18T00:55:46.000Z",
+   "title": "제주대 한 연구실서 GKS 교육부장관상 2명 배출…전국 최초",
+   "link": "https://www.jejumaeil.net/news/articleView.html?idxno=407916",
+   "source": "제주매일",
+   "published": "2026-12-18T14:52:30.000Z",
    "lines": [
-    "인공지능(AI)을 악용한 부정행위 논란이 잇따르면서, 시험 감독과 처벌을 강화하는 수준을 넘어 교육과 평가 체제 자체를 다시 짜야 한다는 목소리가 커지고 있다.",
-    "국가교육위원회(국교위)는 17일 오전 서울 여의도 국회도서관에서 '2027학년도 수능이 남긴 과제: AI 시대 교육·평가의 변화 방향'을 주제로 제1차 토론회를 열고, 대학수학능력시험(수능)을 포함"
+    "제주대학교 한 연구실에서 정부초청외국인장학생(GKS) 학업성적 최우수상인 교육부장관상 수상자가 두 명 나왔다.",
+    "동일 연구실에서 이 상을 두 차례 배출한 것은 전국"
    ]
   },
   {
    "cat": "EDU",
-   "title": "김영희 부위원장, 교과서 가격협상 실효성 강화 예산 추계 개선 촉구",
-   "link": "https://newsmeter.co.kr/article/1005267",
-   "source": "뉴스미터",
-   "published": "2026-12-18T01:20:37.000Z",
+   "title": "경기고, 2027학년도 수능 만점자 배출…서울대 의대 3명 합격",
+   "link": "https://www.edupress.kr/news/articleView.html?idxno=30766",
+   "source": "에듀프레스",
+   "published": "2026-12-18T17:08:32.000Z",
    "lines": [
-    "경기도의회 교육기획위원회 김영희 부위원장(더불어민주당, 오산1)은 17일 제395회 정례회 제7차 본회의 5분 자유발언을 통해 교과서 구입비 증가에 따른 가격협상의 실효성과 예산 편성의 적정성을 짚으며, 교육부와…"
+    "에듀프레스 장재훈 기자 = 경기고등학교에서 2027학년도 대학수학능력시험(수능) 만점자가 나왔다.",
+    "1994년 수능 도입 이후 경기고에서 배출한 세 번째 만점자다.경기고는 재학생 A군이 지난달 16일 치러진 2027학년도 수능에서 만점을 받았다고 18일 밝혔다.",
+    "학교 측은 A군의 요청으로 신원은 공개할수 없지만 학교 교육과정에 충실히 참여하면서 자기주도적 학습을 꾸준히 이어온 학생이라고 설명했다.이와 함께 경기고는 올해 대입에서도 서울대 의과대학 수시모집에 3명이 최종…"
    ]
   },
   {
    "cat": "EDU",
-   "title": "아산시, 초등학생 눈높이 시민참여 교육",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE83T0pWbTNJT1p5M3E2ZWtrZjg0ZlIzekFBbzUwMkNZN00tV29ZZlQ2UTU2OHpqWEpablZEbUNSTUM1bl8tQ1I1eXhwejFCX3A2QUxFbXBNa0hCb0xFQUVjQzZGUEI2ci1KcG1vQ0daQlh2QQ?oc=5",
-   "source": "투데이충남",
-   "published": "2026-12-18T00:23:53.000Z",
+   "title": "최은옥 \"수능 서논술형만 답 아냐.. 좋은 장관 오길 학수고대\"",
+   "link": "https://www.edupress.kr/news/articleView.html?idxno=30762",
+   "source": "에듀프레스",
+   "published": "2026-12-18T12:18:55.000Z",
    "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+    "에듀프레스 장재훈 기자 = 최은옥 교육부장관 직무대행이 대입 개편과 관련, 대입에서 가장 중요한 것은 공정성과 신뢰성 있는 제도를 만드는 것이라고 밝혔다.국가교육위원회가 추진하는 수능 서논술형평가에 대해서는…",
+    "장관 공석과 관련해서는 \"좋은 장관이 오길 학수고대한다\"고 말했다.최 직무대행은 17일 세종시"
    ]
   },
   {
    "cat": "AI",
-   "title": "교육부, '교육분야 AI 윤리원칙(2026)' 개정안 시안 공개 … 현장 적용성 대폭 강화",
-   "link": "https://www.koreaiin.com/news/1004918",
-   "source": "한국IT산업뉴스",
-   "published": "2026-12-17T22:56:10.000Z",
+   "title": "경북전문대, 영주세무서 직원 16명에 생성형 AI 교육…문서 작성·개인정보 보호 실습",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3786784",
+   "source": "국제뉴스",
+   "published": "2026-12-18T13:16:23.000Z",
    "lines": [
-    "교육부가 2022년 제정된 기존 기준을 4년 만에 전면 개정한 교육분야 인공지능 윤리원칙(2026) 시안을 공식 발표하며 학교 현장의 안전하고 책임 있는 AI 활용 기준을 구체화했다.",
-    "이번 시안은 경제정책자료 등 정부 공식 채널을 통해 폭넓게 공유되며 교육계와 산업계, 학부모의 활발한 의견 수렴 절차를 밟고 있다.",
-    "교육부, 2022년 제정 원칙 개정한 '"
+    "(영주=국제뉴스) 백성호 기자 = 경북전문대학교(총장 최재혁)는 지난 12월 17일 영주세무서 직원 16명이 참석한 가운데 교내 공학1관 4층 AI실습실에서 '생성형 AI 업무 활용 교육'을 진행했다.교육…"
    ]
   },
   {
    "cat": "AI",
-   "title": "[특별기획] AI 충격, 한국 교육의 5년 ③ AI가 풀어준 문제, 아이들은 무엇을 배웠나",
-   "link": "https://www.te.co.kr/news/article.html?no=29781",
-   "source": "더에듀",
-   "published": "2026-12-18T01:03:08.000Z",
+   "title": "국제융합인재교육평가원, 생성형 AI 지도사 양성과정 개강",
+   "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=408795",
+   "source": "파이낸스투데이",
+   "published": "2026-12-18T12:30:04.000Z",
    "lines": [
-    "[더에듀 윤철순 기자] 인공지능(AI)으로 수학 문제를 더 잘 풀던 학생들이 AI 없이 시험을 치르자 처음부터 AI를 쓰지 않은 학생들보다 낮은 성적을 받았다.",
-    "반면 같은 AI라도 정답 대신 문제 해결의 실마리를 제공하도록 설계했을 땐 이 같은 부작용이 크게 줄었다.",
-    "AI를 쓰느냐 마느냐보다 어떻게 쓰느냐가 중요하다는 얘기다."
+    "국제융합인재교육평가원(원장 정현정)이 지난 1일 경상국립대학교 학술정보관 하이플렉스 강의실에서 ‘생성형 AI 지도사 양성과정’을 개강했다.이번 과정은 경력 단절 여성과 쉬었음 청년 등 취업 취약계층의 디지털…"
    ]
   },
   {
    "cat": "IT",
-   "title": "[데스크시각] 시야를 장악하라",
-   "link": "https://www.bloter.net/news/articleView.html?idxno=681723",
+   "title": "미국 대학생 일상 파고든 BBQ…윤홍근의 현지화 전략 통했다",
+   "link": "https://www.bloter.net/news/articleView.html?idxno=681834",
    "source": "블로터",
-   "published": "2026-12-18T07:30:00.000Z",
+   "published": "2026-12-18T15:39:03.000Z",
    "lines": [
-    "10일 서울 성수동 젠틀몬스터 매장 앞에 문을 열기 전부터 100명이 넘는 사람들이 AI 안경을 구입하기 위해 줄을 섰다.",
-    "삼성전자가 하드웨어를, 구글이 AI를, 젠틀몬스터가 디자인과 판매를 맡은 제품이다.",
-    "가격은 65만~70만원 선으로 1차 사전예약 물량은 모두 팔렸고 2차 예약에서도 일부 모델이 품절됐다."
+    "윤홍근 제너시스BBQ그룹 회장이 20년간 공들여온 미국 시장에서 글로벌 사업의 보폭을 넓히고 있다.",
+    "주요 도시와 핵심 상권을 중심으로 외형을 키워온 BBQ는 최근 대학 캠퍼스로 사업 무대를 확장하며 젊은 소비자층을 확보하고 있다.",
+    "한국식 치킨을 알리는 데서 나아가 현지 소비자의 일상적인 식사 수요까지 흡수하는 모습이다."
    ]
   }
  ],
@@ -119,7 +118,7 @@
    "name": "OpenAI",
    "cat": "출시",
    "ok": true,
-   "n": 1474
+   "n": 1477
   },
   {
    "name": "Anthropic",
@@ -143,7 +142,7 @@
    "name": "Hugging Face",
    "cat": "출시",
    "ok": true,
-   "n": 944
+   "n": 100
   },
   {
    "name": "NVIDIA",
@@ -155,7 +154,7 @@
    "name": "구글 뉴스 · AI 모델 출시",
    "cat": "출시",
    "ok": true,
-   "n": 63
+   "n": 61
   },
   {
    "name": "AI타임스",
@@ -179,7 +178,7 @@
    "name": "구글 뉴스 · 생성형 AI",
    "cat": "AI",
    "ok": true,
-   "n": 84
+   "n": 100
   },
   {
    "name": "ZDNet Korea",
@@ -227,7 +226,7 @@
    "name": "구글 뉴스 · 에듀테크",
    "cat": "EDU",
    "ok": true,
-   "n": 25
+   "n": 22
   },
   {
    "name": "한국교육신문",
@@ -242,5 +241,5 @@
    "n": 100
   }
  ],
- "described": 9
+ "described": 10
 }

@@ -1,6 +1,67 @@
 {
  "items": [
   {
+   "date": "2026-12-19",
+   "title": "구글 딥마인드, 차세대 AI 모델 '제미나이 헬륨' 공개",
+   "link": "https://www.minsimnews.com/news/articleView.html?idxno=108179",
+   "source": "민심뉴스",
+   "published": "2026-12-18T17:21:13.000Z",
+   "lines": [
+    "모델명 API 가격 컨텍스트 창 성능 향상 소스 (서울=민심뉴스) 구글 딥마인드가 새로운"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Google, 대규모 AI 워크로드용 Gemini Helium 출시",
+   "link": "https://www.unite.ai/ko/google-releases-gemini-helium-for-high-volume-ai-workloads/",
+   "source": "Unite.AI",
+   "published": "2026-12-18T16:23:07.000Z",
+   "lines": [
+    "이제 개발자는 무료 및 유료 요금제에서 대규모 에이전트 작업과 코딩 작업을 위한 정식 제공 모델로 Google의 Gemini Helium 을 사용할 수 있습니다.",
+    "2026년 12월 18일 변경 로그에는 통합 컨텍스트 창과 지원되는 동기식 요청의 자동 동영상 처리를 제공하는 이 모델이 Google AI Studio와 Interactions API 및 를 통한 Gemini…"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Sundar Pichai Unveils Gemini Titanium, a “Frontier Cybersecurity Model.” Palo Alto Has a New Kind of Rival",
+   "link": "https://www.tikr.com/ko/blog/gemini-titanium-cybersecurity-model-palo-alto-rival",
+   "source": "TIKR.com",
+   "published": "2026-12-18T15:50:15.000Z",
+   "lines": [
+    "Palo Alto, at 106x forward earnings, now faces a rival that is also its supplier."
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "title": "로빈후드, 뮤즈·챗GPT·그록과 연동한 AI 거래 기능 출시",
+   "link": "https://economybloc.com/news/131187/",
+   "source": "이코노미블록",
+   "published": "2026-12-18T14:57:00.000Z",
+   "lines": [
+    "18일 더블록에 따르면 미국 온라인 증권 거래 플랫폼 로빈후드(HOOD)가 인공지능(AI) 에이전트에 자산 거래를 맡길 수 있는 기능을 출시했다."
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "link": "https://openai.com/index/introducing-gpt-live-1-2",
+   "source": "OpenAI",
+   "published": "2026-12-18T08:00:00.000Z",
+   "lines": [
+    "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and…"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Google, 사이버 방어용 Gemini Titanium 공개",
+   "link": "https://www.remio.ai/ko/articles/google-introduces-gemini-titanium-for-cyber-defense",
+   "source": "remio",
+   "published": "2026-12-18T07:31:57.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
    "date": "2026-12-18",
    "title": "Gemini Live Duplex 1 vs Gemini Live 1: 어떤 것을 출시할까",
    "link": "https://www.orcarouter.ai/ko/blog/gemini-live-duplex-1-vs-gemini-live-1",
@@ -26,6 +87,16 @@
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNHE5b2NfTlpRcVBpeWNvejYwd3JNZmJZWjAydTFaNDcwSDlKYkVIdVliMEJOUVBydzJaV1RfVTVzTlZLZ3o0UUpyUWczNXk5dnVTcUZBb3hBVm1LSUN1WnVad0JTQzNGdzhJS2VSNF8za21OOEt3SVNRTTdZRG5lSzdPT3c5c1JybFg0cnNSR2NPV3lnX1E?oc=5",
    "source": "Unite.AI",
    "published": "2026-12-17T18:23:03.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "title": "말만 하면 알아서 척척…챗GPT·제미나이 ‘신기능’ 공개 [소셜픽]",
+   "link": "https://news.jtbc.co.kr/video/NB12332988",
+   "source": "JTBC",
+   "published": "2026-12-17T17:51:04.000Z",
    "lines": [
     "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
@@ -135,83 +206,7 @@
    "lines": [
     "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
-  },
-  {
-   "date": "2026-12-18",
-   "title": "구글 딥마인드, 실시간 대화 모델 Gemini Live 1·Live Duplex 1 공개",
-   "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxONXpybThUa05PYUY1R0RxT3BWQkV3dDdwSUxkN3l2cGtidDVnWlliUXYzLUhhSEQ2OTlhTHBqMWZDUWNobUVYLURiLUE5aUZQZ0JpLXE0VGUyZVRUSGs0ZkNVZ3M4OUFlVVhxSVJGTjN6czI4RTJtdk15ZlZFaDREOVAtMTc0VjBIZ1ZrMWVra3JRRlVZU1Vpak1ONmdmU25oMm9aVHAwUV9qb1U3a1dYTEwxdXpKU000cmJzNFZxSUZZNkVjNmpleDVMZU9pSFh5bDMteFZjSURnV2NoZ1pRaGdUWVVRQjZmRDBBOEx0Zl91Q1FaanNRbHYzTFVadEo3WFVLLVBGQ1poVm45alJBRm9xYzd6cDRTQzVMcG02b2VFYjRDbHlDZTRuVGhfNFZKNXMzdnVGdUpBclo2NXc?oc=5",
-   "source": "사이언스모니터",
-   "published": "2026-12-16T22:16:25.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Google, 실시간 AI 대화를 위한 Gemini Live Duplex 1 출시",
-   "link": "https://www.unite.ai/ko/google-launches-gemini-live-duplex-1-for-real-time-ai-conversation/",
-   "source": "Unite.AI",
-   "published": "2026-12-16T20:18:06.000Z",
-   "lines": [
-    "Google은 2026년 12월 16일 Gemini Live Duplex 1을 출시해, 개발자들이 실시간 카메라 영상이나 화면 영상을 처리하면서 듣고 말할 수 있는 모델을 선보였다.",
-    "프로덕션 음성 에이전트를 위한 업그레이드인 Gemini Live 1도 함께 공개됐으며, 두 모델 모두 Google AI Studio에서 테스트하거나 Live Interactions API를 통해 이용할 수…"
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Gemini Live Duplex 1·Live 1 공개, 말하며 보는 음성 모델",
-   "link": "https://ameet-media.com/official/990c9b23-ace2-45bc-99eb-bde83244a0cf",
-   "source": "AMEET MEDIA",
-   "published": "2026-12-16T20:03:00.000Z",
-   "lines": [
-    "Google DeepMind가 12월 17일 05시(한국 시각, 12월 16일 20:03 UTC) 실시간 음성·영상 대화 모델 Gemini Live Duplex 1과 Gemini Live 1을 발표했습니다.",
-    "Gemini Live Duplex 1은 보고, 듣고, 말하기를 동..."
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Google, Gemini Notebook용 몰입형 오디오 개요 베타 출시",
-   "link": "https://www.unite.ai/ko/google-rolls-out-immersive-audio-overviews-beta-for-gemini-notebook/",
-   "source": "Unite.AI",
-   "published": "2026-12-16T19:17:02.000Z",
-   "lines": [
-    "Google은 몰입형 오디오 개요 베타를 Gemini Notebook에 도입합니다.",
-    "이를 통해 사용자는 노트북의 자료를 원하는 대로 조정할 수 있는 오디오 프레젠테이션으로 만들 수 있습니다.",
-    "이 형식은 앞으로 몇 주에 걸쳐 웹과 모바일에서, 만 18세 이상 사용자 중 이용 자격을 갖춘 개인 계정, Workspace 계정 및 교육 계정에 순차적으로 제공됩니다."
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Anthropic, 모든 유료 요금제에서 Claude for Outlook 출시",
-   "link": "https://www.unite.ai/ko/anthropic-launches-claude-for-outlook-across-all-paid-plans/",
-   "source": "Unite.AI",
-   "published": "2026-12-16T17:55:05.000Z",
-   "lines": [
-    "Anthropic은 2026년 12월 16일 모든 유료 Claude 요금제에서 Claude for Outlook을 정식 제공하기 시작했다.",
-    "이에 따라 Microsoft 365 추가 기능이 Excel, PowerPoint, Word를 넘어 Outlook으로 확대됐다.",
-    "Outlook 추가 기능은 받은 편지함을 정리하고, 답장을 작성하고, 일정을 준비할 수 있지만 이메일이나 일정 초대장을 직접 보..."
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Google, 사이버 방어 특화 모델 Gemini Titanium 공개",
-   "link": "https://news.hada.io/topic?id=39125",
-   "source": "GeekNews",
-   "published": "2026-12-16T17:38:54.000Z",
-   "lines": [
-    "Google이 취약점 발견부터 악용 가능성 검증, 패치 생성까지 지원하는 사이버 보안 모델 Gemini Titanium을 공개함 Chrome 보안팀의 Chromium 테스트에서 Titanium이 발견한 검증된…"
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Google, 고급 사이버 방어를 위한 Gemini Titanium 발표",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9lMlJOcWRhUXVRY2VPQXhJUWt3VFk1aVdnQ1hXNHBqR21vUGJDY3Y2NGhDZGNKYTN3WTlhQVV0bHJoZmFVSjdCQ1RoOW15eFRuWGVYNllrQ1NiR0xZYUlud2lkR0IwWDFZdDZvcHVsZVAzTGVsc2t0elBJOA?oc=5",
-   "source": "blockchain.news",
-   "published": "2026-12-16T17:23:49.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
   }
  ],
- "updated": "2026-12-18"
+ "updated": "2026-12-19"
 }
