@@ -1,7 +1,7 @@
 {
  "app": "onieum-timetable",
  "v": 1,
- "rev": 7,
+ "rev": 8,
  "tables": [
   {
    "id": "tw02027",
@@ -218,6 +218,16 @@
      "time": "",
      "title": "음악줄넘기①(목)B",
      "place": "10:40~12:00\nB동4층 소강당",
+     "ink": "purple",
+     "bg": "violet"
+    },
+    {
+     "day": "금",
+     "row": 2,
+     "span": 2,
+     "time": "",
+     "title": "요리교실②(금)B",
+     "place": "10:40~12:00\nA동2층 실과실",
      "ink": "purple",
      "bg": "violet"
     },
