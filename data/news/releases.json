@@ -2,6 +2,16 @@
  "items": [
   {
    "date": "2026-12-19",
+   "title": "오픈AI, 챗GPT 음성에 실시간 영상 추가…GPT-Live-1.2 출시",
+   "link": "https://aimatters.co.kr/news-report/67316/",
+   "source": "AI 매터스",
+   "published": "2026-12-19T00:49:11.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-19",
    "title": "챗GPT 애플워치 앱 출시, 닷 호출·메시지 답장 가능",
    "link": "https://www.digitalfocus.news/news/articleView.html?idxno=26556",
    "source": "디지털포커스",
@@ -60,6 +70,16 @@
    "published": "2026-12-18T18:56:39.000Z",
    "lines": [
     "Google이 대량 작업, 코딩 및 기업 워크플로우를 위해 설계된 더 빠르고 효율적인 AI 모델인 Gemini Helium을 소개합니다."
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Google, 대량 작업과 병렬 에이전트 실행에 최적화한 Gemini Helium 공개",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ZdHZ1ekhTSDljLXYwMFhQQTI1Mi1mRXhURmlvSGtYWHB0WHdaaDRvelBZVVJBZ2lhRFctQmxkWEFIVjRtM05ScHQ4OA?oc=5",
+   "source": "GeekNews",
+   "published": "2026-12-18T18:41:43.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
   },
   {
@@ -182,27 +202,6 @@
    "lines": [
     "Anthropic은 Claude 에이전트가 생성하고 인간 과학자들이 다듬은 수백 건의 생물학적 주장을 담은 공개 카탈로그인 Claude Conjectures를 공개했으며, 외부 연구자들이 이를 검증할 수 있도록…",
     "대부분의 주장은 아직 실험으로 확인되지 않아, 2026년 12월 17일 공개 이후 결정적인 증거를 제시할 책임은 외부 연구실에 남아 있다."
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Introducing EmbeddingGemma for Biomedicine",
-   "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-   "source": "Google AI",
-   "published": "2026-12-17T17:00:00.000Z",
-   "lines": [
-    "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for…"
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Gemini 에이전트에 컨텍스트 제공: 20개 이상의 파트너 플러그인과 300개 이상의 커넥터 출시",
-   "link": "https://cloud.google.com/blog/ko/topics/partners/introducing-partner-plugins",
-   "source": "Google Cloud",
-   "published": "2026-12-17T06:02:33.000Z",
-   "lines": [
-    "Gemini 에이전트를 위한 20개 이상의 검증된 파트너 플러그인과 300개 이상의 MCP 커넥터를 살펴보세요.",
-    "엔터프라이즈 도구 전반에 걸쳐 거버넌스가 적용된 다단계 워크플로를 실행합니다."
    ]
   }
  ],
