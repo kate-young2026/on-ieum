@@ -2,6 +2,28 @@
  "items": [
   {
    "date": "2026-12-20",
+   "title": "오픈AI, 영업 이어 마케터 겨냥 서비스로도 확장...챗GPT 포 마케팅 공개",
+   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724003",
+   "source": "디지털투데이",
+   "published": "2026-12-19T23:24:35.000Z",
+   "lines": [
+    "[디지털투데이 황치규 기자]오픈AI가 마케팅 부서를 겨냥한 서비스 '챗GPT 포 마케팅(ChatGPT for Marketing)'을 출시했다고 애드위크가 18일(현지시간) 보도했다.보도에 따르면 마케팅팀은…",
+    "이메일과 광고, 영상 초안도 작성할 수 있다.",
+    "조사, 기획, 디자인, 영상, 이메일 분야에 걸쳐 50개 가까운 외부 도구들과도 연결된다.사용자가 브랜드 가이드라인과 템플릿, 타깃 고객 정보, 과거 작업물을 올리면 챗GPT는 이를 브랜드 프로"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "title": "오픈AI, 실시간 영상을 인식하며 대화하는 음성 모델 출시",
+   "link": "https://economybloc.com/news/131235/",
+   "source": "이코노미블록",
+   "published": "2026-12-19T22:55:00.000Z",
+   "lines": [
+    "오픈AI가 18일(현지시간) 카메라 영상이나 공유 화면을 실시간으로 인식하며 대화하는 음성 모델 ‘GPT-Live-1.2’를 출시했다."
+   ]
+  },
+  {
+   "date": "2026-12-20",
    "title": "오픈AI, 챗GPT 음성 모드에 눈 달았다...실시간 영상 이해 모델 공개",
    "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723990",
    "source": "디지털투데이",
@@ -149,6 +171,16 @@
    ]
   },
   {
+   "date": "2026-12-20",
+   "title": "Claude 계정 로그인, Plugins에 베타 출시",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUGZpSHp3WjV4WVdpTkZRclhnX2Q3U3FKYl85dlZPUjQ0QWlpTHd1ZjN5ek54ZDBuSFBJak5mRE1ZTzRYQ19CRWpORTZ0WUhKelFJcWdqRlFzbzMzZlkxZ09aYmlTcUlvdmdHUzFiaGVBWG5oa21iTnRVaHQ2Q1hpQnhxZFU?oc=5",
+   "source": "remio",
+   "published": "2026-12-18T18:55:08.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
    "date": "2026-12-19",
    "title": "Google, 대량 작업과 병렬 에이전트 실행에 최적화한 Gemini Helium 공개",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ZdHZ1ekhTSDljLXYwMFhQQTI1Mi1mRXhURmlvSGtYWHB0WHdaaDRvelBZVVJBZ2lhRFctQmxkWEFIVjRtM05ScHQ4OA?oc=5",
@@ -176,37 +208,6 @@
    "published": "2026-12-18T16:32:03.000Z",
    "lines": [
     "OpenAI는 GPT- Live-1.2를 소개하며, ChatGPT가 풀 듀플렉스 비디오를 통해 동시에 듣고, 말하고, 볼 수 있도록 하여 실시간 상호작용을 향상시켰습니다."
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Google, 대규모 AI 워크로드용 Gemini Helium 출시",
-   "link": "https://www.unite.ai/ko/google-releases-gemini-helium-for-high-volume-ai-workloads/",
-   "source": "Unite.AI",
-   "published": "2026-12-18T16:23:07.000Z",
-   "lines": [
-    "이제 개발자는 무료 및 유료 요금제에서 대규모 에이전트 작업과 코딩 작업을 위한 정식 제공 모델로 Google의 Gemini Helium 을 사용할 수 있습니다.",
-    "2026년 12월 18일 변경 로그에는 통합 컨텍스트 창과 지원되는 동기식 요청의 자동 동영상 처리를 제공하는 이 모델이 Google AI Studio와 Interactions API 및 를 통한 Gemini…"
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "title": "OpenAI, 전이중 비디오와 API 액세스를 지원하는 GPT-Live-1.2 출시",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNd0h3RUQ3SlB6ZzRIcmxZMHBiN3NoZmRxLTJ2ak1sVlV5dHFSdHJZYlJtUl8wTThUdjE1Xy1kcjQzZy1Xd3JFbXYwTlFyZXB4Zi1qZFNiUHU4NE5VZlJpNTluejRoQllLN291MV9TNzFaQkhEVWhEZFd2c2ZCczExejViT1BUQWpKcU1OY0pLaDFJOThwaFE?oc=5",
-   "source": "Unite.AI",
-   "published": "2026-12-18T16:22:05.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Sundar Pichai Unveils Gemini Titanium, a “Frontier Cybersecurity Model.” Palo Alto Has a New Kind of Rival",
-   "link": "https://www.tikr.com/ko/blog/gemini-titanium-cybersecurity-model-palo-alto-rival",
-   "source": "TIKR.com",
-   "published": "2026-12-18T15:50:15.000Z",
-   "lines": [
-    "Palo Alto, at 106x forward earnings, now faces a rival that is also its supplier."
    ]
   }
  ],

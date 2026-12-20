@@ -1,9 +1,31 @@
 {
  "date": "2026-12-20",
- "generatedAt": "2026-12-19T22:01:43.947Z",
+ "generatedAt": "2026-12-20T01:21:07.699Z",
  "summary": "extract",
- "headline": "오늘 뉴스 10개가 도착했어요. AI 출시 3 · AI 2 · IT 1 · EDU 2 · 교육정책 2",
+ "headline": "오늘 뉴스 10개가 도착했어요. AI 출시 5 · AI 2 · IT 1 · EDU 2",
  "items": [
+  {
+   "cat": "출시",
+   "title": "오픈AI, 영업 이어 마케터 겨냥 서비스로도 확장...챗GPT 포 마케팅 공개",
+   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724003",
+   "source": "디지털투데이",
+   "published": "2026-12-19T23:24:35.000Z",
+   "lines": [
+    "[디지털투데이 황치규 기자]오픈AI가 마케팅 부서를 겨냥한 서비스 '챗GPT 포 마케팅(ChatGPT for Marketing)'을 출시했다고 애드위크가 18일(현지시간) 보도했다.보도에 따르면 마케팅팀은…",
+    "이메일과 광고, 영상 초안도 작성할 수 있다.",
+    "조사, 기획, 디자인, 영상, 이메일 분야에 걸쳐 50개 가까운 외부 도구들과도 연결된다.사용자가 브랜드 가이드라인과 템플릿, 타깃 고객 정보, 과거 작업물을 올리면 챗GPT는 이를 브랜드 프로"
+   ]
+  },
+  {
+   "cat": "출시",
+   "title": "오픈AI, 실시간 영상을 인식하며 대화하는 음성 모델 출시",
+   "link": "https://economybloc.com/news/131235/",
+   "source": "이코노미블록",
+   "published": "2026-12-19T22:55:00.000Z",
+   "lines": [
+    "오픈AI가 18일(현지시간) 카메라 영상이나 공유 화면을 실시간으로 인식하며 대화하는 음성 모델 ‘GPT-Live-1.2’를 출시했다."
+   ]
+  },
   {
    "cat": "출시",
    "title": "오픈AI, 챗GPT 음성 모드에 눈 달았다...실시간 영상 이해 모델 공개",
@@ -37,43 +59,23 @@
    ]
   },
   {
-   "cat": "정책",
-   "title": "\"관리 불가 인정하고 교육체계 바꿔야\"...AI가 수능에 던진 과제",
-   "link": "https://www.ytn.co.kr/_ln/0103_202612200251052885",
-   "source": "YTN",
-   "published": "2026-12-19T17:51:00.000Z",
-   "lines": [
-    "스마트 기기를 쓰다 적발된 수능 부정행위자에게 강화된 처벌이 내려졌지만, 이미 수능 제도에 대한 불신은 팽배한 상황입니다.",
-    "국가교육위원회는 올해 수능이 교육과 평가체계에 근본적인 질문을 던지고 있다며, 내년 3월에 내놓을 중장기 교육발전 계획에 수능 개편안을 담을 예정입니다.",
-    "염혜원 기자입니다."
-   ]
-  },
-  {
-   "cat": "정책",
-   "title": "교육부, 수능 부정행위 대응팀 가동…2028학년도 수능 개선안 마련",
-   "link": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTXR3bThUNHFiVkdUUTR0WjBHSmFBall3djEyVWxoV29lTjB1ZVdlSGFKVmZ0bFdyRjBwMXJka0FDd1RJbFRKWFZTVFNNM2Iyak5zVk03RUx6TnNYYTlMajE0UU4vYVNEYWlmb1NxdTh4Y2dia3BUTHUzQU9obEZTZHdJa1oydmxOQWc4T0RrM1g0aVJ1MVoyM0FZenBnNzdhcDFXNCtPN2x5U3hTbGxHYlFMb3NaVjhiaUsrS0U5T3ppZktQSTVJYXEwMFAxb0VMcS9pQk52bUtpVXpRVnFLTDh1NmZNV0tqYjJ3bGs0Nlc3a2kxK3JuQVhxS0xMaXY2QzBQM0g5Z2NIQTJ0WnZTTU1ONTlkZEtEdFJlMGw0NmNScmMzblpoRGtKaXlsQnI5NlpnTTNWZ0NzVXMzeUdzMzNDTlVLTGFsRlNRdnZBaHFSZlliaWcxSDVnbnNMZz09",
-   "source": "전자신문",
-   "published": "2026-12-19T20:47:51.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "cat": "EDU",
-   "title": "인천북부교육지원청, 이정모·남궁인·오은·김민섭 등 작가 참여 '교과 연계 독서교육' 운영",
-   "link": "https://www.lecturernews.com/news/articleView.html?idxno=215654",
-   "source": "한국강사신문",
-   "published": "2026-12-19T21:09:00.000Z",
-   "lines": [
-    "[한국강사신문 최주리 시민기자] 인천북부교육지원청이 학생들의 독서 경험을 교과 학습과 연결하고, 책을 매개로 질문과 토론을 이어가는 참여형 독서교육을 통해 학교 현장의 독서문화 확산에…"
-   ]
-  },
-  {
    "cat": "EDU",
    "title": "[2026년 10대 뉴스] ⑤무관심 속 ‘깜깜이 선거’된 교육감선거",
    "link": "https://www.edpl.co.kr/news/articleView.html?idxno=22352",
    "source": "교육플러스",
    "published": "2026-12-19T11:05:20.000Z",
+   "lines": [
+    "2026년 병오년(丙午年)이 마무리된다.",
+    "6.3 교육감선거로 일부 지역 교육 수장이 교체됐고, 교육부장관은 공석인 상태가 됐다.",
+    "인공지능(AI)은 교육방법과 평가 등에서 발빠른 변화를 요구하고 있으며, 부정행위 이슈가 전국을 강타했다."
+   ]
+  },
+  {
+   "cat": "EDU",
+   "title": "[2026년 10대 뉴스] ②AI가 흔든 수능-교육대전환 목소리",
+   "link": "https://www.edpl.co.kr/news/articleView.html?idxno=22349",
+   "source": "교육플러스",
+   "published": "2026-12-19T10:54:15.000Z",
    "lines": [
     "2026년 병오년(丙午年)이 마무리된다.",
     "6.3 교육감선거로 일부 지역 교육 수장이 교체됐고, 교육부장관은 공석인 상태가 됐다.",
@@ -104,14 +106,14 @@
   },
   {
    "cat": "IT",
-   "title": "사람 소변으로 키운 상추·토마토, 먹어도 괜찮을까?... 뜻밖의 연구 결과",
-   "link": "https://www.etnews.com/20261218000309",
-   "source": "전자신문",
-   "published": "2026-12-19T21:00:00.000Z",
+   "title": "[오티티세이]게임판 위 우정은 흔들리고, 그라운드 위 꿈은 자란다",
+   "link": "https://zdnet.co.kr/view/?no=20261218222755",
+   "source": "ZDNet Korea",
+   "published": "2026-12-19T22:03:50.000Z",
    "lines": [
-    "스페인 연구진이 남성용 소변기에서 수집한 소변을 비료로 가공해 채소를 재배한 결과, 인체에 미치는 건강상 위험이 매우 낮다는 연구 결과를 발표했다.",
-    "화학비료를 대체할 친환경 농업 기술로 활용될 수 있을지 주목된다.",
-    "17일(현지시간) 영국 데일리메일에 따르면 스페인 바르셀로나자치대학교(UAB) 환경과학기술연구소 공동 연구진은 생물학적으로 처리한 사람의 소변을 비료로 사용해 재배한 채소의 식품 안전성을 분석했다."
+    "[지디넷코리아]넷플릭스·쿠팡플레이·디즈니플러스·티빙·웨이브 등 주요 5대 OTT 신작, 오리지널 작품 중에서 주말 정주행 하기 좋은 기대작을 엄선했습니다.",
+    "오티티세이(OTT Says) 추천작과 함께 편안하고 즐거운 시간 되기를 바라겠습니다.",
+    "[편집자주]넷플릭스는 브래드 버드 감독이 선보이는 복고풍 미래 도시 애니메이션 ‘레이 건’으로 색다른 모험을 펼친다."
    ]
   }
  ],
@@ -156,7 +158,7 @@
    "name": "구글 뉴스 · AI 모델 출시",
    "cat": "출시",
    "ok": true,
-   "n": 63
+   "n": 65
   },
   {
    "name": "AI타임스",
@@ -180,7 +182,7 @@
    "name": "구글 뉴스 · 생성형 AI",
    "cat": "AI",
    "ok": true,
-   "n": 67
+   "n": 68
   },
   {
    "name": "ZDNet Korea",
@@ -192,7 +194,7 @@
    "name": "전자신문",
    "cat": "IT",
    "ok": true,
-   "n": 30
+   "n": 26
   },
   {
    "name": "블로터",
@@ -227,8 +229,8 @@
   {
    "name": "구글 뉴스 · 에듀테크",
    "cat": "EDU",
-   "ok": true,
-   "n": 7
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "name": "한국교육신문",
@@ -239,9 +241,9 @@
   {
    "name": "구글 뉴스 · 교육부",
    "cat": "정책",
-   "ok": true,
-   "n": 46
+   "ok": false,
+   "error": "HTTP 429"
   }
  ],
- "described": 8
+ "described": 9
 }
