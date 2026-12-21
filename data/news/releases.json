@@ -13,6 +13,150 @@
   },
   {
    "date": "2026-12-22",
+   "title": "오픈AI GPT-6.2 사이버 공개…보안 전문가 대상 거절 줄여",
+   "link": "https://aimatters.co.kr/news-report/67730/",
+   "source": "AI 매터스",
+   "published": "2026-12-21T23:09:29.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "title": "오픈AI, 미공개 모델 GPT-에이다 기업에 먼저 제공…보이저 출범",
+   "link": "https://aimatters.co.kr/news-report/67727/",
+   "source": "AI 매터스",
+   "published": "2026-12-21T23:09:18.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "title": "오픈AI, 듣고 말하고 보는 음성 AI GPT-Live-1.2 공개했다",
+   "link": "https://startuprecipe.co.kr/archives/tech/5845646",
+   "source": "스타트업레시피",
+   "published": "2026-12-21T23:00:30.000Z",
+   "lines": [
+    "오픈AI(OpenAI)가 음성 모델 GPT-Live-1.2를 발표했다.",
+    "오픈AI는 이 모델이 자사 음성 모델 가운데 가장 똑똑하고 목소리도 가장 자연스럽다고 소개했다.",
+    "GPT-Live-1.2는 듣기와"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "title": "오픈AI, 차세대 모델 'GPT-에이다' 공개…반도체 설계·개발 현장 우선 투입",
+   "link": "https://www.news1.kr/it-science/internet-platform/6394477",
+   "source": "뉴스1",
+   "published": "2026-12-21T22:47:36.000Z",
+   "lines": [
+    "새 협력 프로그램 '보이저'…게임 제작·SW 개발 등 활용 오픈AI가 차세대 인공지능(AI) 모델 'GPT-에이다'(GPT-Ada)를 공개하고 기업·연구기관에 선별 제공한다.",
+    "반도체 설계부터 소프트웨어 최적화, 게임 개발 …"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "title": "GPT-6.2 Cyber 시스템 카드 내부: 심각 등급 및 제한적 공개",
+   "link": "https://www.orcarouter.ai/ko/blog/gpt-6-2-cyber-system-card-access-controls",
+   "source": "OrcaRouter",
+   "published": "2026-12-21T22:32:01.000Z",
+   "lines": [
+    "OpenAI의 12월 21일 시스템 카드는 GPT-6.2 Cyber를 사이버보안 부문에서 Critical, 바이오 부문에서 High로 평가했습니다.",
+    "FIDO2 키와 허용 목록을 갖췄지만 가격은 없습니다."
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "title": "오픈AI 신모델 'GPT-Ada' 공개, 초청 기업만 이용 가능",
+   "link": "https://www.digitalfocus.news/news/articleView.html?idxno=26663",
+   "source": "디지털포커스",
+   "published": "2026-12-21T22:26:37.000Z",
+   "lines": [
+    "오픈AI가 'GPT-Ada'라는 새 추론 모델을 공개했지만, 일반 사용자에게는 열지 않고 초청형 기업·연구 파트너 프로그램 'Voyager'를 통해서만 제공한다."
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Anthropic, Claude Opus 5.6 및 Sonnet 5.6 출시",
+   "link": "https://mobidevices.com/ko/claude-opus-5-6-and-sonnet-5-6",
+   "source": "mobidevices.com",
+   "published": "2026-12-21T22:01:18.000Z",
+   "lines": [
+    "Anthropic이 새로운 AI 모델 Claude Opus 5.6과 Sonnet 5.6을 출시했다."
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "title": "OpenAI, 검증된 보안 팀에 GPT-6.2 Cyber 출시",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbURELTJkbXBncHliYzZfZTZfMXZGSDFjZDcwX1NNOG53TjhqLWNkV0xKNnZSNGxIZUtrOVl1ZUJtdlBUVVprUWVOM0pFdWxZQVk4M2lxd3R0SkVWeUJnY0xCMlE3RWFJeV81VmxERHRsQ2txNnlCNjJ3Smt1c2pNeXNKTGlBM28?oc=5",
+   "source": "Unite.AI",
+   "published": "2026-12-21T21:01:03.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Claude Opus 5.6 vs GLM-5.5: 지금 출시할 수 있는 건 단 하나뿐",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FZFgxMVpyc1hpN1J4NnFab04ycDdWSm5yMFhwRnd3MHRCUHJRVk9kMm9Cd2FtYTFCbGw4QmIyR1MwMU5DZ0lqcW9zTnJqWWUwZ01iem1lN0Y1QkhzeTMtd1VueWlSZlAtVGtPWg?oc=5",
+   "source": "OrcaRouter",
+   "published": "2026-12-21T20:54:57.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "title": "오픈AI, 칩 설계·로봇 제어 AI ‘GPT-에이다’ 공개…선별 기업에 우선 제공",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZeFlvczJITVFhMW1HMmh2SlhBelE1VFZMT2xvbHBzZGZpVmJzNVNoVzk2MTRFU2RaY1A2SkVvRlVJQm9iSEFFaTd0djdPeXBaOExna1czR2FKNXlkV0RZRjhmNE4?oc=5",
+   "source": "디지털데일리",
+   "published": "2026-12-21T20:54:03.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Claude Opus 5.6 출시: AA 지수 65, 가격은 $4/$20 그대로",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ESVhwb01mTDkyZDlWWXhTSEJMZ3ZlWVduc0NTamdxSVhDTGpjQldzeXI1dE9pU3RFM0RtMTRyR005bXo0RXdWOHVvc1lteWN6VUtBMlRJeFpPM2Z4d0YwTnkwN2ZTY0k?oc=5",
+   "source": "OrcaRouter",
+   "published": "2026-12-21T20:46:56.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Anthropic, 실물 제작물 설계용 Claude 3D Builds 베타 출시",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVXh1OEg0cHNrTi1vU1ljUE1lc0dScTdzbU9vcXBWTFMwS3VhbDRKa1JnRlRDb19rdDZPaWdUZGRNdTNQTDJsVXNicDI5WjZZRUNsRjgwWlptVm5KZlVHSUlmcWVSbnFOSVg4alc0Z1NmSkduMjNXcDg1WnBsbllyQ3Q5ZkV5dEdnMEdtUGFwUVFpVkhkX0xZ?oc=5",
+   "source": "Unite.AI",
+   "published": "2026-12-21T20:06:04.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "title": "AWS, Claude Opus 5.6·Sonnet 5.6 Bedrock 출시",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vemZMUU04ei10ZHRoaGdZTXN2elhWSzRuVUZXSzhINDYtMHEzWnQ4M0NteTdhLUlSOS01TFZCekJFay1NcmZZOTY3cnBXb2RtMl91OXBidUh4TXdrQ2l5TlpJYWJyR09aQy15TnowUFRTdnY5cUp2cg?oc=5",
+   "source": "AMEET MEDIA",
+   "published": "2026-12-21T19:58:00.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "title": "앤트로픽, 클로드 3D 빌드 기능 출시와 함께 신규 AI 모델 공개 (ANTH, Claude 3D Builds, AI 모델, 5.6)",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tNU1ZQ3o4dzJiaFVtLUhBT0xSTnBOcHo3X1lvTHIxRGZBaEhlaHFCUTVkQnQ2Tmo4MGhRTFd5ZnViOHVaenZIbTI3aFNtN1gtMF9YaUQ5UV81UHZ5RjNYUWlka2dLTm9NWTVXX3N3?oc=5",
+   "source": "민심뉴스",
+   "published": "2026-12-21T19:52:07.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-22",
    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
    "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
    "source": "TechCrunch AI",
@@ -22,200 +166,43 @@
    ]
   },
   {
-   "date": "2026-12-21",
-   "title": "프로파운드, 챗GPT서 AI 답변 속 브랜드 노출 분석하는 플러그인 공개",
-   "link": "https://aimatters.co.kr/news-report/67500/",
-   "source": "AI 매터스",
-   "published": "2026-12-21T01:07:54.000Z",
+   "date": "2026-12-22",
+   "title": "또 새 모델, 오픈AI GPT-Ada 공개 '캐릭터부터 게임 규칙까지 척척'",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55bVZpaXRBNVdJZWp3dFFPQmZnVFVTdVNaTmg4WXE4ZG1VcWtjcmd4aThhbElOLVFTNmI4ZV8zR2N5UmF4OHZRdEtXaktRVUV0YkZ4LVRLTnBtZXp6MGc?oc=5",
+   "source": "인벤",
+   "published": "2026-12-21T17:27:14.000Z",
    "lines": [
     "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-21",
-   "title": "오픈AI, 캠페인 기획부터 성과 분석까지 돕는 ‘챗GPT 마케팅’ 출시",
-   "link": "https://aimatters.co.kr/news-report/67494/",
-   "source": "AI 매터스",
-   "published": "2026-12-21T01:07:05.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-21",
-   "title": "[미디어업계 소식] 플로, 챗GPT 플러그인 출시⋯ “대화하며 차트·최다 재생곡 확인” 外",
-   "link": "https://www.viva100.com/article/20261221500297",
-   "source": "브릿지경제",
-   "published": "2026-12-21T00:54:00.000Z",
-   "lines": [
-    "드림어스컴퍼니의 음악 플랫폼 플로가 오픈AI의 챗GPT에서 바로 이용할 수 있는 ‘플로 플러그인’을 출시했다.",
-    "이용자는 플로 앱을 별도로 실행하지 않아도 챗GPT 대화창에서 원하는 곡을 검색하고, 플로 차트와 개인 감상 기록을 간편하게 확인할 수 있다."
-   ]
-  },
-  {
-   "date": "2026-12-21",
-   "title": "플로, 챗GPT 플러그인 출시… 대화창서 곡 검색·차트·감상 기록 조회",
-   "link": "https://www.kdfnews.com/news/articleView.html?idxno=192536",
-   "source": "한국면세뉴스",
-   "published": "2026-12-21T00:39:07.000Z",
-   "lines": [
-    "드림어스컴퍼니는 음악 플랫폼 플로(FLO)가 오픈AI의 챗GPT에서 쓸 수 있는 '플로 플러그인'을 출시했다고 21일 밝혔다.",
-    "이용자는 플로 앱을 따로 열지 않고 챗GPT 대화창에서 곡을 찾고 플로 차트와 감상 기록을 확인할 수 있다.플러그인은 음악 검색, 플로 차트 조회, 감상 기록 조회 세 가지 기능을 제공한다.",
-    "회사는 챗GPT가 플로의 공식 차트 데이터와 이용자의 감상 이력을 직접 연동해 답한다고 설명했다.음악 검색은 정확한 키워드가 없어도 된다."
-   ]
-  },
-  {
-   "date": "2026-12-21",
-   "title": "플로, 챗GPT 플러그인 출시…대화창서 음악 검색·차트 조회 가능",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Rak9yd3lDOEtGckRPS19BeGFOem5sMzduNVdIUThTRmY4d3dmdklMSnhDSmRyb1lwV0luUG5FWjJCN29NMGNuVVRBT25KNmJkQW1RdHVWMW9Bd1ln?oc=5",
-   "source": "뉴스핌",
-   "published": "2026-12-21T00:27:00.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-21",
-   "title": "파쇄 문서 복원하고 비밀번호도 맞혔다…‘GPT-6.3 아스트라’ 출시 일주일, 번지는 보안 우려",
-   "link": "https://www.kmjournal.net/news/articleView.html?idxno=14728",
-   "source": "kmjournal",
-   "published": "2026-12-21T00:19:04.000Z",
-   "lines": [
-    "오픈AI의 신형 인공지능(AI) 모델 ‘GPT-6.3 아스트라(Astra)’가 출시된 지 일주일 만에 이 모델의 추론 능력을 활용한 이색 실험들이 소셜미디어를 통해 확산하고 있다."
    ]
   },
   {
    "date": "2026-12-22",
-   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-   "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
-   "source": "OpenAI",
-   "published": "2026-12-21T00:00:00.000Z",
-   "lines": [
-    "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering,…"
-   ]
-  },
-  {
-   "date": "2026-12-21",
-   "title": "구글 순다르 피차이 CEO, Gemini Titanium 공개…팔로알토 네트웍스는 경쟁사 모델을 시험 중",
-   "link": "https://ko.martincid.com/technology-ko/tech-cybersecurity-ko/%EA%B5%AC%EA%B8%80-%EC%88%9C%EB%8B%A4%EB%A5%B4-%ED%94%BC%EC%B0%A8%EC%9D%B4-ceo-gemini-titanium-%EA%B3%B5%EA%B0%9C%ED%8C%94%EB%A1%9C%EC%95%8C%ED%86%A0/",
-   "source": "Martin Cid Magazine",
-   "published": "2026-12-20T17:42:33.000Z",
-   "lines": [
-    "순다르 피차이가 공개한 새 사이버 방어 AI는 검증을 거친 파트너에게만 열려 있다.",
-    "알파벳이 소유한 위즈가 학습에 참여했다.",
-    "팔로알토 네트웍스, 크라우드스트라이크, 지스케일러가 이 모델을 시험하고 있지만, 성능을 뒷받침하는 증거는 대부분 알파벳 내부에서 나왔다."
-   ]
-  },
-  {
-   "date": "2026-12-21",
-   "title": "LG전자, CES서 990g 16형 노트북 공개...'엑사원 3.5' 기반 온디바이스 AI도 탑재",
-   "link": "https://www.econonews.co.kr/news/articleView.html?idxno=448941",
-   "source": "이코노뉴스",
-   "published": "2026-12-20T10:20:00.000Z",
-   "lines": [
-    "[이코노뉴스=조희제 기자] LG전자가 16형 대화면 노트북의 무게를 1㎏ 미만으로 줄인 2027년형 'LG 그램 프로'를 선보인다.",
-    "경량 소재 적용과 내부 부품 재설계를 통해 제품 무게를 줄이고, 기기 자체에서 구동되는 인공지능(AI) 기능을 확대했다.LG전자는 내년 1월 미국 라스베이거스에서 개최되는 세계 가전·정보기술(IT) 전시회…",
-    "기존 모델 대비 약 17.4% 감소한 수치로, LG전자에"
-   ]
-  },
-  {
-   "date": "2026-12-20",
-   "title": "오픈AI, 영업 이어 마케터 겨냥 서비스로도 확장...챗GPT 포 마케팅 공개",
-   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724003",
-   "source": "디지털투데이",
-   "published": "2026-12-19T23:24:35.000Z",
-   "lines": [
-    "[디지털투데이 황치규 기자]오픈AI가 마케팅 부서를 겨냥한 서비스 '챗GPT 포 마케팅(ChatGPT for Marketing)'을 출시했다고 애드위크가 18일(현지시간) 보도했다.보도에 따르면 마케팅팀은…",
-    "이메일과 광고, 영상 초안도 작성할 수 있다.",
-    "조사, 기획, 디자인, 영상, 이메일 분야에 걸쳐 50개 가까운 외부 도구들과도 연결된다.사용자가 브랜드 가이드라인과 템플릿, 타깃 고객 정보, 과거 작업물을 올리면 챗GPT는 이를 브랜드 프로"
-   ]
-  },
-  {
-   "date": "2026-12-20",
-   "title": "오픈AI, 실시간 영상을 인식하며 대화하는 음성 모델 출시",
-   "link": "https://economybloc.com/news/131235/",
-   "source": "이코노미블록",
-   "published": "2026-12-19T22:55:00.000Z",
-   "lines": [
-    "오픈AI가 18일(현지시간) 카메라 영상이나 공유 화면을 실시간으로 인식하며 대화하는 음성 모델 ‘GPT-Live-1.2’를 출시했다."
-   ]
-  },
-  {
-   "date": "2026-12-20",
-   "title": "오픈AI, 챗GPT 음성 모드에 눈 달았다...실시간 영상 이해 모델 공개",
-   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723990",
-   "source": "디지털투데이",
-   "published": "2026-12-19T18:17:13.000Z",
-   "lines": [
-    "[디지털투데이 황치규 기자]오픈AI가 실시간으로 영상을 이해하는 음성 대화용 AI 모델 'GPT-라이브-1.2(GPT-Live-1.2)'를 공개했다고 테크크런치가 18일(현지시간) 보도했다.보도에 따르면…",
-    "스마트폰 화면을 챗GPT와 공유하고 물어보는 것도 가능하다.오픈AI는 'GPT-라이브-1.2에 대해 메뉴판을 번역하거나 가전제품 부품이 어떤 역할을 하는지 알아볼 때, 가구 조립 방법을 단계별로 안내받"
-   ]
-  },
-  {
-   "date": "2026-12-20",
-   "title": "포스코DX가 발표한 AI 워크포스 플랫폼 구성. A.WORKS·P-GPT·Agentee를 연계해 업무 자동화, 생성형 AI 지원, AI 에이전트 생애주기 관리를 하나의 체계로 구성했다.",
-   "link": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTWZlNTVpUjhTVjIrRnJoZ0pLMzBTTnB1N2JBTDVsZitTK0orSzFUMkpuQTlrVzkxeU90OUJrK0xNZHhmbzE5MG80M2ZlVDc2ZXRQbFhubnNkY3haaGI5ODdtd01EQ2pDcmdSU2dkalB5akd3RE0xWDJTMDdpU0xyTys5KzhjQ3VHMWJLTnZNZnpPeFdxRTdKblBzTUp0TndlTEloNWNlOW1UV29MQXV6SFJvUTlxQTNiODBRdC9RaEkyUEU5aG9tSTI5Vk5BNTdCa2tWVFNOcnBjRG1TWTAxbThZTEdNWFlIcUNLams4WXNXODdnRWdLQnlPYjVMNU1WZW54WUdTb1ExcHIzR3FJcCtHbkt6ZXVDWmdicGllWGVMMTVmTWhRL3EzLzY3akZ3K3gvNGdjKzBONUQvbjh2SGw5QlQ0ZmVvblJORmR6RHJxWWhUb3FwN0NWTElXSXZiSC9ITlpQS21QdWNWWXE4TDVRb0F0My9Wc0hzdHVlZWVYR1NvdlI0MVNZR3l5SWVKZmJNZmhxU2h1MEtyY0tPOXdQYUh5U29yL3h0U0xySlNUUnZIWTJjbG55YVFPQmQxRzJiYUp5MGNOMllRTHhvQkVzUlBDOWF4Q21jVWRXQzBPRVpsM3NJMzdCRDFkSlZlK212KzBjOVY3MzdCN0ozT0x4WEs1VHkwK1ZiSjREWWQ1RzlheDdOTDljSWhjVGx4YWZ0NEJ4dmNQbWoraCs4S0JvOHJCbzA3bXNqRTRiaGtzczlYNDhtS3ZGVHduK2FmWWV1TitVS1BXVUFqZTZZVVBkekc3UUhhRkE3YVNDMEFhQmM9",
-   "source": "전자신문",
-   "published": "2026-12-19T15:21:22.000Z",
+   "title": "“대화하듯 노래 찾고 차트 확인” 플로(FLO), 챗GPT(ChatGPT) 플러그인 출시",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zYWw5OFF5eVYyS21BYXBxMGM3eXJ4eTYtU2JfdHE3X0llcGxlQ3BnSDQtZGlYRkN0by16YnB3OFlmV0pGSGxjNkF6QUZzS1pkbDF5M0pSOW5yUGJ2aVHSAWNBVV95cUxNYWMwRjl3WEM2SkNLVERzSUl2UnkyM2FMdjZxMnRjb2tGdF9VZXdiVHRheEdWY0hsLUxtTFdlelFCUmVHcEhGeUJDQUc4LTBISkFGbF9xYkYxUWx6SGNJNHFfVHc?oc=5",
+   "source": "스포츠경향",
+   "published": "2026-12-21T17:10:00.000Z",
    "lines": [
     "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
   },
   {
-   "date": "2026-12-20",
-   "title": "Google, Gemini agent용 Gemini Helium 출시",
-   "link": "https://www.remio.ai/ko/articles/google-launches-gemini-helium-for-gemini-agent",
-   "source": "remio",
-   "published": "2026-12-19T12:40:44.000Z",
+   "date": "2026-12-22",
+   "title": "오픈AI, ‘보이저’로 GPT-에이다 선별 공개…GPU 비용 최저 2,800만 달러로 줄여",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pMmhBOW9mYkhOUHZyaW8wSDV6d3gxZXRfUDR1RTF4a01Na0JtZWloUVVDS0ZBNTRaNWR4aVN1ZWxIeHVSV3BOVkhEcDBFdG1pSnVpTWJR?oc=5",
+   "source": "위키트리",
+   "published": "2026-12-21T16:31:00.000Z",
    "lines": [
     "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
   },
   {
-   "date": "2026-12-20",
-   "title": "보고 듣고 말하는 AI, 실시간 상호작용으로 진화…오픈AI, GPT 라이브 1.2 공개",
-   "link": "https://www.aitimes.kr/news/articleView.html?idxno=43317",
-   "source": "인공지능신문",
-   "published": "2026-12-19T11:20:12.000Z",
+   "date": "2026-12-22",
+   "title": "오픈AI, 프론티어 AI 프로그램 '보이저' 출범…첫 모델 'GPT-에이다' 공개",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fQ0t0UHBvYjE3R0NpUDM4WHduT1RlbUdrVC1uTk5BLW5ycF9JVWhoM3VPa0p1ZUVKbEM0M3VGOTJ5UnU5WEpYODlZSmtNLWZiWmNXa0h0aEc1UTgwMk05NEpJb1plZzRV?oc=5",
+   "source": "IT타임스",
+   "published": "2026-12-21T16:29:58.000Z",
    "lines": [
-    "인공지능이 인간의 음성 지시에 응답하는 수준을 넘어 눈앞에서 일어나는 상황을 실시간으로 인식하고, 적절한 순간에 먼저 말을 건네며 문제 해결을 지원하는 기술로 진화하고 있다.",
-    "인간과 AI의 상호작용 방식이 텍스트와 음성 중심의 대화에서 시각과 청각을 결합한 실시간 소통으로 확장되는 것이다.오픈AI(OpenAI)는 18일(현지시간) 실시간 영상과 음성을 동시에 처리하고 응답할 수 있는…"
-   ]
-  },
-  {
-   "date": "2026-12-21",
-   "title": "보면서 듣고 말하는 AI 왔다…오픈AI, 실시간 영상·화면 공유 지원 ‘GPT-라이브-1.2’ 공개",
-   "link": "http://www.kmedia-news.com/news/articleView.html?idxno=14102",
-   "source": "한국미디어창업뉴스",
-   "published": "2026-12-19T07:38:48.000Z",
-   "lines": [
-    "[한국미디어창업뉴스 = 윤서아 수석기자] 오픈AI가 듣고 말하는 동시에 카메라 영상과 화면까지 실시간으로 읽는 새 모델 ‘GPT-라이브-1.2(GPT-Live-1.2)’를 18일 공개했다.",
-    "앞선 세대가 듣기와 말하기만 동시에 처리했다면 이번 모델은 전이중(Full-Duplex) 구조를 영상까지 넓혀 대화 흐름을 끊지 않고 시각 상황에 즉각 반응한다.오픈AI가 공개한 안내 자료를 보면 사용자는…",
-    "화면 공유를 켜면 낯"
-   ]
-  },
-  {
-   "date": "2026-12-20",
-   "title": "챗GPT 실시간 영상 GPT-Live-1.2 공개, 카메라 보며 먼저 말 건다…무료는 제외?",
-   "link": "https://www.jemin.com/news/articleView.html?idxno=853176",
-   "source": "제민일보",
-   "published": "2026-12-19T02:09:13.000Z",
-   "lines": [
-    "챗GPT가 음성대화 도중 휴대전화 카메라로 주변을 보거나 공유된 화면을 살피면서 먼저 말을 걸 수 있게 됐다.",
-    "오픈AI는 18일(현지시간) 새 음성 모델 'GPT-Live-1.2'를 공개하고, 듣기와 말하기에 보기를 한꺼번에 처리하는 풀듀플렉스 영상을 적용했다고 밝혔다.",
-    "음성대화를 시작한 뒤 영상 단추를 누르면 카메라 영상이 이어지고, 더하기 메뉴에서 화면공유를 고르면 휴대전화 화면을 함께 보며 대화할 수 있다."
-   ]
-  },
-  {
-   "date": "2026-12-20",
-   "title": "방금, 구글의 최신 Gemini가 출시되었습니다! 반중력도 이제 중국어로 사용할 수 있습니다",
-   "link": "https://www.chaincatcher.com/ko/article/2314182",
-   "source": "ChainCatcher",
-   "published": "2026-12-19T01:47:42.000Z",
-   "lines": [
-    "구글은 새로운 모델 Gemini Helium을 출시하여 Hydrogen을 대체했습니다.",
-    "Helium은 11개의 핵심 벤치마크 중 10개에서 1위를 차지했으며, API 가격은 경쟁 제품보다 25% 저렴합니다.",
-    "Antigravity 설치 패키지에는 중국어가 내장되어 있어 개발자 경..."
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
   }
  ],
