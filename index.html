@@ -251,7 +251,7 @@ body{padding-bottom:84px}
 <section class="band" id="news"><div class="in">
 <span class="tag">1층 · 뉴스 라운지</span>
 <h2 style="margin-top:10px">뉴스 라운지</h2>
-<p class="lead">매일 아침 <b>AI 업계 모델 출시</b> · AI · IT · EDU · 교육정책 뉴스 10개를 공개 RSS에서 모아 3줄로 요약하고, 08:20에 휴대폰·PC로 알려 줍니다. 마음에 드는 기사는 <b>교실로 이어 보냅니다.</b></p>
+<p class="lead">매일 아침 <b>AI 업계 모델 출시</b> · AI · IT · EDU · 교육정책 · <b>개인정보보호위원회</b> 뉴스 10개를 공개 RSS에서 모아 3줄로 요약하고, 08:20에 휴대폰·PC로 알려 줍니다. 마음에 드는 기사는 <b>교실로 이어 보냅니다.</b></p>
 <div class="news">
 <div>
 <div aria-label="휴대폰 알림 미리보기"><p class="clock">08:20</p><p class="date" id="newsDate">오늘</p>
@@ -335,7 +335,7 @@ const rooms=[
  peek:['지시 예','"이 보고서를 영문으로. 용어집 유지, 표는 그대로." → 결과물/날짜/시각_제목/'],ai:['작','비서','발송은 하지 않고 "결정 필요"로 적어 둘게요.'],
  links:[['class','수업 자료 제작'],['study','포트폴리오'],['news','참고 기사']],go:[['코딩방 들어가기','rooms/coding.html'],['영문 변환 · 요약','rooms/writing.html']]},
 {id:'news',n:'뉴스 라운지',c:'ember',f:0,i:0,win:1,s:'오늘의 뉴스 10 · 08:20',
- desc:'AI 모델 출시 · AI · IT · EDU · 교육정책 뉴스 10개를 아침마다 공개 RSS에서 모아 3줄로 요약합니다. 08:20에 휴대폰·PC로 알려 줘요(ntfy).',
+ desc:'AI 모델 출시 · AI · IT · EDU · 교육정책 · 개인정보보호위원회 뉴스 10개를 아침마다 공개 RSS에서 모아 3줄로 요약합니다. 08:20에 휴대폰·PC로 알려 줘요(ntfy).',
  items:[['오늘의 뉴스 10','06시 수집 → 분류 → 상위 10 → 3줄 요약','08:20'],['AI 출시 기록','OpenAI · Anthropic · Google · HF 공식 발표','최근 20'],['교실로 보내기','기사 하나를 읽기 자료·토론 발문 초안으로','승인함'],['주간 흐름','분야별 건수와 지난주 대비 변화','']],
  peek:['요약 예시','① 핵심 사실 한 줄 ② 교육 현장에 미칠 영향 ③ 수업에서 쓸 질문 하나'],ai:['뉴','편집장','오늘은 교육정책 기사가 많아요. 3번 기사를 먼저 보세요.'],
  links:[['class','기사 → 읽기 자료'],['work','보고서 인용'],['study','스크랩 보관']],go:[['뉴스 라운지로','#news']]},
@@ -448,9 +448,9 @@ const NEWS_SAMPLE={date:'',headline:'',sample:true,items:[
 ['EDU','디지털 교과서 현장 적용 사례 확산','수업 사례와 교사 연수 수요 증가'],
 ['출시','AI 연구소, 새 언어 모델 버전 공개','추론·코딩 성능과 교육용 요금 안내']].map(([cat,title,l])=>({cat,title,link:'',source:'예시',lines:[l]}))};
 let NEWS=NEWS_SAMPLE.items;
-const KC={'출시':'oak',AI:'ember',IT:'lock',EDU:'pool','정책':'garden'};
-const KL={'출시':'AI 출시','정책':'교육정책'};
-const tabs=[['전체','all'],['AI 출시','출시'],['AI','AI'],['IT','IT'],['EDU','EDU'],['교육정책','정책']];let tf='all';
+const KC={'출시':'oak',AI:'ember',IT:'lock',EDU:'pool','정책':'garden','개인정보':'lock'};
+const KL={'출시':'AI 출시','정책':'교육정책','개인정보':'개인정보위'};
+const tabs=[['전체','all'],['AI 출시','출시'],['AI','AI'],['IT','IT'],['EDU','EDU'],['교육정책','정책'],['개인정보위','개인정보']];let tf='all';
 const tabEl=document.getElementById('tabs'),listEl=document.getElementById('list');
 const when=iso=>{if(!iso)return'';const d=new Date(iso);return isNaN(d)?'':d.toLocaleString('ko-KR',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit',timeZone:'Asia/Seoul'})};
 const safeUrl=u=>/^https?:\/\//.test(u||'')?u:'';

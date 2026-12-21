@@ -144,7 +144,7 @@
     if (!news || engine === 'none' || !$('voice').options.length) return;
     var cur = $('voice').value; fillVoices(); if ([].some.call($('voice').options, function (o) { return o.value === cur; })) $('voice').value = cur;
   });
-  var CH = [['all', '전체'], ['출시', 'AI 출시'], ['AI', 'AI'], ['IT', 'IT'], ['EDU', '교육'], ['정책', '교육정책']];
+  var CH = [['all', '전체'], ['출시', 'AI 출시'], ['AI', 'AI'], ['IT', 'IT'], ['EDU', '교육'], ['정책', '교육정책'], ['개인정보', '개인정보위']];
   function render() {
     var has = {}; news.items.forEach(function (n) { has[n.cat] = 1; });
     $('chips').innerHTML = CH.filter(function (c) { return c[0] === 'all' || has[c[0]]; }).map(function (c) { return '<button data-c="' + c[0] + '" aria-pressed="' + (c[0] === cat) + '">' + c[1] + '</button>'; }).join('');

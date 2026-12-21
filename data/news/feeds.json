@@ -1,5 +1,5 @@
 {
-  "note": "뉴스 라운지가 매일 06시에 읽는 공개 RSS 목록. cat: AI · IT · EDU · 정책 · 출시(AI 업계 공식 발표). 설명문이 있는 언론사 RSS를 우선하고, 구글 뉴스처럼 설명문이 없는 기사는 원문 페이지의 요약 문구(og:description)를 읽어 채웁니다. 실패한 피드는 건너뛰고 today.json의 sources에 기록됩니다.",
+  "note": "뉴스 라운지가 매일 06시에 읽는 공개 RSS 목록. cat: AI · IT · EDU · 정책 · 개인정보(개인정보보호위원회) · 출시(AI 업계 공식 발표). 설명문이 있는 언론사 RSS를 우선하고, 구글 뉴스처럼 설명문이 없는 기사는 원문 페이지의 요약 문구(og:description)를 읽어 채웁니다. 실패한 피드는 건너뛰고 today.json의 sources에 기록됩니다.",
   "ntfy": {
     "server": "https://ntfy.sh",
     "click": "https://kate-young2026.github.io/on-ieum/#news",
@@ -10,7 +10,8 @@
     "출시": 3,
     "정책": 2,
     "EDU": 2,
-    "AI": 2,
+    "개인정보": 1,
+    "AI": 1,
     "IT": 1
   },
   "exclude": [],
@@ -125,6 +126,11 @@
       "name": "구글 뉴스 · 교육부",
       "cat": "정책",
       "url": "https://news.google.com/rss/search?q=(%EA%B5%90%EC%9C%A1%EB%B6%80+OR+%EA%B5%AD%EA%B0%80%EA%B5%90%EC%9C%A1%EC%9C%84%EC%9B%90%ED%9A%8C+OR+%EA%B3%A0%EA%B5%90%ED%95%99%EC%A0%90%EC%A0%9C+OR+%EB%8C%80%EC%9E%85)+when:1d&hl=ko&gl=KR&ceid=KR:ko"
+    },
+    {
+      "name": "구글 뉴스 · 개인정보보호위원회",
+      "cat": "개인정보",
+      "url": "https://news.google.com/rss/search?q=%28%22%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EC%9C%84%EC%9B%90%ED%9A%8C%22+OR+%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EC%9C%84+OR+%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%29+when%3A2d&hl=ko&gl=KR&ceid=KR:ko"
     }
   ]
 }

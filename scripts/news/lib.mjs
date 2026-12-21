@@ -86,7 +86,10 @@ export function eduRelevance(item, extra) {
   return r;
 }
 
+// 개인정보보호위원회 소식은 어느 피드에서 왔든 '개인정보' 분야로 모은다.
+export const PIPC = /(개인정보\s*보호\s*위원회|개인정보위|개보위|PIPC)/i;
 export function classify(item) {
+  if (item.feedCat === '개인정보' || PIPC.test(item.title || '')) return '개인정보';
   if (item.feedCat === '출시') return isRelease(item.title) ? '출시' : 'AI';
   if ((item.feedCat === 'AI' || item.feedCat === 'IT') && isRelease(item.title) && /(GPT|Claude|Gemini|Llama(?!\.cpp)|Grok|DeepSeek|Qwen|하이퍼클로바|엑사원|EXAONE|Mistral)/i.test(item.title)) return '출시';
   return item.feedCat;
@@ -184,7 +187,7 @@ export function notifyPlan(mode, state, now = new Date()) {
   return { send: true, delay: at - now.getTime() / 1000 > 30 ? at : null, mark: true, date: today };
 }
 
-export const CAT_LABEL = { 출시: 'AI 출시', AI: 'AI', IT: 'IT', EDU: 'EDU', 정책: '교육정책' };
+export const CAT_LABEL = { 출시: 'AI 출시', AI: 'AI', IT: 'IT', EDU: 'EDU', 정책: '교육정책', 개인정보: '개인정보위' };
 export function headline(items) {
   const c = {}; items.forEach((i) => { c[i.cat] = (c[i.cat] || 0) + 1; });
   return '오늘 뉴스 ' + items.length + '개가 도착했어요. ' + Object.keys(CAT_LABEL).filter((k) => c[k]).map((k) => CAT_LABEL[k] + ' ' + c[k]).join(' · ');

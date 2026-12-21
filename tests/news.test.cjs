@@ -58,6 +58,12 @@ import('../scripts/news/lib.mjs').then((L) => {
   ok(!feeds.ntfy.topic, 'feeds.json에 ntfy 주제 없음');
   for (const f of ['index.html', 'README.md', 'v03.html', 'dashboard.html']) ok(!/on-ieum-news-[0-9a-f]{6,}/.test(fs.readFileSync(f, 'utf8')), f + '에 주제 이름 없음');
   ok(feeds.feeds.filter((f) => !/news\.google\.com/.test(f.url)).length >= 15, '언론사·공식 RSS가 대부분');
+  ok(L.classify({ feedCat: '개인정보', title: '아무 제목' }) === '개인정보', '개인정보 피드');
+  ok(L.classify({ feedCat: 'IT', title: '개인정보위, 쿠팡 유출 과징금 부과' }) === '개인정보', '다른 피드의 개인정보위 기사');
+  ok(L.classify({ feedCat: '정책', title: '개인정보보호위원회, 학교 CCTV 지침' }) === '개인정보', '개인정보보호위원회 전체 이름');
+  ok(L.headline([{ cat: '개인정보' }]).includes('개인정보위 1'), '알림에 개인정보위');
+  const fd = JSON.parse(require('fs').readFileSync('data/news/feeds.json', 'utf8'));
+  ok(Object.values(fd.quota).reduce((a, b) => a + b, 0) === 10 && fd.feeds.some((f) => f.cat === '개인정보'), '개인정보 피드·몫');
   console.log('news tests passed:', n);
 });
 // 음성 듣기 대본
