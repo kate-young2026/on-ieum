@@ -117,6 +117,7 @@ export function score(item, now) {
   const ageH = item.published ? (now - Date.parse(item.published)) / 36e5 : 12;
   let s = Math.max(0, 48 - ageH);
   if (item.cat === '출시') s += 20;
+  if (item.cat === '개인정보' && PIPC.test(item.title || '')) s += 15; // 위원회 이름이 제목에 있는 기사를 먼저
   if (/^(OpenAI|Anthropic|Google DeepMind|Google AI|Hugging Face|Microsoft AI|NVIDIA|정책브리핑)/.test(item.feed)) s += 6;
   if (POLICY_KW.test(item.title)) s += 4;
   if (/[가-힣]/.test(item.title)) s += 2;
