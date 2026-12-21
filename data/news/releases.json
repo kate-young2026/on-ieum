@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "date": "2026-12-22",
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "source": "Anthropic",
+   "published": null,
+   "lines": [
+    "More intelligent models for coding, analysis, and visual work.",
+    "Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6…"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+   "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+   "source": "TechCrunch AI",
+   "published": "2026-12-21T18:05:35.000Z",
+   "lines": [
+    "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test."
+   ]
+  },
+  {
    "date": "2026-12-21",
    "title": "프로파운드, 챗GPT서 AI 답변 속 브랜드 노출 분석하는 플러그인 공개",
    "link": "https://aimatters.co.kr/news-report/67500/",
@@ -61,6 +82,16 @@
    "published": "2026-12-21T00:19:04.000Z",
    "lines": [
     "오픈AI의 신형 인공지능(AI) 모델 ‘GPT-6.3 아스트라(Astra)’가 출시된 지 일주일 만에 이 모델의 추론 능력을 활용한 이색 실험들이 소셜미디어를 통해 확산하고 있다."
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "source": "OpenAI",
+   "published": "2026-12-21T00:00:00.000Z",
+   "lines": [
+    "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering,…"
    ]
   },
   {
@@ -186,38 +217,7 @@
     "Helium은 11개의 핵심 벤치마크 중 10개에서 1위를 차지했으며, API 가격은 경쟁 제품보다 25% 저렴합니다.",
     "Antigravity 설치 패키지에는 중국어가 내장되어 있어 개발자 경..."
    ]
-  },
-  {
-   "date": "2026-12-19",
-   "title": "오픈AI, 챗GPT 음성에 실시간 영상 추가…GPT-Live-1.2 출시",
-   "link": "https://aimatters.co.kr/news-report/67316/",
-   "source": "AI 매터스",
-   "published": "2026-12-19T00:49:11.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "title": "챗GPT 애플워치 앱 출시, 닷 호출·메시지 답장 가능",
-   "link": "https://www.digitalfocus.news/news/articleView.html?idxno=26556",
-   "source": "디지털포커스",
-   "published": "2026-12-18T23:47:56.000Z",
-   "lines": [
-    "오픈AI가 애플워치용 첫 챗GPT 앱을 내놓으면서, 개인 AI 에이전트 '닷(Dot)'을 워치 페이스와 맥 메뉴바에서 바로 부를 수 있게 했다.",
-    "닷은 대화 사이에"
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "title": "OpenAI, 실시간 영상을 보면서 동시에 듣고 말하는 GPT-Live-1.2 공개",
-   "link": "https://news.hada.io/topic?id=39253",
-   "source": "GeekNews",
-   "published": "2026-12-18T23:36:55.000Z",
-   "lines": [
-    "OpenAI가 사용자의 말을 듣고 답하는 동안에도 카메라 영상이나 공유한 휴대폰 화면을 계속 볼 수 있는 음성 모델 GPT-Live-1.2를 공개함 가구를 조립할 때 다음 단계를 안내하거나 요가 자세가 흐트러지는…"
-   ]
   }
  ],
- "updated": "2026-12-21"
+ "updated": "2026-12-22"
 }
