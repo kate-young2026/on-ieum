@@ -1,6 +1,58 @@
 {
  "items": [
   {
+   "date": "2026-12-24",
+   "title": "오픈AI, 애니메이션 만드는 AI ‘GPT-에이다’ 공개…선정한 기업·연구기관에 먼저 제공",
+   "link": "https://economybloc.com/news/131841/",
+   "source": "이코노미블록",
+   "published": "2026-12-23T17:05:00.000Z",
+   "lines": [
+    "오픈AI가 애니메이션을 제작하는 AI 모델 'GPT-에이다(GPT-Ada)'를 공개했다."
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "title": "오픈AI, ‘챗GPT 포 마케팅’ 출시… 캠페인 기획부터 성과 분석까지 한곳에서",
+   "link": "https://www.madtimes.co.kr/news/articleView.html?idxno=30169",
+   "source": "매드타임스",
+   "published": "2026-12-23T11:55:33.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "title": "오픈AI, 'GPT-에이다' 선별 공개…AMD·쇼피파이·에픽게임즈가 첫 파트너",
+   "link": "https://www.hitech.co.kr/news/articleView.html?idxno=64238",
+   "source": "하이테크정보",
+   "published": "2026-12-23T11:36:57.000Z",
+   "lines": [
+    "오픈AI가 아직 일반에 내놓지 않은 모델을 선별된 기업·연구기관에 먼저 쓰게 하는 '보이저(Voyager)' 프로그램을 발표했다.",
+    "첫 모델은 'GPT-에이다(GPT-Ada)'로, 오픈AI는 코덱스(Codex)와 API, 파트너 플랫폼으로 제공한다고 23일 밝혔다.오픈AI는 공식 페이지에서 AMD, 쇼피파이(Shopify),…",
+    "처음에는 소수 파트너로 시작한다고 설명했다.접근 방식은 신청제다."
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "title": "OpenAI, GPT-Ada 모델을 선정된 파트너만을 위해 출시",
+   "link": "https://voi.id/kr/technology/607183",
+   "source": "VOI.ID",
+   "published": "2026-12-23T04:30:31.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "title": "챗GPT·클로드로 회사 자금 조회··웹케시, '경리나라 MCP' 내년 1월 출시 목표",
+   "link": "https://www.datatooza.com/article/202612231146234233afd33d0cda_80",
+   "source": "데이터투자",
+   "published": "2026-12-23T03:42:59.000Z",
+   "lines": [
+    "15개 고객사, 내년 11월까지 실무 적용…매월 의견 받아 서비스 개선자료 수집부터 업무 계획까지 AI가 지원…자금이체는 사용자 승인·인증80만 소규모 법인·벤처기업 겨냥…재무·인사 솔루션으로 연결 확대…"
+   ]
+  },
+  {
    "date": "2026-12-23",
    "title": "오픈AI, '보이저·GPT-Ada' 제한 공개",
    "link": "https://www.youthassembly.kr/news/1082471",
@@ -13,6 +65,17 @@
    ]
   },
   {
+   "date": "2026-12-24",
+   "title": "오픈AI, 보안 특화 GPT-6.2 사이버‧과학 연구용 GPT-에이다 공개",
+   "link": "https://startuprecipe.co.kr/archives/tech/5845789",
+   "source": "스타트업레시피",
+   "published": "2026-12-23T00:00:09.000Z",
+   "lines": [
+    "오픈AI(OpenAI)가 사이버 공격 대응에 특화한 AI 모델 GPT-6.2 사이버(GPT-6.2 Cyber)와 과학적 발견을 앞당기는 모델 GPT-에이다(GPT-Ada)를 잇달아 공개했다.",
+    "GPT-6.2 사이버는 소스코드"
+   ]
+  },
+  {
    "date": "2026-12-23",
    "title": "챗GPT·클로드도 회의록 읽는다…일레븐랩스, 맥용 ‘일레븐AI’ 공개",
    "link": "https://www.tech42.co.kr/%EC%B1%97gpt%C2%B7%ED%81%B4%EB%A1%9C%EB%93%9C%EB%8F%84-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%9D%BD%EB%8A%94%EB%8B%A4%EC%9D%BC%EB%A0%88%EB%B8%90%EB%9E%A9%EC%8A%A4-%EB%A7%A5%EC%9A%A9/",
@@ -21,6 +84,26 @@
    "lines": [
     "음성 인공지능(AI) 기업 일레븐랩스(ElevenLabs)는 회의록 작성과 음성 입력 기능을 결합한 데스크톱 앱 ‘일레븐AI(ElevenAI)’를 맥(Mac)용으로 제공한다고 23일 밝혔다.",
     "한국어를 포함해 90개 이상 언어를 지원하며 얼리 액세스(사전 이용) 기간에는 무료로 쓸 수"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "title": "클로드 오푸스 5.6·소넷 5.6 가격 유지 출시…#DeClaude 반발 확산",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOFVaaG5zRGNkR0hhUGVSMmdCRGN1a2pZbngzR3NMR0JZUXRUMWRkWGVOb3l2a0lkTV9pbkFTUFF2Zm5DSjU5SXRLR3daOG1MN1E1UGRwaDNzRFhqeGROMmdmWFdESnBSYm1rdV9tVHZRc292RTVORExWRW9MQ2JpME9WVGFpUEpaYTNR?oc=5",
+   "source": "FinanceFeeds",
+   "published": "2026-12-22T19:40:14.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Claude Opus 5.6 공개된 웹게임들...",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8yUjc2dV9nd080SmYzUDBxa2EzcEFFUUNjQ0ZxMHpQN0VoZzdYM0FsTG5SRzhUd2NxZDBmd01XbC1kb1EyeXFIag?oc=5",
+   "source": "브런치",
+   "published": "2026-12-22T19:32:15.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
   },
   {
@@ -86,6 +169,16 @@
    ]
   },
   {
+   "date": "2026-12-24",
+   "title": "Anthropic, 3D Builds 출시: 이제 Claude가 Opus 5.6으로 3D 프린팅 부품을 설계합니다",
+   "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOdkloQ2VXdHVUWlNlWlBlLWdlWHVqVFRBNjhIZFRoZGkyNVA3MV96bV9SUjUxM0FDU3RjMlZyellQb0Q5MGZLcHVuYWM4dlNTQWlWRmJkbzFsUzRJUEltbm5Bb08tYWEtaURINnJoZW95TlluTnZrcW5PYnpGdURfRHU5RnNwbGdRTjV4Vmd1WnQ1aGZnNVM4Um1QN25XMDVHcFRUM19oM0JhZEhkNTZGZk52aWM2aUxaNVkwTmlDbGY1TlI2akFiM0VSdVNjcm9rV3NpSlZUUEc3MHF6bmkzemFOVzRKLTlQd3BmRDlmbXVTTk80S1ZORndsdmJvcmZZdjdjVm1od3pQbU9HM08zcHBRaDN0VFotV2xRcHJjbGJ3R2FkS0MxZ3ZhcGJCUk04LTVPOS15ekhjcWVlcmVsZlhvVVBuSWRaRUpodnpzYTV0eEhnT1RkSDJsVFF3LVhMMWRxQU1VN2JVcnhXd1dMZmlyMXg?oc=5",
+   "source": "3Druck.com",
+   "published": "2026-12-22T08:40:09.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
    "date": "2026-12-23",
    "title": "오픈AI, 차세대 모델 GPT-에이다 공개···앤트로픽과 기업용 AI 접근 경쟁 격화",
    "link": "https://kr.benzinga.com/news/usa/othermarkets/%EC%98%A4%ED%94%88ai-%EC%B0%A8%EC%84%B8%EB%8C%80-%EB%AA%A8%EB%8D%B8-gpt-%EC%97%90%EC%9D%B4%EB%8B%A4-%EA%B3%B5%EA%B0%9C%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD%EA%B3%BC-%EA%B8%B0/",
@@ -116,100 +209,7 @@
     "[더퍼블릭=양원모 기자] 오픈AI가 애플 맥에 이어 마이크로소프트(MS) 윈도 운영 체제(OS)를 사용하는 PC에서도 음성 명령으로 컴퓨터를 조작할 수 있는 서비스를 내놨다.",
     "사용자가 원하는 작업을 말하면 인공지능(AI) 챗GPT가 직접 마우스를 움직여 프로그램을 실행하고 필요한 내용"
    ]
-  },
-  {
-   "date": "2026-12-23",
-   "title": "안트로픽, AI 기반 3D 모델 생성 도구 '클로드 3D 빌드' 공개 (CRYPTO, AI, 3D 모델, Claude)",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CYlYyb3psQlhNZ0c0ZklCaFpnT1p2SGd2cVFXS0FmSW9IVTJPMk13bTlaZmRBcnRDU1VseWtBc3lTOHBnbC1ZV2RJZ1FqclJHWEZOVzZDN0x6YTNqV1psdnU5MC1sZHVIX2loTmFR?oc=5",
-   "source": "민심뉴스",
-   "published": "2026-12-22T04:34:14.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "title": "오픈AI, 차세대 GPT-에이다 공개…일반 이용자는 왜 사용할 수 없나",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfaV9JZWFsRFdzcTQyWHJNZGdqZmNlTXRtQkhFV1I5QkRlS2tuVzJIRG85RzZMU2FrZEFWSnZYa1lLNUJlRmJnYkxLQQ?oc=5",
-   "source": "재경일보",
-   "published": "2026-12-22T03:44:00.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "title": "오픈AI, 초대 전용 ‘보이저’ 프로그램 공개… 신형 모델 ‘GPT-Ada’ 일반 접근 원천 차단",
-   "link": "https://www.kmjournal.net/news/articleView.html?idxno=14749",
-   "source": "kmjournal",
-   "published": "2026-12-22T03:00:24.000Z",
-   "lines": [
-    "오픈AI가 차세대 프런티어 인공지능(AI) 모델 ‘GPT-Ada’를 앞세운 기업·연구기관 전용 프로그램 ‘오픈AI 보이저(OpenAI Voyager)’를 공식 출범했다."
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "title": "OpenAI '보이저' 프로젝트 비공개 모델 공개! GPT-Ada, 칩 설계 및 로봇 제어 가능",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80YmdxUkhCcUhkTHc1bnpqTUxXR1hSYUtPVEJRa3BMT05UVEVnZVIxcENWaWk3cVlCWGhKNUJudDZQdzF3VmRVaGJrVC0ybFlkUGc3cVZIR2lROExIRHRnM0JzS1hxUERHbEtZMUpnYXdqdjI4b1RnS2ZlOA?oc=5",
-   "source": "VOCO News",
-   "published": "2026-12-22T02:54:37.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "title": "오픈AI, ‘GPT-에이다’ 공개…일부 기업·연구기관에 제공",
-   "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003912",
-   "source": "IT조선",
-   "published": "2026-12-22T02:42:55.000Z",
-   "lines": [
-    "오픈AI가 내부 연구개발(R&D)에 활용해 온 고성능 인공지능(AI) 모델 ‘GPT-에이다(GPT-Ada)’를 일부 기업과 연구기관에 제공한다."
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "title": "오픈AI, 보안 특화 'GPT-6.2 사이버' 출시...구글·앤트로픽 앞서",
-   "link": "https://www.aitimes.com/news/articleView.html?idxno=218734",
-   "source": "AI타임스",
-   "published": "2026-12-22T02:42:08.000Z",
-   "lines": [
-    "오픈AI가 소프트웨어의 보안 취약점 발견부터 수정, 검증까지 자율적으로 수행하는 사이버 보안 특화 AI 모델을 출시했다.",
-    "소스 코드가 없는 소프트웨어와 펌웨어까지"
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "title": "오픈AI 미공개 모델 GPT-에이다 공개…기업 전용 공급",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jMUo2cjlhVUs3dGFwelFyRGVSTVhjRnNobXdVMkx2NjkxQjV2X1E2MDdOWlB6ZGZCS1doaDFNVnJyODhjTEdRWnNaVQ?oc=5",
-   "source": "재경일보",
-   "published": "2026-12-22T02:41:26.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "title": "오픈AI, 내부 프런티어 AI 외부에 개방…‘보이저’ 발표, 첫 모델 ‘GPT-에이다’ 공개",
-   "link": "https://www.aitimes.kr/news/articleView.html?idxno=43357",
-   "source": "인공지능신문",
-   "published": "2026-12-22T02:12:36.000Z",
-   "lines": [
-    "프런티어 인공지능(AI) 경쟁이 범용 모델의 성능 향상을 넘어 기존 기술로 해결하기 어려웠던 과학적·산업적 난제를 해결하는 단계로 진입하고 있다.",
-    "오픈AI가 내부 연구개발에 활용해 온 고성능 AI 모델을 외부 기업과 연구기관에 제한적으로 개방하며 새로운 기술 협력 생태계 구축에 나섰다.오픈AI(OpenAI)는 21일(현지시간) 기업 및 연구기관과 최첨단…",
-    "첫 번째 제공 모델은 세계 최초의 컴퓨터 프로그래머로 평가받는"
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "title": "속도를 늦추라는 요구에도 불구하고, 앤스로픽, 구글, 오픈아이얼은 여전히 ​​모델 출시 경쟁을 벌이고 있습니다.",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONVUxcDRfbWJUVDFtTVVfVWJDaHM2RG1LamNBeHBhOVNvVUhTZkJLU1BXZmZlSFF3QVFuZUlHOWhVOHBwT3VTWDExQlJnUm5zQkhpaGc5TjZ1M0JYMVF0a2ZSS0VUZWtEX0p6dXdNV1JqcE5BRjNjbG5WNWxqS0pna1dRNDl1SnNjckR1X25vOTI2R1F1?oc=5",
-   "source": "Vietnam.vn",
-   "published": "2026-12-22T01:33:44.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
   }
  ],
- "updated": "2026-12-23"
+ "updated": "2026-12-24"
 }
