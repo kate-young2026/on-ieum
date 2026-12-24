@@ -1,6 +1,40 @@
 {
  "items": [
   {
+   "date": "2026-12-25",
+   "title": "데이터라이즈, 챗GPT·클로드서 자사몰 데이터 분석하는 'MCP' 출시",
+   "link": "https://www.bloter.net/news/articleView.html?idxno=682425",
+   "source": "블로터",
+   "published": "2026-12-24T18:32:36.000Z",
+   "lines": [
+    "온라인 쇼핑몰 운영자가 챗GPT와 클로드 등 생성형 인공지능(AI) 서비스에서 자사몰의 매출과 마케팅 성과를 분석할 수 있게 됐다.AI 마케팅 플랫폼 기업 데이터라이즈는 24일 자사몰 데이터를 외부 AI 서비스와…",
+    "데이터라이즈 MCP는 챗GPT와 클로드를 비롯해 AI 기반 개발 도구인 클로드 코드와 코덱스를 지원한다.쇼핑몰 운영자는 이용 중인 AI 서비스에 데이터라이즈를"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "title": "GPT-6.3 Sol 프롬프트 플레이북: 출시 전까지 실행할 것들",
+   "link": "https://www.orcarouter.ai/ko/blog/gpt-6-3-sol-usage-playbook-leak",
+   "source": "OrcaRouter",
+   "published": "2026-12-24T17:53:39.000Z",
+   "lines": [
+    "GPT-6.3 Sol은 2026년 12월 23일 현재 아직 발표되지 않았습니다.",
+    "오늘날 Sol 라인에서 통하는 설정과 프롬프트, 실패 모드, 그리고 첫날부터 대비하는 방법을 다룹니다."
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "title": "GPT-에이다, '편집 가능' 애니메이션·게임 공개...\"제작 방식 바뀔 것\"",
+   "link": "https://www.aitimes.com/news/articleView.html?idxno=218848",
+   "source": "AI타임스",
+   "published": "2026-12-24T17:50:00.000Z",
+   "lines": [
+    "오픈AI가 차세대 모델 'GPT-에이다(GPT-Ada)'로 제작한 애니메이션과 게임을 잇달아 공개했다.",
+    "단순히 영상이나 이미지를 생성하는 데 그치지 않고 캐릭터와 배경, 움직임 등을 개별적으로 수정할 수 있는 3D 세계를 구축한다는 점에서 영화와 게임 제작 방식이 크게 달라질 것이라는 전망이 나온다.오픈AI는…",
+    "지난 21일 일부 기업과 연구기관을 대상으로 최첨단 모델을 제공하는 '보이저(Vo"
+   ]
+  },
+  {
    "date": "2026-12-24",
    "title": "오픈AI GPT-에이다, 대화로 고치는 3D 애니메이션 제작 과정 공개",
    "link": "https://aimatters.co.kr/news-report/68483/",
@@ -8,6 +42,16 @@
    "published": "2026-12-23T23:13:47.000Z",
    "lines": [
     "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "title": "[오늘의 AI] LGU+, KGM용 AI 비서 '익시 드라이빙' 출시...챗GPT, 회의 따라가며 할 일 챙긴다",
+   "link": "https://www.thebigdata.co.kr/view.php?ud=202612240723328916d0a8833aad_23",
+   "source": "빅데이터뉴스",
+   "published": "2026-12-23T22:36:36.000Z",
+   "lines": [
+    "[편집자주] LG유플러스가 말 한마디로 차량을 다루고 일정과 길 안내까지 챙겨 주는 차량용 AI 비서 '익시 드라이"
    ]
   },
   {
@@ -166,48 +210,7 @@
     "Claude 앱에서 Pro, Max, Ultra 요금제 구독자는 이제 한 프로젝트의 Claude가 다른 프로젝트의 Claude에 결정 사항, 질문 또는 작업 항목을 보낼 수 있습니다.",
     "Anthropic은 2026년 12월 22일 베타 메시지 기능을 도입해 별개의 프로젝트 대화 간에 직접 내용을 전달할 수 있도록 했으며, 다른 프로젝트로 처음 메시지를 보내기 전에는 승인을 받도록 했습니다."
    ]
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-   "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-   "source": "Anthropic",
-   "published": null,
-   "lines": [
-    "More intelligent models for coding, analysis, and visual work.",
-    "Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6…"
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "title": "오픈AI, 로봇 제어 능력 강화한 차세대 AI 모델 ‘GPT-Ada’ 공개",
-   "link": "https://www.irobotnews.com/news/articleView.html?idxno=50235",
-   "source": "로봇신문",
-   "published": "2026-12-22T11:49:08.000Z",
-   "lines": [
-    "미국 오픈AI가 로봇 제어와 반도체 설계, 소프트웨어 개발 등 복잡한 공학적 문제 해결 능력을 강화한 차세대 인공지능(AI) 모델을 선보였다.오픈AI는 21일(현"
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "title": "오픈AI, 일부 기업에 미공개 'GPT-에이다' 공개…\"AI 칩 비용 확 줄여준다\"",
-   "link": "https://www.aipostkorea.com/news/articleView.html?idxno=13594",
-   "source": "AI포스트",
-   "published": "2026-12-22T09:39:58.000Z",
-   "lines": [
-    "AMD·에픽게임즈·마쓰다·쇼피파이 등과 손잡은 보이저 프로그램이 설계·로봇·예측 전반에서 성과를 냈지만, 독점 데이터 유출 우려와 '심각' 등급 사이버 보안 리스크·독립 검증 과제가 남았습니다.AI포스트 핵심…"
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "title": "구글이 프로그래밍 비용을 최대 30%까지 절감하는 제미니 헬륨(Gemini Helium)을 출시했습니다.",
-   "link": "https://www.vietnam.vn/ko/google-ra-mat-gemini-helium-giam-toi-30-chi-phi-lap-trinh",
-   "source": "Vietnam.vn",
-   "published": "2026-12-22T09:38:26.000Z",
-   "lines": [
-    "구글이 대규모 프로그래밍 작업을 처리하기 위해 개발한 제미니 헬륨은 비용을 20~30% 절감하고 경쟁사 제품보다 25% 저렴한 가격으로 제공할 수 있는 잠재력을 가지고 있습니다."
-   ]
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }
