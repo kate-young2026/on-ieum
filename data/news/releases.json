@@ -2,6 +2,16 @@
  "items": [
   {
    "date": "2026-12-24",
+   "title": "오픈AI GPT-에이다, 대화로 고치는 3D 애니메이션 제작 과정 공개",
+   "link": "https://aimatters.co.kr/news-report/68483/",
+   "source": "AI 매터스",
+   "published": "2026-12-23T23:13:47.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-24",
    "title": "오픈AI, 애니메이션 만드는 AI ‘GPT-에이다’ 공개…선정한 기업·연구기관에 먼저 제공",
    "link": "https://economybloc.com/news/131841/",
    "source": "이코노미블록",
@@ -34,6 +44,16 @@
   },
   {
    "date": "2026-12-24",
+   "title": "langchain-anthropic==1.9.3 출시…Claude 5.6 지원과 최종 답변 파싱 수정",
+   "link": "https://www.remio.ai/ko/articles/langchain-anthropic-1-9-3-adds-claude-5-6-support",
+   "source": "remio",
+   "published": "2026-12-23T07:07:39.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-24",
    "title": "OpenAI, GPT-Ada 모델을 선정된 파트너만을 위해 출시",
    "link": "https://voi.id/kr/technology/607183",
    "source": "VOI.ID",
@@ -50,6 +70,26 @@
    "published": "2026-12-23T03:42:59.000Z",
    "lines": [
     "15개 고객사, 내년 11월까지 실무 적용…매월 의견 받아 서비스 개선자료 수집부터 업무 계획까지 AI가 지원…자금이체는 사용자 승인·인증80만 소규모 법인·벤처기업 겨냥…재무·인사 솔루션으로 연결 확대…"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Anthropic, Bitcoin과 Zcash에 관한 Claude의 양자내성 암호화 메모 공개",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXkxMURnMTlPUGlUMEl4RnFURTk4ZGE3VHBMcnRIVUM1UHNRdkdvVlg0QTVlaXI3S1owdHBhTnQ5al9SdFdRd0JfdGN2NFFETU9tS0dYeUZSYjloeEtYMmwxRDNkbFkzcTVxeXl5Vm9Zak9ibTZXSEZkcUpKc2hCMzEtcnBaTFdodVpBdVJOc29WQXVMTUE?oc=5",
+   "source": "Unite.AI",
+   "published": "2026-12-23T01:02:05.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "title": "오픈AI, 미공개 AI 모델로 기업 시장 공략…‘보이저’ 발표",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KRFE2cEhqcUhKN09ObWlRam5BSnRCdG11SldSQzVVejZlZDFINzMxN3JWeVRwQ1ZnMU9BVEtLQzIyblRablh6NXByN29TRnllY3Nodi1IUmV4QWZRRm4xUzhPRmxMNm16?oc=5",
+   "source": "테크월드",
+   "published": "2026-12-23T00:30:00.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
   },
   {
@@ -166,48 +206,6 @@
    "published": "2026-12-22T09:38:26.000Z",
    "lines": [
     "구글이 대규모 프로그래밍 작업을 처리하기 위해 개발한 제미니 헬륨은 비용을 20~30% 절감하고 경쟁사 제품보다 25% 저렴한 가격으로 제공할 수 있는 잠재력을 가지고 있습니다."
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Anthropic, 3D Builds 출시: 이제 Claude가 Opus 5.6으로 3D 프린팅 부품을 설계합니다",
-   "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOdkloQ2VXdHVUWlNlWlBlLWdlWHVqVFRBNjhIZFRoZGkyNVA3MV96bV9SUjUxM0FDU3RjMlZyellQb0Q5MGZLcHVuYWM4dlNTQWlWRmJkbzFsUzRJUEltbm5Bb08tYWEtaURINnJoZW95TlluTnZrcW5PYnpGdURfRHU5RnNwbGdRTjV4Vmd1WnQ1aGZnNVM4Um1QN25XMDVHcFRUM19oM0JhZEhkNTZGZk52aWM2aUxaNVkwTmlDbGY1TlI2akFiM0VSdVNjcm9rV3NpSlZUUEc3MHF6bmkzemFOVzRKLTlQd3BmRDlmbXVTTk80S1ZORndsdmJvcmZZdjdjVm1od3pQbU9HM08zcHBRaDN0VFotV2xRcHJjbGJ3R2FkS0MxZ3ZhcGJCUk04LTVPOS15ekhjcWVlcmVsZlhvVVBuSWRaRUpodnpzYTV0eEhnT1RkSDJsVFF3LVhMMWRxQU1VN2JVcnhXd1dMZmlyMXg?oc=5",
-   "source": "3Druck.com",
-   "published": "2026-12-22T08:40:09.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "title": "오픈AI, 차세대 모델 GPT-에이다 공개···앤트로픽과 기업용 AI 접근 경쟁 격화",
-   "link": "https://kr.benzinga.com/news/usa/othermarkets/%EC%98%A4%ED%94%88ai-%EC%B0%A8%EC%84%B8%EB%8C%80-%EB%AA%A8%EB%8D%B8-gpt-%EC%97%90%EC%9D%B4%EB%8B%A4-%EA%B3%B5%EA%B0%9C%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD%EA%B3%BC-%EA%B8%B0/",
-   "source": "Benzinga",
-   "published": "2026-12-22T07:34:31.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "title": "오픈AI, 미공개 내부 모델 'GPT-에이다' 기업에 제한 개방",
-   "link": "https://www.aitimes.com/news/articleView.html?idxno=218727",
-   "source": "AI타임스",
-   "published": "2026-12-22T06:52:30.000Z",
-   "lines": [
-    "오픈AI가 반도체 설계와 로봇 제어, 게임 개발, 과학 연구 능력을 대폭 강화한 최고 성능 모델 'GPT-에이다(GPT-Ada)'를 선보였다.",
-    "일반 사용자에게는 공개하지 않고 일부 기업과 연구기관에만 제공하며, AI가 창출한 경제적 성과를 나누는 사업 방식도 검토하고 있다.오픈AI는 21일(현지시간) 공식 홈페이지를 통해 내부에서 개발 중인 최첨단 AI…"
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "title": "'딸깍'도 사치, 말 한 마디로 PC 조작… 챗GPT '스카이다이브' 출시",
-   "link": "https://www.thepublic.kr/news/articleView.html?idxno=332652",
-   "source": "더퍼블릭",
-   "published": "2026-12-22T05:49:38.000Z",
-   "lines": [
-    "[더퍼블릭=양원모 기자] 오픈AI가 애플 맥에 이어 마이크로소프트(MS) 윈도 운영 체제(OS)를 사용하는 PC에서도 음성 명령으로 컴퓨터를 조작할 수 있는 서비스를 내놨다.",
-    "사용자가 원하는 작업을 말하면 인공지능(AI) 챗GPT가 직접 마우스를 움직여 프로그램을 실행하고 필요한 내용"
    ]
   }
  ],
