@@ -26,4 +26,4 @@ ok(T.TEMPLATES.mid.rows.some((r) => r[1] === 'lunch'), '점심');
 const m = T.sampleMid();
 ok(m.entries.length >= 10 && /예시/.test(m.name), '중학생 예시(가상)');
 ok(fs.readFileSync('rooms/timetable.html', 'utf8').includes('<option value="mid">'), '틀 고르기에 중학생');
-console.log('v0.6.3 tests passed:', n);
+console.log('v0.6.4 tests passed:', n);
