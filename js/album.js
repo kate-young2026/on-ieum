@@ -193,7 +193,8 @@
   var $ = function (s, el) { return (el || document).querySelector(s); };
   var $$ = function (s, el) { return Array.prototype.slice.call((el || document).querySelectorAll(s)); };
   var stage = $('#stage'), side = $('#side');
-  var PIN_KEY = 'onieum-album-pin', OPEN_KEY = 'onieum-album-open';
+  var PIN_KEY = 'onieum-album-pin', OPEN_KEY = 'onieum-album-open', ROOM_KEY = 'onieum-album-family';
+  var ROOM_BASE = root.OnieumAlbumRooms.bucket(root.ONIEUM_SYNC.url);
 
   function toast(m) { var t = $('#toast'); t.textContent = m; t.classList.add('show'); clearTimeout(toast.t); toast.t = setTimeout(function () { t.classList.remove('show'); }, 2200); }
   function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { return null; } }
@@ -242,7 +243,8 @@
   var all = function (st) { return tx(st, 'readonly', function (s) { return s.getAll(); }); };
 
   // ---------- 상태 ----------
-  var S = { photos: [], albums: [], byId: {}, tab: 'db', sel: [], year: 'all', focus: null, album: null, spread: 0, draft: null, editing: null, sample: null, wantTpl: null };
+  var S = { photos: [], albums: [], byId: {}, tab: 'db', sel: [], year: 'all', focus: null, album: null, spread: 0, draft: null, editing: null, sample: null, wantTpl: null, rooms: null, room: null, sec: '' };
+  var R = root.OnieumAlbumRooms;
   var urls = {};
   function thumbUrl(p) { return urls['t' + p.id] || (urls['t' + p.id] = URL.createObjectURL(p.thumb || p.blob)); }
   function fullUrl(p) { return urls['f' + p.id] || (urls['f' + p.id] = URL.createObjectURL(p.blob)); }
@@ -251,11 +253,16 @@
   function uid(p) { return p + Date.now().toString(36) + Math.random().toString(36).slice(2, 7); }
 
   function boot() {
-    Promise.all([all('photos'), all('albums')]).then(function (r) {
+    // 방 목록을 못 읽어도 앨범은 그대로 열림
+    var key = R.keyFrom(location.hash) || store(ROOM_KEY) || '';
+    var rooms = key ? R.load(ROOM_BASE, key).then(function (d) { store(ROOM_KEY, key); return d; }).catch(function () { toast('가족 방 메뉴를 불러오지 못했어요'); return null; }) : Promise.resolve(null);
+    Promise.all([all('photos'), all('albums'), rooms]).then(function (r) {
+      S.rooms = r[2]; $('#roomKeyForm').hidden = !!S.rooms;
       S.photos = r[0] || []; S.albums = (r[1] || []).sort(function (a, b) { return (b.date || '').localeCompare(a.date || ''); });
       reindex(); renderList();
       var q = new URLSearchParams(location.search);
       if (q.get('album') && S.albums.some(function (a) { return a.id === q.get('album'); })) showAlbum(q.get('album'));
+      else if (S.rooms && R.roomOf(S.rooms, q.get('room'))) showRoom(q.get('room'), q.get('sec'));
       else tab(S.albums.length && S.photos.length ? 'book' : 'db');
     }).catch(function (e) { stage.innerHTML = '<div class="card-s"><h3>이 브라우저에서는 사진 저장소를 열 수 없어요</h3><p class="muted">시크릿(사생활 보호) 창이거나 저장 공간이 막혀 있을 수 있어요. 일반 창에서 다시 열어 주세요.</p><p class="note-s">' + esc(e && e.message) + '</p></div>'; });
   }
@@ -270,7 +277,7 @@
     c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
     return new Promise(function (res) { c.toBlob(function (b) { res({ blob: b, w: c.width, h: c.height }); }, 'image/jpeg', q); });
   }
-  function addFiles(files) {
+  function addFiles(files, room) {
     files = Array.prototype.filter.call(files, function (f) { return /^image\//.test(f.type) || /\.(jpe?g|png|webp|gif|heic)$/i.test(f.name); });
     if (!files.length) return;
     var known = {}; S.photos.forEach(function (p) { known[p.name + '|' + p.size] = 1; });
@@ -284,7 +291,7 @@
           return loadImage(f).then(function (L) {
             return Promise.all([shrink(L.img, 1800, 0.86), shrink(L.img, 420, 0.8)]).then(function (r) {
               URL.revokeObjectURL(L.url);
-              var p = { id: uid('p'), name: f.name, size: f.size, date: when.date, time: when.time || '', guessed: !!when.guess, memo: '', w: r[0].w, h: r[0].h, blob: r[0].blob, thumb: r[1].blob, added: Date.now() };
+              var p = { id: uid('p'), name: f.name, size: f.size, date: when.date, time: when.time || '', guessed: !!when.guess, memo: '', room: room || '', w: r[0].w, h: r[0].h, blob: r[0].blob, thumb: r[1].blob, added: Date.now() };
               return put('photos', p).then(function () { S.photos.push(p); known[f.name + '|' + f.size] = 1; });
             });
           });
@@ -293,7 +300,7 @@
     });
     if (bar) bar.parentNode.hidden = false;
     chain.then(function () {
-      reindex(); renderList(); if (S.tab === 'db') renderDb();
+      reindex(); renderList(); if (S.tab === 'db') renderDb(); else if (S.tab === 'room') renderRoom();
       toast((files.length - skipped - failed) + '장 등록' + (skipped ? ' · 이미 있는 ' + skipped + '장은 건너뜀' : '') + (failed ? ' · ' + failed + '장 실패(HEIC는 JPG로 바꿔 주세요)' : ''));
     });
   }
@@ -320,6 +327,7 @@
 
   // ---------- 왼쪽: 앨범 목록 ----------
   function renderList() {
+    if (S.rooms) $('#roomMenu').innerHTML = R.menuHtml(S.rooms, S.photos, S.tab === 'room' ? { room: S.room, sec: S.sec } : null);
     var ul = $('#albumList'), html = '';
     if (!S.albums.length) html = '<li class="note-s" style="padding:8px 10px">아직 앨범이 없어요. 사진 DB에서 사진을 고른 뒤 <b>앨범 만들기</b>를 누르세요.</li>';
     TYPES.forEach(function (t) {
@@ -339,12 +347,45 @@
   $('#albumList').addEventListener('click', function (e) { var b = e.target.closest('[data-album]'); if (b) showAlbum(b.dataset.album); var sb = e.target.closest('[data-sample]'); if (sb) showSample(sb.dataset.sample); });
   $('#newAlbum').addEventListener('click', function () { S.editing = null; S.draft = null; tab(S.sel.length ? 'make' : 'db'); if (!S.sel.length) toast('먼저 앨범에 넣을 사진을 골라 주세요'); });
 
+  // ---------- 가족 방 ----------
+  $('#roomKeyForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var k = R.keyFrom($('#roomKey').value); if (!k) return toast('가족 주소가 맞지 않아요');
+    location.hash = 'family=' + k; location.reload();
+  });
+  $('#roomMenu').addEventListener('click', function (e) { var b = e.target.closest('[data-room]'); if (b) { showRoom(b.dataset.room, b.dataset.sec); if (window.matchMedia('(max-width: 760px)').matches) stage.scrollIntoView({ block: 'start' }); } });
+  function showRoom(id, sec) {
+    var secs = R.roomOf(S.rooms, id).sections || [];
+    S.room = id; S.sec = secs.length ? (secs.filter(function (s) { return s.id === sec; })[0] || secs[0]).id : '';
+    tab('room');
+  }
+  function renderRoom() {
+    var room = R.roomOf(S.rooms, S.room), secs = room.sections || [];
+    var vs = R.videosIn(S.rooms, S.room), ps = R.photosIn(S.rooms, S.photos, S.room).reverse();
+    var showV = !S.sec || S.sec === 'video', showP = !S.sec || S.sec === 'photo';
+    stage.innerHTML = '<div class="al-bar"><h2 class="al-room-h">' + esc(room.name) + '</h2>' +
+      (secs.length ? '<div class="tabs">' + secs.map(function (s) { return '<button class="btn-s' + (s.id === S.sec ? ' on' : '') + '" data-rsec="' + esc(s.id) + '">' + esc(s.name) + ' ' + (s.id === 'video' ? vs.length : ps.length) + '</button>'; }).join('') + '</div>' : '') +
+      '<span class="sp"></span>' + (showP ? '<label class="btn-s pri">이 방에 사진 등록<input type="file" id="roomFile" accept="image/*" multiple hidden></label>' : '') + '</div>' +
+      '<div class="al-prog" hidden><i id="upBar"></i></div>' +
+      (showV && vs.length ? '<div class="al-videos">' + vs.map(function (v) { return R.videoHtml(v, ROOM_BASE); }).join('') + '</div>' : '') +
+      (showP && ps.length ? '<ul class="al-grid">' + ps.map(function (p) { return '<li><button class="al-th' + (S.focus === p.id ? ' focus' : '') + '" data-rpid="' + esc(p.id) + '" title="' + esc(p.name) + '"><img src="' + thumbUrl(p) + '" alt="' + esc(p.memo || p.name) + '" loading="lazy"><span class="al-d">' + esc((p.date || '').replace(/-/g, '.')) + '</span></button></li>'; }).join('') + '</ul>' : '') +
+      ((showV && vs.length) || (showP && ps.length) ? '' : '<div class="card-s al-empty"><h3>' + (S.sec === 'video' ? '아직 영상이 없어요' : '아직 사진이 없어요') + '</h3>' + (showP ? '<p class="muted"><b>이 방에 사진 등록</b>을 누르거나, 사진 DB에서 사진을 눌러 방을 정해 주세요.</p>' : '') + '</div>');
+    $$('[data-rsec]', stage).forEach(function (b) { b.addEventListener('click', function () { showRoom(S.room, b.dataset.rsec); }); });
+    var rf = $('#roomFile'), id = S.room; if (rf) rf.addEventListener('change', function () { addFiles(rf.files, id); });
+    $$('[data-rpid]', stage).forEach(function (b) { b.addEventListener('click', function () { S.focus = b.dataset.rpid; renderRoom(); }); });
+    $$('[data-copy]', stage).forEach(function (b) { b.addEventListener('click', function () { navigator.clipboard.writeText(b.dataset.copy).then(function () { toast('영상 주소를 복사했어요'); }, function () { window.prompt('이 주소를 복사해 주세요', b.dataset.copy); }); }); });
+    var p = showP && ps.filter(function (x) { return x.id === S.focus; })[0];
+    if (p) return sideDb();
+    $('#sideTitle').textContent = room.name;
+    side.innerHTML = (showV && vs.length ? '<div class="al-note"><b>영상은 누가 볼 수 있나요?</b><p>영상 주소를 받은 사람은 비밀번호 없이 볼 수 있어요. 온-이음 저장소(GitHub)에는 올라가지 않아요.</p></div>' : '') + (showP ? privacyNote() : '');
+  }
+
   // ---------- 탭 ----------
   function tab(t) {
     S.tab = t;
     $$('[data-tab]').forEach(function (b) { b.classList.toggle('on', b.dataset.tab === t); b.setAttribute('aria-selected', b.dataset.tab === t); });
     document.body.dataset.tab = t;
-    if (t === 'db') renderDb(); else if (t === 'make') renderMake(); else renderBook();
+    if (t === 'db') renderDb(); else if (t === 'make') renderMake(); else if (t === 'room') renderRoom(); else renderBook();
     renderList(); updateSel();
   }
   $$('[data-tab]').forEach(function (b) { b.addEventListener('click', function () { if (b.dataset.tab === 'book' && !S.album && !S.sample && S.albums.length) S.album = S.albums[0].id; tab(b.dataset.tab); }); });
@@ -403,14 +444,15 @@
     side.innerHTML = '<img class="al-preview" src="' + fullUrl(p) + '" alt="">' +
       '<label class="field"><span>찍은 날짜' + (p.guessed ? ' (파일 날짜로 추정 — 확인해 주세요)' : '') + '</span><input type="date" id="pDate" value="' + esc(p.date) + '"></label>' +
       '<label class="field"><span>한 줄 메모 (앨범북 사진 아래에 나와요)</span><input id="pMemo" value="' + esc(p.memo) + '" maxlength="60" placeholder="예: 처음 자전거 탄 날"></label>' +
+      (S.rooms && !p.sample ? '<label class="field"><span>가족 방</span><select id="pRoom">' + S.rooms.rooms.map(function (r) { return '<option value="' + esc(r.id) + '"' + (R.photoRoom(S.rooms, p) === r.id ? ' selected' : '') + '>' + esc(r.name) + '</option>'; }).join('') + '</select></label>' : '') +
       '<p class="note-s">' + esc(p.name) + ' · ' + p.w + '×' + p.h + '</p>' +
       '<div class="tabs"><button class="btn-s pri" id="pSave">저장</button><button class="btn-s" id="pDel">사진 지우기</button></div>' + privacyNote();
-    $('#pSave').addEventListener('click', function () { p.date = $('#pDate').value || p.date; p.memo = $('#pMemo').value.trim(); p.guessed = false; put('photos', p).then(function () { reindex(); renderDb(); toast('저장했어요'); }); });
+    $('#pSave').addEventListener('click', function () { p.date = $('#pDate').value || p.date; p.memo = $('#pMemo').value.trim(); p.guessed = false; if ($('#pRoom')) p.room = $('#pRoom').value; put('photos', p).then(function () { reindex(); tab(S.tab); toast('저장했어요'); }); });
     var dl = $('#pDel');
     dl.addEventListener('click', function () {
       var used = S.albums.filter(function (a) { return (a.photoIds || []).indexOf(p.id) >= 0; }).length;
       if (!dl.dataset.sure) { dl.dataset.sure = 1; dl.textContent = used ? '앨범 ' + used + '권에서도 빠져요. 정말 지울까요?' : '정말 지울까요?'; dl.classList.add('pri'); return; }
-      removePhoto(p.id).then(function () { S.focus = null; renderDb(); toast('사진을 지웠어요'); });
+      removePhoto(p.id).then(function () { S.focus = null; tab(S.tab); toast('사진을 지웠어요'); });
     });
   }
   function removePhoto(id) {

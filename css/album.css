@@ -248,3 +248,33 @@ label.btn-s{display:inline-block}
 .lay-tl-3 .pp{grid-template-columns:1fr 1fr;grid-template-rows:1.25fr 1fr}.lay-tl-3 .f0{grid-column:1/3}
 .lay-tl-4 .pp{grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}
 .tpl-timeline.cover .cv-tx{border-top:1.2cqw solid var(--acc)}
+
+/* ===== 가족 방 펼침메뉴 · 방 화면 ===== */
+.al-rooms{margin:0 8px 6px;border-bottom:1px solid var(--line);padding-bottom:8px}
+.al-rooms[hidden]{display:none}
+.al-rooms summary{cursor:pointer;display:flex;align-items:center;gap:6px;padding:9px 10px;border-radius:10px;font-size:13px;line-height:18px;list-style:none}
+.al-rooms summary::-webkit-details-marker{display:none}
+.al-rooms summary::after{content:"";width:6px;height:6px;border-right:1.5px solid var(--ink-muted);border-bottom:1.5px solid var(--ink-muted);transform:rotate(-45deg);transition:transform .15s;margin:0 3px}
+.al-rooms details[open]>summary::after,.al-rooms[open]>summary::after{transform:rotate(45deg)}
+.al-rooms>summary{font-weight:700}
+.al-rooms summary:hover,.al-rooms button:hover{background:var(--paper)}
+.al-rooms summary:focus-visible,.al-rooms button:focus-visible{outline:2px solid var(--focus);outline-offset:-2px}
+.al-rooms ul{list-style:none;margin:0;padding:0}
+.al-rooms li ul{padding-left:14px}
+.al-rooms button{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:flex;gap:6px;padding:9px 10px;border-radius:10px;font-size:13px;line-height:18px}
+.al-rooms button.on{background:var(--pool-soft);font-weight:700}
+.al-rooms span{flex:1}
+.al-rooms>summary{justify-content:space-between}
+.al-rooms small{color:var(--ink-muted);font:500 11px/18px var(--font-mono)}
+.al-room-h{font:700 20px var(--font-display);margin:0 6px 0 0}
+.al-videos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));gap:18px;margin-bottom:16px}
+.al-video{margin:0;max-width:380px}
+.al-video video{display:block;width:100%;aspect-ratio:9/16;max-height:calc(100dvh - 190px);background:#1c1a17;border-radius:14px}
+.al-video figcaption{padding:8px 2px 0;display:flex;flex-direction:column;gap:2px}
+.al-video figcaption b{font:700 16px var(--font-display)}
+.al-video figcaption span{font:500 12px var(--font-mono);color:var(--ink-muted)}
+.al-video figcaption .btn-s{align-self:flex-start;margin-top:6px}
+.al-key{display:flex;flex-wrap:wrap;gap:6px;padding:4px 10px;font-size:12px;color:var(--ink-muted)}
+.al-key[hidden]{display:none}
+.al-key label{width:100%}
+.al-key input{flex:1;min-width:0;padding:6px 8px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);font:13px var(--font-sans)}
