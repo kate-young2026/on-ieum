@@ -1,11 +1,62 @@
 {
  "items": [
   {
+   "date": "2026-12-26",
+   "title": "[2024~2026년 주요 AI 모델 총정리: 챗봇에서 자율 에이전트로] OpenAI, Google, Anthropic, Meta, DeepSeek의 발표는 이 분야가 얼마나 빠르게 넓어졌는지를 보여준다.",
+   "link": "http://www.ainet.link/30642",
+   "source": "AI넷",
+   "published": "2026-12-25T11:40:20.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Gemini Helium vs Kimi K4: Moonshot이 출시한 건 K4가 아닌 Flash",
+   "link": "https://www.orcarouter.ai/ko/blog/gemini-helium-vs-kimi-k4",
+   "source": "OrcaRouter",
+   "published": "2026-12-25T09:23:09.000Z",
+   "lines": [
+    "2026년 12월 25일 기준으로 Kimi K4는 모델 카드, API ID, 가격, 가중치가 모두 없습니다.",
+    "55점의 Gemini Helium은 43점의 Kimi K3.1 Pro와 맞붙으며, K3.2 Flash는 새로운 등급입니다."
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "title": "오픈AI, 미공개 내부 모델 7종 성능 공개…올해 향상 폭 2배 넘어",
+   "link": "https://aimatters.co.kr/news-report/69087/",
+   "source": "AI 매터스",
+   "published": "2026-12-25T06:51:56.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "title": "오픈AI 코덱스 연계 'GPT-에이다' 공개",
+   "link": "https://news.jkn.co.kr/post/1196013",
+   "source": "재경일보",
+   "published": "2026-12-25T06:50:57.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
    "date": "2026-12-25",
    "title": "오픈AI, 챗GPT 검색 순위 기준 3가지 공개…관련성, 최신성, 의도",
    "link": "https://aimatters.co.kr/news-report/68987/",
    "source": "AI 매터스",
    "published": "2026-12-25T01:07:15.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "title": "[바이오·AI] 클로드가 쏟아낸 생물학 가설 250개… “시간 낭비” vs “내 집 안방 털린 기분” 엇갈린 학계. 인공지능(AI) 기업 앤트로픽(Anthropic)이 자사 AI 모델 ‘클로드(Claude)’를 동원해 수백 개의 미검증 생물학 가설을 한꺼번에 공개하면서 글로벌 생명과학계가 술렁.",
+   "link": "http://www.ainet.link/30632",
+   "source": "AI넷",
+   "published": "2026-12-24T23:24:00.000Z",
    "lines": [
     "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
@@ -156,61 +207,7 @@
    "lines": [
     "15개 고객사, 내년 11월까지 실무 적용…매월 의견 받아 서비스 개선자료 수집부터 업무 계획까지 AI가 지원…자금이체는 사용자 승인·인증80만 소규모 법인·벤처기업 겨냥…재무·인사 솔루션으로 연결 확대…"
    ]
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Anthropic, Bitcoin과 Zcash에 관한 Claude의 양자내성 암호화 메모 공개",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXkxMURnMTlPUGlUMEl4RnFURTk4ZGE3VHBMcnRIVUM1UHNRdkdvVlg0QTVlaXI3S1owdHBhTnQ5al9SdFdRd0JfdGN2NFFETU9tS0dYeUZSYjloeEtYMmwxRDNkbFkzcTVxeXl5Vm9Zak9ibTZXSEZkcUpKc2hCMzEtcnBaTFdodVpBdVJOc29WQXVMTUE?oc=5",
-   "source": "Unite.AI",
-   "published": "2026-12-23T01:02:05.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "title": "오픈AI, 미공개 AI 모델로 기업 시장 공략…‘보이저’ 발표",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KRFE2cEhqcUhKN09ObWlRam5BSnRCdG11SldSQzVVejZlZDFINzMxN3JWeVRwQ1ZnMU9BVEtLQzIyblRablh6NXByN29TRnllY3Nodi1IUmV4QWZRRm4xUzhPRmxMNm16?oc=5",
-   "source": "테크월드",
-   "published": "2026-12-23T00:30:00.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "title": "오픈AI, '보이저·GPT-Ada' 제한 공개",
-   "link": "https://www.youthassembly.kr/news/1082471",
-   "source": "유스연합",
-   "published": "2026-12-23T00:16:27.000Z",
-   "lines": [
-    "오픈AI가 12월 21일(현지시간) 기업과 연구기관이 최신 AI 역량에 일찍 접근하도록 돕는 협력 프로그램 '오픈AI 보이저(Voyager)'를 공개했다.",
-    "첫 번째로 제공되는 모델은 'GPT-Ada'다.",
-    "오픈AI는 같은 날 보안 특화 모델 'GPT-6.2 사이버'도 선보이며 연이어 발표를 이어갔다.오픈AI가 12월 21일 공개한 협력 프로그램 '오픈AI 보"
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "title": "오픈AI, 보안 특화 GPT-6.2 사이버‧과학 연구용 GPT-에이다 공개",
-   "link": "https://startuprecipe.co.kr/archives/tech/5845789",
-   "source": "스타트업레시피",
-   "published": "2026-12-23T00:00:09.000Z",
-   "lines": [
-    "오픈AI(OpenAI)가 사이버 공격 대응에 특화한 AI 모델 GPT-6.2 사이버(GPT-6.2 Cyber)와 과학적 발견을 앞당기는 모델 GPT-에이다(GPT-Ada)를 잇달아 공개했다.",
-    "GPT-6.2 사이버는 소스코드"
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "title": "챗GPT·클로드도 회의록 읽는다…일레븐랩스, 맥용 ‘일레븐AI’ 공개",
-   "link": "https://www.tech42.co.kr/%EC%B1%97gpt%C2%B7%ED%81%B4%EB%A1%9C%EB%93%9C%EB%8F%84-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%9D%BD%EB%8A%94%EB%8B%A4%EC%9D%BC%EB%A0%88%EB%B8%90%EB%9E%A9%EC%8A%A4-%EB%A7%A5%EC%9A%A9/",
-   "source": "테크42",
-   "published": "2026-12-22T23:53:02.000Z",
-   "lines": [
-    "음성 인공지능(AI) 기업 일레븐랩스(ElevenLabs)는 회의록 작성과 음성 입력 기능을 결합한 데스크톱 앱 ‘일레븐AI(ElevenAI)’를 맥(Mac)용으로 제공한다고 23일 밝혔다.",
-    "한국어를 포함해 90개 이상 언어를 지원하며 얼리 액세스(사전 이용) 기간에는 무료로 쓸 수"
-   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }
