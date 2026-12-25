@@ -2,6 +2,37 @@
  "items": [
   {
    "date": "2026-12-25",
+   "title": "오픈AI, 챗GPT 검색 순위 기준 3가지 공개…관련성, 최신성, 의도",
+   "link": "https://aimatters.co.kr/news-report/68987/",
+   "source": "AI 매터스",
+   "published": "2026-12-25T01:07:15.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "title": "판그램 4.2 공개, GPT-6.3 아스트라가 쓴 글 97.8% 탐지",
+   "link": "https://aimatters.co.kr/news-report/68960/",
+   "source": "AI 매터스",
+   "published": "2026-12-24T23:20:00.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "title": "구글 AI 보안 모델 '제미나이 Helium' 승인 계정에 공개",
+   "link": "https://www.digitalfocus.news/news/articleView.html?idxno=26801",
+   "source": "디지털포커스",
+   "published": "2026-12-24T21:45:22.000Z",
+   "lines": [
+    "구글이 사이버 방어에 특화된 AI 모델 '제미나이 Helium for cyber'를 내놨다.",
+    "이 모델은 Fairwind 프로그램에서 승인된 모든 계정에 제공된다고"
+   ]
+  },
+  {
+   "date": "2026-12-25",
    "title": "데이터라이즈, 챗GPT·클로드서 자사몰 데이터 분석하는 'MCP' 출시",
    "link": "https://www.bloter.net/news/articleView.html?idxno=682425",
    "source": "블로터",
@@ -32,6 +63,16 @@
     "오픈AI가 차세대 모델 'GPT-에이다(GPT-Ada)'로 제작한 애니메이션과 게임을 잇달아 공개했다.",
     "단순히 영상이나 이미지를 생성하는 데 그치지 않고 캐릭터와 배경, 움직임 등을 개별적으로 수정할 수 있는 3D 세계를 구축한다는 점에서 영화와 게임 제작 방식이 크게 달라질 것이라는 전망이 나온다.오픈AI는…",
     "지난 21일 일부 기업과 연구기관을 대상으로 최첨단 모델을 제공하는 '보이저(Vo"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "title": "오픈AI, 챗GPT·코덱스 사운드 생성 기능 공개…게임·영상 제작 지원",
+   "link": "https://origin-news.appstory.co.kr/ai19836",
+   "source": "앱스토리",
+   "published": "2026-12-24T08:59:57.000Z",
+   "lines": [
+    "오픈AI가 현지시간 23일 챗GPT와 코덱스의 새로운 사운드 생성 기능을 소개하고, 해당 기능의 사용 범위와 안전성 ..."
    ]
   },
   {
@@ -168,47 +209,6 @@
    "lines": [
     "음성 인공지능(AI) 기업 일레븐랩스(ElevenLabs)는 회의록 작성과 음성 입력 기능을 결합한 데스크톱 앱 ‘일레븐AI(ElevenAI)’를 맥(Mac)용으로 제공한다고 23일 밝혔다.",
     "한국어를 포함해 90개 이상 언어를 지원하며 얼리 액세스(사전 이용) 기간에는 무료로 쓸 수"
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "title": "클로드 오푸스 5.6·소넷 5.6 가격 유지 출시…#DeClaude 반발 확산",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOFVaaG5zRGNkR0hhUGVSMmdCRGN1a2pZbngzR3NMR0JZUXRUMWRkWGVOb3l2a0lkTV9pbkFTUFF2Zm5DSjU5SXRLR3daOG1MN1E1UGRwaDNzRFhqeGROMmdmWFdESnBSYm1rdV9tVHZRc292RTVORExWRW9MQ2JpME9WVGFpUEpaYTNR?oc=5",
-   "source": "FinanceFeeds",
-   "published": "2026-12-22T19:40:14.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Claude Opus 5.6 공개된 웹게임들...",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8yUjc2dV9nd080SmYzUDBxa2EzcEFFUUNjQ0ZxMHpQN0VoZzdYM0FsTG5SRzhUd2NxZDBmd01XbC1kb1EyeXFIag?oc=5",
-   "source": "브런치",
-   "published": "2026-12-22T19:32:15.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "title": "오픈AI, 챗GPT 기업 데이터 공유 보상 약관 공개",
-   "link": "https://www.tokenpost.kr/news/ai/458953",
-   "source": "토큰포스트",
-   "published": "2026-12-22T18:35:39.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Anthropic, Claude 앱에 프로젝트 간 메시지 기능 베타 출시",
-   "link": "https://www.unite.ai/ko/anthropic-adds-cross-project-messaging-to-claude-apps-in-beta/",
-   "source": "Unite.AI",
-   "published": "2026-12-22T15:20:05.000Z",
-   "lines": [
-    "Claude 앱에서 Pro, Max, Ultra 요금제 구독자는 이제 한 프로젝트의 Claude가 다른 프로젝트의 Claude에 결정 사항, 질문 또는 작업 항목을 보낼 수 있습니다.",
-    "Anthropic은 2026년 12월 22일 베타 메시지 기능을 도입해 별개의 프로젝트 대화 간에 직접 내용을 전달할 수 있도록 했으며, 다른 프로젝트로 처음 메시지를 보내기 전에는 승인을 받도록 했습니다."
    ]
   }
  ],
