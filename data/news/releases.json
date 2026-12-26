@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "date": "2026-12-27",
+   "title": "칩 설계부터 로봇까지 - 오픈AI, 선별 기업에 GPT-에이다 먼저 공개",
+   "link": "https://newsyonhap.com/news/152648",
+   "source": "뉴스N연합",
+   "published": "2026-12-26T03:02:31.000Z",
+   "lines": [
+    "오픈AI가 현지시간 21일 기업과 연구기관에 최신 인공지능(AI) 기능을 먼저 제공하는 협력 프로그램 '오픈AI 보이저(OpenAI Voyager)'를 공개하고, 첫 제공 모델로…",
+    "보이저는 소수 기업과 연구기관이 오랫동안 풀지 못한 문제를 해결할 수 있도록 최전선 AI 역량을 제공하는 프로그램이다."
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Open Maker: Claude 3D Builds의 오픈 소스 대안 공개",
+   "link": "https://3druck.com/ko/%ED%94%84%EB%A6%B0%ED%84%B0-%EB%B0%8F-%EC%A0%9C%ED%92%88/open-maker-open-source-alternative-zu-claude-3d-builds-veroeffentlicht-29168000/",
+   "source": "3Druck.com",
+   "published": "2026-12-25T16:27:29.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
    "date": "2026-12-26",
    "title": "[2024~2026년 주요 AI 모델 총정리: 챗봇에서 자율 에이전트로] OpenAI, Google, Anthropic, Meta, DeepSeek의 발표는 이 분야가 얼마나 빠르게 넓어졌는지를 보여준다.",
    "link": "http://www.ainet.link/30642",
@@ -187,27 +208,7 @@
     "첫 모델은 'GPT-에이다(GPT-Ada)'로, 오픈AI는 코덱스(Codex)와 API, 파트너 플랫폼으로 제공한다고 23일 밝혔다.오픈AI는 공식 페이지에서 AMD, 쇼피파이(Shopify),…",
     "처음에는 소수 파트너로 시작한다고 설명했다.접근 방식은 신청제다."
    ]
-  },
-  {
-   "date": "2026-12-24",
-   "title": "langchain-anthropic==1.9.3 출시…Claude 5.6 지원과 최종 답변 파싱 수정",
-   "link": "https://www.remio.ai/ko/articles/langchain-anthropic-1-9-3-adds-claude-5-6-support",
-   "source": "remio",
-   "published": "2026-12-23T07:07:39.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "title": "OpenAI, GPT-Ada 모델을 선정된 파트너만을 위해 출시",
-   "link": "https://voi.id/kr/technology/607183",
-   "source": "VOI.ID",
-   "published": "2026-12-23T04:30:31.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }
