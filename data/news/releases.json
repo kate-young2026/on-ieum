@@ -2,6 +2,16 @@
  "items": [
   {
    "date": "2026-12-27",
+   "title": "노트북에서 돌리는 공개 모델은 평균 11개월 뒤 최첨단 AI를 따라잡음",
+   "link": "https://news.hada.io/topic?id=39748",
+   "source": "GeekNews",
+   "published": "2026-12-26T17:51:12.000Z",
+   "lines": [
+    "노트북에서 실행할 수 있는 공개 AI 모델이 최첨단 AI의 성능을 따라잡는 데 평균 11.2개월이 걸리는 것으로 나타남 매개변수 300억 개의 Meta Muse Glimmer 1.5는 이미 Claude Opus…"
+   ]
+  },
+  {
+   "date": "2026-12-27",
    "title": "칩 설계부터 로봇까지 - 오픈AI, 선별 기업에 GPT-에이다 먼저 공개",
    "link": "https://newsyonhap.com/news/152648",
    "source": "뉴스N연합",
@@ -195,18 +205,6 @@
    "published": "2026-12-23T11:55:33.000Z",
    "lines": [
     "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "title": "오픈AI, 'GPT-에이다' 선별 공개…AMD·쇼피파이·에픽게임즈가 첫 파트너",
-   "link": "https://www.hitech.co.kr/news/articleView.html?idxno=64238",
-   "source": "하이테크정보",
-   "published": "2026-12-23T11:36:57.000Z",
-   "lines": [
-    "오픈AI가 아직 일반에 내놓지 않은 모델을 선별된 기업·연구기관에 먼저 쓰게 하는 '보이저(Voyager)' 프로그램을 발표했다.",
-    "첫 모델은 'GPT-에이다(GPT-Ada)'로, 오픈AI는 코덱스(Codex)와 API, 파트너 플랫폼으로 제공한다고 23일 밝혔다.오픈AI는 공식 페이지에서 AMD, 쇼피파이(Shopify),…",
-    "처음에는 소수 파트너로 시작한다고 설명했다.접근 방식은 신청제다."
    ]
   }
  ],
