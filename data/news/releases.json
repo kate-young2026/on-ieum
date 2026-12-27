@@ -1,6 +1,38 @@
 {
  "items": [
   {
+   "date": "2026-12-28",
+   "title": "엔비디아, 코딩 AI로 'GPT-에이다' 영상 재현...3D 제작 도구 공개",
+   "link": "https://www.aitimes.com/news/articleView.html?idxno=218894",
+   "source": "AI타임스",
+   "published": "2026-12-27T17:34:17.000Z",
+   "lines": [
+    "엔비디아가 AI 에이전트를 515회 가동해 오픈AI의 'GPT-에이다(GPT-Ada)'가 선보인 3D 영상을 재현하고, 관련 제작 도구를 오픈소스로 공개했다.",
+    "영상 자체를 생성하는 것이 아니라 3D 모델링과 물리 시뮬레이션, 카메라 연출 등 전문 영상 제작 공정을 범용 AI에 맡기는 방식이다.엔비디아의 위캉 첸 연구원은 24일(현지시간) X를 통해 코드 기반 영상 제작…"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "title": "CU, 챗GPT·클로드 등 AI 연동 서비스 출시",
+   "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892044",
+   "source": "글로벌경제신문",
+   "published": "2026-12-27T03:47:36.000Z",
+   "lines": [
+    "편의점 CU가 외부 AI에서 상품 추천부터 점포별 재고 조회까지 가능한 연동 서비스를 출시한다.CU는 이달부터 챗GPT, 클로드, 카카오툴즈 등 주요 AI 플랫폼"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "title": "[AI서머리] 무협, 1분기 수출경기전망지수 101.7‧헤일로, 챗GPT 플러그인 공개",
+   "link": "https://startuprecipe.co.kr/archives/5846138",
+   "source": "스타트업레시피",
+   "published": "2026-12-27T02:00:00.000Z",
+   "lines": [
+    "헤일로, ChatGPT 플러그인 공개 송금 앱 ‘헤일로(Halo)’를 만드는 주식회사 헤일로가 12월 25일 ChatGPT 플러그인 디렉터리에 플러그인을 공개했다.",
+    "12월 14일 Claude"
+   ]
+  },
+  {
    "date": "2026-12-27",
    "title": "CU, 챗GPT에서 상품 추천 받는다…AI 연동 서비스 공개",
    "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099445",
@@ -176,37 +208,7 @@
    "lines": [
     "오픈AI가 현지시간 23일 챗GPT와 코덱스의 새로운 사운드 생성 기능을 소개하고, 해당 기능의 사용 범위와 안전성 ..."
    ]
-  },
-  {
-   "date": "2026-12-24",
-   "title": "오픈AI GPT-에이다, 대화로 고치는 3D 애니메이션 제작 과정 공개",
-   "link": "https://aimatters.co.kr/news-report/68483/",
-   "source": "AI 매터스",
-   "published": "2026-12-23T23:13:47.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-25",
-   "title": "[오늘의 AI] LGU+, KGM용 AI 비서 '익시 드라이빙' 출시...챗GPT, 회의 따라가며 할 일 챙긴다",
-   "link": "https://www.thebigdata.co.kr/view.php?ud=202612240723328916d0a8833aad_23",
-   "source": "빅데이터뉴스",
-   "published": "2026-12-23T22:36:36.000Z",
-   "lines": [
-    "[편집자주] LG유플러스가 말 한마디로 차량을 다루고 일정과 길 안내까지 챙겨 주는 차량용 AI 비서 '익시 드라이"
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "title": "오픈AI, 애니메이션 만드는 AI ‘GPT-에이다’ 공개…선정한 기업·연구기관에 먼저 제공",
-   "link": "https://economybloc.com/news/131841/",
-   "source": "이코노미블록",
-   "published": "2026-12-23T17:05:00.000Z",
-   "lines": [
-    "오픈AI가 애니메이션을 제작하는 AI 모델 'GPT-에이다(GPT-Ada)'를 공개했다."
-   ]
   }
  ],
- "updated": "2026-12-27"
+ "updated": "2026-12-28"
 }
