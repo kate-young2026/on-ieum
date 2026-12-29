@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "date": "2026-12-29",
+   "title": "헤일로, ChatGPT 플러그인 공개…AI 에이전트 송금·정산 앱 1월 출시",
+   "link": "https://welaunch.kr/post/welaunch/p0eNsJ2i05KnGowL3HQD",
+   "source": "위런치",
+   "published": "2026-12-28T12:02:19.000Z",
+   "lines": [
+    "지난 12월 25일 ChatGPT 플러그인 디렉터리에 헤일로 플러그인 공개 ChatGPT·Claude·피클 연결 뒤 송금·정산 요청, 이용자 승인 후 이체 2027년 1월 출시 앞두고 국내 거주 만 19세 이상…"
+   ]
+  },
+  {
    "date": "2026-12-28",
    "title": "日 대일본인쇄와 게셸, 챗GPT 속 브랜드 노출 분석 서비스 출시",
    "link": "https://aimatters.co.kr/news-report/69287/",
@@ -195,18 +205,7 @@
     "온라인 쇼핑몰 운영자가 챗GPT와 클로드 등 생성형 인공지능(AI) 서비스에서 자사몰의 매출과 마케팅 성과를 분석할 수 있게 됐다.AI 마케팅 플랫폼 기업 데이터라이즈는 24일 자사몰 데이터를 외부 AI 서비스와…",
     "데이터라이즈 MCP는 챗GPT와 클로드를 비롯해 AI 기반 개발 도구인 클로드 코드와 코덱스를 지원한다.쇼핑몰 운영자는 이용 중인 AI 서비스에 데이터라이즈를"
    ]
-  },
-  {
-   "date": "2026-12-25",
-   "title": "GPT-6.3 Sol 프롬프트 플레이북: 출시 전까지 실행할 것들",
-   "link": "https://www.orcarouter.ai/ko/blog/gpt-6-3-sol-usage-playbook-leak",
-   "source": "OrcaRouter",
-   "published": "2026-12-24T17:53:39.000Z",
-   "lines": [
-    "GPT-6.3 Sol은 2026년 12월 23일 현재 아직 발표되지 않았습니다.",
-    "오늘날 Sol 라인에서 통하는 설정과 프롬프트, 실패 모드, 그리고 첫날부터 대비하는 방법을 다룹니다."
-   ]
   }
  ],
- "updated": "2026-12-28"
+ "updated": "2026-12-29"
 }
