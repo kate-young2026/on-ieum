@@ -1,6 +1,36 @@
 {
  "items": [
   {
+   "date": "2026-12-30",
+   "title": "Google, 클라우드 테스트 환경에서 Gemini 4 코드 탈취 사실 공개",
+   "link": "https://www.unite.ai/ko/google-discloses-gemini-4-code-theft-from-cloud-testing-environment/",
+   "source": "Unite.AI",
+   "published": "2026-12-29T15:07:04.000Z",
+   "lines": [
+    "공격자는 2026년 12월 24일과 25일에 독립형 Google 클라우드 테스트 환경에 무단으로 접근한 뒤 Gemini 4 Hydrogen 및 Gemini 4 Carbon 버전의 코드를 복사했다."
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Google, Gemini 모델 테스트 환경 겨냥한 사이버 공격 공개",
+   "link": "https://kr.investing.com/news/stock-market-news/article-2220355",
+   "source": "Investing.com 한국어",
+   "published": "2026-12-29T14:56:00.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "title": "한 열정적인 개발자가 GPT 6.3 Astra와 Meshy를 사용하여 공포 게임 LAST TRAIN을 선보였습니다.",
+   "link": "https://ko.gamegpu.com/news/igry/entuziast-predstavil-khorror-last-train-s-pomoshchyu-gpt-6-3-astra-i-meshy",
+   "source": "GameGPU",
+   "published": "2026-12-29T06:42:23.000Z",
+   "lines": [
+    "한 게임 애호가가 GPT 6.3 Astra와 Meshy를 사용하여 제작한, 버려진 도쿄를 배경으로 한 실사 같은 공포 게임 'LAST TRAIN'을 공개했습니다."
+   ]
+  },
+  {
    "date": "2026-12-29",
    "title": "헤일로, ChatGPT 플러그인 공개…AI 에이전트 송금·정산 앱 1월 출시",
    "link": "https://welaunch.kr/post/welaunch/p0eNsJ2i05KnGowL3HQD",
@@ -173,39 +203,7 @@
    "lines": [
     "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
-  },
-  {
-   "date": "2026-12-25",
-   "title": "구글 AI 보안 모델 '제미나이 Helium' 승인 계정에 공개",
-   "link": "https://www.digitalfocus.news/news/articleView.html?idxno=26801",
-   "source": "디지털포커스",
-   "published": "2026-12-24T21:45:22.000Z",
-   "lines": [
-    "구글이 사이버 방어에 특화된 AI 모델 '제미나이 Helium for cyber'를 내놨다.",
-    "이 모델은 Fairwind 프로그램에서 승인된 모든 계정에 제공된다고"
-   ]
-  },
-  {
-   "date": "2026-12-26",
-   "title": "OpenAI 신모델 연속 공개에 흔들리는 구현형 AI 공식: 시뮬레이션 데이터는 '반전', 실기 데이터는 재평가",
-   "link": "https://www.panewslab.com/ko/articles/01a2a7cb-6fca-75f0-a9ec-6f5a994ff643",
-   "source": "PANews",
-   "published": "2026-12-24T20:03:42.000Z",
-   "lines": [
-    "범용 대모델이 시뮬레이션 환경을 빌려 20분 만에 곡 한 곡을 연주하는 동작 방안을 터득할 수 있게 된 지금, 과거 인력만 쌓아 기초 데이터를 수집하던 이야기는 더 이상 예전처럼 시장을 움직이기 어려워졌다."
-   ]
-  },
-  {
-   "date": "2026-12-25",
-   "title": "데이터라이즈, 챗GPT·클로드서 자사몰 데이터 분석하는 'MCP' 출시",
-   "link": "https://www.bloter.net/news/articleView.html?idxno=682425",
-   "source": "블로터",
-   "published": "2026-12-24T18:32:36.000Z",
-   "lines": [
-    "온라인 쇼핑몰 운영자가 챗GPT와 클로드 등 생성형 인공지능(AI) 서비스에서 자사몰의 매출과 마케팅 성과를 분석할 수 있게 됐다.AI 마케팅 플랫폼 기업 데이터라이즈는 24일 자사몰 데이터를 외부 AI 서비스와…",
-    "데이터라이즈 MCP는 챗GPT와 클로드를 비롯해 AI 기반 개발 도구인 클로드 코드와 코덱스를 지원한다.쇼핑몰 운영자는 이용 중인 AI 서비스에 데이터라이즈를"
-   ]
   }
  ],
- "updated": "2026-12-29"
+ "updated": "2026-12-30"
 }
