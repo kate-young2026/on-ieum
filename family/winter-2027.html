@@ -26,6 +26,7 @@ h1 .gr{font-size:24px;color:#1f2328;font-weight:700;margin-left:4px}
 .since b{color:#1f2328}
 table{border-collapse:separate;border-spacing:4px;width:calc(100% + 8px);margin:-4px;table-layout:fixed}
 tr{height:36px} tr.lunch{height:20px}
+.dense tr{height:31px} .dense .hd{margin-bottom:6px} .dense td{padding-top:3px;padding-bottom:3px}
 th{font-size:16px;font-weight:800;color:#1f2328;height:26px;padding:0}
 th.tm{width:84px}
 td{border-radius:8px;background:#f6f6f4;text-align:left;vertical-align:top;padding:5px 9px;font-size:11px;line-height:1.35;color:#5f6368}
@@ -64,7 +65,7 @@ tr.lunch td.tm{background:none;color:#c2a868}
 <div class="bar"><a href="../rooms/timetable.html">← 시간표 방</a><button onclick="print()">🖨 인쇄하기</button><a href="winter-2027.pdf" download="겨울방학_시간표.pdf">⬇ PDF 저장</a></div>
 <div id="root"></div>
 <script>
-const ROWS=['9:00~9:40','9:50~10:30','10:40~11:20','11:30~12:10','점심시간','13시','14시','15시','16시','17시','18시','19시'];
+const ROWS0=['9:00~9:40','9:50~10:30','10:40~11:20','11:30~12:10','점심시간','13시','14시','15시','16시','17시','18시','19시'];
 const DAYS0=['월','화','수','목','금'];
 const A=[0,2,'시간 확인'], B=[2,2,'시간 확인'];
 const kids=[
@@ -78,42 +79,24 @@ const kids=[
  [2,8,3,'KU영어학원','16:30~18:30','aca'],
  [5,9,2,'KU영어학원','17:00~18:30','aca'],
 ],days:['월','화','수','목','금','일'],since:'2027. 1. 3',notes:['<b style="color:#0f6e80">1.8(금)~1.10(일) 스키캠프 · 하이원리조트</b>']},
-{name:'정예봄',grade:'3학년',c:'#8e5bb5',h:'#ece4f4',a:'#efe6f7',ac:'#6a3a92',ev:[
+{name:'정예봄',grade:'3학년',c:'#8e5bb5',h:'#ece4f4',a:'#efe6f7',ac:'#6a3a92',rows:['9:00~9:40','9:50~10:30','10:40~11:20','11:30~12:10','점심시간','AI캠프','13시','14시','15시','16시','17시','18시','19시'],ev:[
  [1,0,2,'코딩①(화)A','9:10~10:30<br>A동2층 컴퓨터실','as'],
  [1,2,2,'보드게임①(화)B','10:40~12:00<br>A동3층 방과후실2','as'],
  [3,2,2,'음악줄넘기①(목)B','10:40~12:00<br>B동4층 소강당','as'],
  [4,2,2,'요리교실②(금)B','10:40~12:00<br>A동2층 실과실','as'],
- 
  [2,3,1,'재능국어','11:30','jn'],
- [1,4,2,'학교돌봄','점심 포함<br><span class="go">🏠 14시경 하교 → 태권도</span>','dol'],
- [3,4,2,'학교돌봄','점심 포함<br><span class="go">🏠 14시경 하교 → 태권도</span>','dol'],
- [0,7,2,'시매쓰','15:30~17:25<br><span class="blue">차량탑승 15:10</span>','aca'],
- [1,8,1,'라라피아노','16:30','aca'],
- [2,6,1,'영어(서후네)','14:00','aca'],
- [2,7,1,'라라피아노','15:30','aca'],
- [3,6,1,'태권도','14시경','tk'],
- [0,4,2,'영어(서후네)','12:30','aca'],
- [3,9,3,'시매쓰 뉴기프티드','17:30~<br><span class="blue">탑승 16:45<br>하차 19:15</span>','aca'],
- [4,7,1,'영어(서후네)','15:00','aca'],
- [0,6,1,'태권도','14시경','tk'],[1,6,1,'태권도','14시경','tk'],[2,10,1,'태권도','','tk'],[4,6,1,'태권도','14시경','tk'],
-],notes:['<b style="color:#6a3a92">1.11(월)~1.15(금) AI 정보캠프 B → 다음 장 캠프 주간 시간표</b>']},
-{name:'정예봄',sub:'AI 정보캠프 주간 시간표',since:'2027. 1. 11 ~ 1. 15',grade:'3학년',c:'#8e5bb5',h:'#ece4f4',a:'#efe6f7',ac:'#6a3a92',ev:[
- [1,0,2,'코딩①(화)A','9:10~10:30<br>A동2층 컴퓨터실','as'],
- [1,2,2,'보드게임①(화)B','10:40~12:00<br>A동3층 방과후실2','as'],
- [3,2,2,'음악줄넘기①(목)B','10:40~12:00<br>B동4층 소강당','as'],
- [4,2,2,'요리교실②(금)B','10:40~12:00<br>A동2층 실과실','as'],
- 
- [2,3,1,'재능국어','11:30','jn'],
- [1,4,1,'학교돌봄','점심 포함 → 13:00 캠프','dol'],
- [3,4,1,'학교돌봄','점심 포함 → 13:00 캠프','dol'],
- [0,7,2,'시매쓰','15:30~17:25<br><span class="blue">차량탑승 15:10</span>','aca'],
- [1,8,1,'라라피아노','16:30','aca'],
- [2,7,1,'라라피아노','15:30','aca'],
- [3,9,3,'시매쓰 뉴기프티드','17:30~<br><span class="blue">탑승 16:45<br>하차 19:15</span>','aca'],
- [4,7,1,'영어(서후네)','15:00','aca'],
- [2,10,1,'태권도','18:00','tk'],[0,10,1,'태권도','18:00','tk'],[1,10,1,'태권도','18:00','tk'],[3,7,1,'태권도','15:00','tk'],[4,8,1,'태권도','16:00','tk'],
- [0,5,2,'AI 정보캠프 B','13:00~14:30<br>B동 2층 컴퓨터실','as'],[1,5,2,'AI 정보캠프 B','13:00~14:30<br>B동 2층 컴퓨터실','as'],[2,5,2,'AI 정보캠프 B','13:00~14:30<br>B동 2층 컴퓨터실','as'],[3,5,2,'AI 정보캠프 B','13:00~14:30<br>B동 2층 컴퓨터실','as'],[4,5,2,'AI 정보캠프 B','13:00~14:30<br>B동 2층 컴퓨터실','as'],
-],notes:['<b style="color:#b3261e">확인 필요: 월 영어(서후네) 12:30 · 수 영어(서후네) 14:00</b>']},
+ [0,4,1,'영어(서후네)','12:30','aca'],
+ [1,4,1,'학교돌봄','점심 포함<br><span class="go">🏠 14시경 하교</span>','dol'],
+ [3,4,1,'학교돌봄','점심 포함<br><span class="go">🏠 14시경 하교</span>','dol'],
+ [0,5,1,'AI 정보캠프 B','1.11~1.15 · 13:00~14:30<br>B동 2층 컴퓨터실','as'],[1,5,1,'AI 정보캠프 B','1.11~1.15 · 13:00~14:30<br>B동 2층 컴퓨터실','as'],[2,5,1,'AI 정보캠프 B','1.11~1.15 · 13:00~14:30<br>B동 2층 컴퓨터실','as'],[3,5,1,'AI 정보캠프 B','1.11~1.15 · 13:00~14:30<br>B동 2층 컴퓨터실','as'],[4,5,1,'AI 정보캠프 B','1.11~1.15 · 13:00~14:30<br>B동 2층 컴퓨터실','as'],
+ [2,7,1,'영어(서후네)','14:00','aca'],
+ [0,8,2,'시매쓰','15:30~17:25<br><span class="blue">차량탑승 15:10</span>','aca'],
+ [2,8,1,'라라피아노','15:30','aca'],
+ [4,8,1,'영어(서후네)','15:00','aca'],
+ [1,9,1,'라라피아노','16:30','aca'],
+ [3,10,3,'시매쓰 뉴기프티드','17:30~<br><span class="blue">탑승 16:45<br>하차 19:15</span>','aca'],
+ [0,11,1,'태권도','18:00','tk'],[1,11,1,'태권도','18:00','tk'],[2,11,1,'태권도','18:00','tk'],[3,8,1,'태권도','15:00','tk'],[4,9,1,'태권도','16:00','tk'],
+],notes:['<b style="color:#b3261e">캠프 주간 확인 필요: 월 영어(서후네) 12:30 · 수 영어(서후네) 14:00</b>']},
 {name:'정예건',grade:'1학년',c:'#2f7a4a',h:'#e2f0e6',a:'#fbf1d6',ac:'#b3261e',ev:[
  [0,0,1,'Fun English A','9:00~9:40 · A동3층 방과후실1','as'],[0,2,2,'바둑①(월)B','10:40~12:00<br>B동4층 과학실3','as'],
  [1,1,1,'배드민턴(화)A','9:50~10:30 · A동2층 대강당','as'],[1,2,2,'창의과학(화)B','10:40~12:00<br>A동3층 과학실2','as'],
@@ -136,10 +119,10 @@ const subj=t=>/English|영어|어학원/.test(t)?'영어':/국어·수학/.test(
 const TYPE={as:'방과후',aca:'학원',tk:'학원',jn:'재능',tu:'과외'};
 const root=document.getElementById('root');
 for(const k of kids){
- const DAYS=k.days||DAYS0;
+ const DAYS=k.days||DAYS0, ROWS=k.rows||ROWS0;
  const grid=ROWS.map(()=>DAYS.map(()=>null));
  for(const e of k.ev){const [d,r,s]=e;grid[r][d]={e,s};for(let i=1;i<s;i++)grid[r+i][d]='x';}
- let h=`<div class="page" style="--c:${k.c}"><div class="hd"><div><h1><i></i>${k.name} <span class="gr">${k.grade}</span></h1><div class="sub">2026학년도 ${k.sub||'겨울방학 시간표'}</div></div><div class="since"><b>${k.since||'2027. 1. 6'}</b>${(k.since||'').includes('~')?'':' 부터'}</div></div><table><tr><th class="tm"></th>${DAYS.map(d=>`<th>${d}</th>`).join('')}</tr>`;
+ let h=`<div class="page${ROWS.length>12?' dense':''}" style="--c:${k.c}"><div class="hd"><div><h1><i></i>${k.name} <span class="gr">${k.grade}</span></h1><div class="sub">2026학년도 ${k.sub||'겨울방학 시간표'}</div></div><div class="since"><b>${k.since||'2027. 1. 6'}</b>${(k.since||'').includes('~')?'':' 부터'}</div></div><table><tr><th class="tm"></th>${DAYS.map(d=>`<th>${d}</th>`).join('')}</tr>`;
  ROWS.forEach((r,ri)=>{const lunch=r==='점심시간';h+=`<tr class="${lunch?'lunch':''}"><td class="tm">${lunch?'점심':r}</td>`;
   DAYS.forEach((_,di)=>{const g=grid[ri][di];if(g==='x')return;if(!g){h+=`<td class="${lunch?'lunchc':''}"></td>`;return;}
    const [d,rr,s,t,sub,cls,extra]=g.e;let tag='';
