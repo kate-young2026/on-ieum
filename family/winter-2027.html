@@ -41,6 +41,7 @@ tr.lunch td.tm{background:none;color:#c2a868}
 .lg .ty{position:static}
 .ty-as{background:#fff;color:#6b7075;border:1px solid #d5d7da}
 .ty-aca{background:#4a4f55;color:#fff}
+.ty-camp{background:#8e5bb5;color:#fff}
 .ty-jn{background:#3e6de0;color:#fff}
 .ty-tu{background:#d6455d;color:#fff}
 .go{display:inline-block;margin-top:4px;background:#e5484d;color:#fff!important;font-weight:800;font-size:12.5px;padding:2px 8px;border-radius:7px}
@@ -86,9 +87,9 @@ const kids=[
  [4,2,2,'요리교실②(금)B','10:40~12:00<br>A동2층 실과실','as'],
  [2,3,1,'재능국어','11:30','jn'],
  [0,4,1,'영어(서후네)','12:30','aca'],
- [1,4,1,'학교돌봄','점심 포함<br><span class="go">🏠 14시경 하교</span>','dol'],
- [3,4,1,'학교돌봄','점심 포함<br><span class="go">🏠 14시경 하교</span>','dol'],
- [0,5,1,'AI 정보캠프 B','1.11~1.15 · 13:00~14:30<br>B동 2층 컴퓨터실','as'],[1,5,1,'AI 정보캠프 B','1.11~1.15 · 13:00~14:30<br>B동 2층 컴퓨터실','as'],[2,5,1,'AI 정보캠프 B','1.11~1.15 · 13:00~14:30<br>B동 2층 컴퓨터실','as'],[3,5,1,'AI 정보캠프 B','1.11~1.15 · 13:00~14:30<br>B동 2층 컴퓨터실','as'],[4,5,1,'AI 정보캠프 B','1.11~1.15 · 13:00~14:30<br>B동 2층 컴퓨터실','as'],
+ [1,4,1,'학교돌봄','점심 포함<br><span class="go">🏠 14:50 하교</span>','dol'],
+ [3,4,1,'학교돌봄','점심 포함<br><span class="go">🏠 14:50 하교</span>','dol'],
+ [0,5,1,'AI 정보캠프 B','1.11~1.15 · 13:00~14:30<br>B동 2층 컴퓨터실','camp'],[1,5,1,'AI 정보캠프 B','1.11~1.15 · 13:00~14:30<br>B동 2층 컴퓨터실','camp'],[2,5,1,'AI 정보캠프 B','1.11~1.15 · 13:00~14:30<br>B동 2층 컴퓨터실','camp'],[3,5,1,'AI 정보캠프 B','1.11~1.15 · 13:00~14:30<br>B동 2층 컴퓨터실','camp'],[4,5,1,'AI 정보캠프 B','1.11~1.15 · 13:00~14:30<br>B동 2층 컴퓨터실','camp'],
  [2,7,1,'영어(서후네)','14:00','aca'],
  [0,8,2,'시매쓰','15:30~17:25<br><span class="blue">차량탑승 15:10</span>','aca'],
  [2,8,1,'라라피아노','15:30','aca'],
@@ -116,7 +117,7 @@ const kids=[
 ];
 const SUB={영어:['#2f7fd1','#e4f0fc'],수학:['#e07a10','#fff0de'],국어:['#d6455d','#fde8ec'],음악:['#a34fc9','#f4e8fb'],운동:['#2f9d5d','#e6f5ec'],'과학·코딩':['#138a8a','#e0f3f3'],'바둑·보드게임':['#9a7b1c','#f8f1d9'],요리:['#c2571a','#fdeadf'],돌봄:['#7a8691','#eef1f3']};
 const subj=t=>/English|영어|어학원/.test(t)?'영어':/국어·수학/.test(t)?'수학':/국어/.test(t)?'국어':/수학|시매쓰|뉴기프티드/.test(t)?'수학':/피아노|음악학원|통기타/.test(t)?'음악':/태권도|배드민턴|스포츠|줄넘기|축구/.test(t)?'운동':/과학|코딩|드론|AI|정보/.test(t)?'과학·코딩':/바둑|보드게임/.test(t)?'바둑·보드게임':/요리/.test(t)?'요리':'돌봄';
-const TYPE={as:'방과후',aca:'학원',tk:'학원',jn:'재능',tu:'과외'};
+const TYPE={as:'방과후',camp:'방학캠프',aca:'학원',tk:'학원',jn:'재능',tu:'과외'};
 const root=document.getElementById('root');
 for(const k of kids){
  const DAYS=k.days||DAYS0, ROWS=k.rows||ROWS0;
