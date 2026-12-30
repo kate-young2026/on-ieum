@@ -1,7 +1,7 @@
 {
  "app": "onieum-timetable",
  "v": 1,
- "rev": 10,
+ "rev": 11,
  "tables": [
   {
    "id": "tw02027",
@@ -147,7 +147,7 @@
    "id": "tw12027",
    "grade": "3학년",
    "name": "정예봄 겨울방학",
-   "start": "2027.1.6부터",
+   "start": "2027.1.6부터 · 1.11~1.15는 AI 정보캠프 주간 시간표",
    "theme": "purple",
    "weekend": "없음",
    "rows": [
@@ -390,6 +390,246 @@
      "place": "14시경",
      "ink": "green",
      "bg": "none"
+    }
+   ]
+  },
+  {
+   "id": "tw1c2027",
+   "grade": "3학년",
+   "name": "정예봄 AI 정보캠프 주간",
+   "start": "2027.1.11(월)~1.15(금)",
+   "theme": "purple",
+   "weekend": "없음",
+   "rows": [
+    {
+     "label": "9:00~9:40",
+     "kind": "free"
+    },
+    {
+     "label": "9:50~10:30",
+     "kind": "free"
+    },
+    {
+     "label": "10:40~11:20",
+     "kind": "free"
+    },
+    {
+     "label": "11:30~12:10",
+     "kind": "free"
+    },
+    {
+     "label": "점심시간",
+     "kind": "lunch"
+    },
+    {
+     "label": "13시",
+     "kind": "free"
+    },
+    {
+     "label": "14시",
+     "kind": "free"
+    },
+    {
+     "label": "15시",
+     "kind": "free"
+    },
+    {
+     "label": "16시",
+     "kind": "free"
+    },
+    {
+     "label": "17시",
+     "kind": "free"
+    },
+    {
+     "label": "18시",
+     "kind": "free"
+    },
+    {
+     "label": "19시",
+     "kind": "free"
+    }
+   ],
+   "entries": [
+    {
+     "day": "화",
+     "row": 0,
+     "span": 2,
+     "time": "",
+     "title": "코딩①(화)A",
+     "place": "9:10~10:30\nA동2층 컴퓨터실",
+     "ink": "purple",
+     "bg": "violet"
+    },
+    {
+     "day": "화",
+     "row": 2,
+     "span": 2,
+     "time": "",
+     "title": "보드게임①(화)B",
+     "place": "10:40~12:00\nA동3층 방과후실2",
+     "ink": "purple",
+     "bg": "violet"
+    },
+    {
+     "day": "목",
+     "row": 2,
+     "span": 2,
+     "time": "",
+     "title": "음악줄넘기①(목)B",
+     "place": "10:40~12:00\nB동4층 소강당",
+     "ink": "purple",
+     "bg": "violet"
+    },
+    {
+     "day": "금",
+     "row": 2,
+     "span": 2,
+     "time": "",
+     "title": "요리교실②(금)B",
+     "place": "10:40~12:00\nA동2층 실과실",
+     "ink": "purple",
+     "bg": "violet"
+    },
+    {
+     "day": "수",
+     "row": 3,
+     "span": 1,
+     "time": "",
+     "title": "재능국어",
+     "place": "11:30",
+     "ink": "blue",
+     "bg": "sky"
+    },
+    {
+     "day": "화",
+     "row": 4,
+     "span": 1,
+     "time": "",
+     "title": "학교돌봄",
+     "place": "점심 포함 → 13:00 캠프",
+     "ink": "green",
+     "bg": "mint"
+    },
+    {
+     "day": "목",
+     "row": 4,
+     "span": 1,
+     "time": "",
+     "title": "학교돌봄",
+     "place": "점심 포함 → 13:00 캠프",
+     "ink": "green",
+     "bg": "mint"
+    },
+    {
+     "day": "월",
+     "row": 7,
+     "span": 2,
+     "time": "",
+     "title": "시매쓰",
+     "place": "15:30~17:25\n차량탑승 15:10",
+     "ink": "black",
+     "bg": "none"
+    },
+    {
+     "day": "화",
+     "row": 8,
+     "span": 1,
+     "time": "",
+     "title": "라라피아노",
+     "place": "16:30",
+     "ink": "black",
+     "bg": "none"
+    },
+    {
+     "day": "수",
+     "row": 7,
+     "span": 1,
+     "time": "",
+     "title": "라라피아노",
+     "place": "15:30",
+     "ink": "black",
+     "bg": "none"
+    },
+    {
+     "day": "목",
+     "row": 9,
+     "span": 3,
+     "time": "",
+     "title": "시매쓰 뉴기프티드",
+     "place": "17:30~\n탑승 16:45\n하차 19:15",
+     "ink": "black",
+     "bg": "none"
+    },
+    {
+     "day": "금",
+     "row": 7,
+     "span": 1,
+     "time": "",
+     "title": "영어(서후네)",
+     "place": "15:00",
+     "ink": "black",
+     "bg": "none"
+    },
+    {
+     "day": "수",
+     "row": 10,
+     "span": 1,
+     "time": "",
+     "title": "태권도",
+     "place": "",
+     "ink": "green",
+     "bg": "none"
+    },
+    {
+     "day": "월",
+     "row": 5,
+     "span": 2,
+     "time": "",
+     "title": "AI 정보캠프 B",
+     "place": "13:00~14:30\nB동 2층 컴퓨터실",
+     "ink": "purple",
+     "bg": "violet"
+    },
+    {
+     "day": "화",
+     "row": 5,
+     "span": 2,
+     "time": "",
+     "title": "AI 정보캠프 B",
+     "place": "13:00~14:30\nB동 2층 컴퓨터실",
+     "ink": "purple",
+     "bg": "violet"
+    },
+    {
+     "day": "수",
+     "row": 5,
+     "span": 2,
+     "time": "",
+     "title": "AI 정보캠프 B",
+     "place": "13:00~14:30\nB동 2층 컴퓨터실",
+     "ink": "purple",
+     "bg": "violet"
+    },
+    {
+     "day": "목",
+     "row": 5,
+     "span": 2,
+     "time": "",
+     "title": "AI 정보캠프 B",
+     "place": "13:00~14:30\nB동 2층 컴퓨터실",
+     "ink": "purple",
+     "bg": "violet"
+    },
+    {
+     "day": "금",
+     "row": 5,
+     "span": 2,
+     "time": "",
+     "title": "AI 정보캠프 B",
+     "place": "13:00~14:30\nB동 2층 컴퓨터실",
+     "ink": "purple",
+     "bg": "violet"
     }
    ]
   },
