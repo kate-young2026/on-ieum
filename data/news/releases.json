@@ -1,6 +1,37 @@
 {
  "items": [
   {
+   "date": "2026-12-31",
+   "title": "퍼펙트, YouCam for ChatGPT 플러그인 출시",
+   "link": "https://www.cncnews.co.kr/news/article.html?no=11528",
+   "source": "CNC NEWS",
+   "published": "2026-12-30T07:16:27.000Z",
+   "lines": [
+    "뷰티, 패션, 디지털 크리에이티비티 분야의 에이전틱 AI 글로벌 선도 기업 퍼펙트(Perfect Corp.)가 자사 웹 기반 AI 사진 편집기 유캠 온라인 에디터(YouCam Online Editor)의 AI…",
+    "사용자는 챗GPT 대화창을 떠나지 않고도 YouCam의 기능을 사용하여 맞"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "title": "AI 스타일 상담, 이제 사진으로 바로 확인한다… 퍼펙트, 챗GPT용 'YouCam for ChatGPT' 공개",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BTndKTFJ5TUlYVjRuc29wSXlSNlFCdVl2VjEtUlgxNnZMUjdwc3pHQzN4SHlGbzRwRFNhdmg1eHM0cWRnREl2ZXlwX21xRkdXVFJ1bWtRRkJfSlZTS0g0RHZaQnRQRTjSAWtBVV95cUxOZkU4aVA5Z2owdWRxaHAtdHdUVnlBUWVic24wN28xMWJ5WW1FWm9Sbm9iSVIzaXBoLU11N25ad0psaERpR0NCcHhBS1MtQ2VuUGJpdWVkcFdyMUg2X1p2VXhlQWdqV1dtTlhocw?oc=5",
+   "source": "에이빙",
+   "published": "2026-12-30T04:06:34.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "title": "챗GPT 대화창에서 메이크업 추천부터 가상 체험·사진 보정까지…퍼펙트, 유캠 플러그인 출시",
+   "link": "https://www.newstap.co.kr/news/articleView.html?idxno=341492",
+   "source": "뉴스탭",
+   "published": "2026-12-30T02:56:20.000Z",
+   "lines": [
+    "AI·AR 뷰티 및 패션 기술 기업 퍼펙트(Perfect Corp.)는 웹 기반 AI 사진 편집기 유캠 온라인 에디터(YouCam Online Editor)의 A"
+   ]
+  },
+  {
    "date": "2026-12-30",
    "title": "오픈AI, 보안 특화 'GPT-6.2 Cyber' 공개",
    "link": "https://www.youthassembly.kr/news/1091289",
@@ -174,37 +205,7 @@
     "2026년 12월 25일 기준으로 Kimi K4는 모델 카드, API ID, 가격, 가중치가 모두 없습니다.",
     "55점의 Gemini Helium은 43점의 Kimi K3.1 Pro와 맞붙으며, K3.2 Flash는 새로운 등급입니다."
    ]
-  },
-  {
-   "date": "2026-12-26",
-   "title": "오픈AI, 미공개 내부 모델 7종 성능 공개…올해 향상 폭 2배 넘어",
-   "link": "https://aimatters.co.kr/news-report/69087/",
-   "source": "AI 매터스",
-   "published": "2026-12-25T06:51:56.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-26",
-   "title": "오픈AI 코덱스 연계 'GPT-에이다' 공개",
-   "link": "https://news.jkn.co.kr/post/1196013",
-   "source": "재경일보",
-   "published": "2026-12-25T06:50:57.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-25",
-   "title": "오픈AI, 챗GPT 검색 순위 기준 3가지 공개…관련성, 최신성, 의도",
-   "link": "https://aimatters.co.kr/news-report/68987/",
-   "source": "AI 매터스",
-   "published": "2026-12-25T01:07:15.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
   }
  ],
- "updated": "2026-12-30"
+ "updated": "2026-12-31"
 }
