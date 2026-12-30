@@ -2,6 +2,27 @@
  "items": [
   {
    "date": "2026-12-30",
+   "title": "오픈AI, 보안 특화 'GPT-6.2 Cyber' 공개",
+   "link": "https://www.youthassembly.kr/news/1091289",
+   "source": "유스연합",
+   "published": "2026-12-29T23:15:02.000Z",
+   "lines": [
+    "오픈AI가 12월 21일 공식 블로그(openai.com/index/introducing-gpt-6-2-cyber/)에서 익스플로잇 발굴과 관련 버그 패치, 자기 패치의 견고성을 시험하는 레드팀 작업에 가장 강한…",
+    "오픈AI는 이와 함께 사이버 보안 업무에서 거절을 줄인 모델 접근을 넓"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "title": "AI 개발 속도 늦춘다더니… 오픈AI·앤트로픽·구글, 올해 AI 모델 70개 이상 출시",
+   "link": "https://biz.chosun.com/it-science/ict/2026/12/30/5C4UUHNTIJBNXIDXBG4HVGJSFY/",
+   "source": "Chosunbiz",
+   "published": "2026-12-29T21:03:56.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2026-12-30",
    "title": "Google, 클라우드 테스트 환경에서 Gemini 4 코드 탈취 사실 공개",
    "link": "https://www.unite.ai/ko/google-discloses-gemini-4-code-theft-from-cloud-testing-environment/",
    "source": "Unite.AI",
@@ -180,26 +201,6 @@
    "link": "https://aimatters.co.kr/news-report/68987/",
    "source": "AI 매터스",
    "published": "2026-12-25T01:07:15.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-26",
-   "title": "[바이오·AI] 클로드가 쏟아낸 생물학 가설 250개… “시간 낭비” vs “내 집 안방 털린 기분” 엇갈린 학계. 인공지능(AI) 기업 앤트로픽(Anthropic)이 자사 AI 모델 ‘클로드(Claude)’를 동원해 수백 개의 미검증 생물학 가설을 한꺼번에 공개하면서 글로벌 생명과학계가 술렁.",
-   "link": "http://www.ainet.link/30632",
-   "source": "AI넷",
-   "published": "2026-12-24T23:24:00.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-25",
-   "title": "판그램 4.2 공개, GPT-6.3 아스트라가 쓴 글 97.8% 탐지",
-   "link": "https://aimatters.co.kr/news-report/68960/",
-   "source": "AI 매터스",
-   "published": "2026-12-24T23:20:00.000Z",
    "lines": [
     "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
    ]
