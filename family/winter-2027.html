@@ -65,7 +65,7 @@ tr.lunch td.tm{background:none;color:#c2a868}
 <div id="root"></div>
 <script>
 const ROWS=['9:00~9:40','9:50~10:30','10:40~11:20','11:30~12:10','점심시간','13시','14시','15시','16시','17시','18시','19시'];
-const DAYS=['월','화','수','목','금'];
+const DAYS0=['월','화','수','목','금'];
 const A=[0,2,'시간 확인'], B=[2,2,'시간 확인'];
 const kids=[
 {name:'정예서',grade:'6학년',c:'#5b7fd6',h:'#e3e9f8',a:'#fff6dc',ac:'#7a4a00',ev:[
@@ -74,9 +74,10 @@ const kids=[
  [2,2,2,'스포츠캠프','10:30~11:50<br><span class="fd">1.6~1.15 플라잉디스크</span><br><span class="nb">1.20~2.12 넷볼</span>','sp'],
  [4,2,2,'스포츠캠프','10:30~11:50<br><span class="fd">1.6~1.15 플라잉디스크</span><br><span class="nb">1.20~2.12 넷볼</span>','sp'],
  [2,5,1,'쎈수학 과외','13:00','tu'],
- [2,8,4,'청담어학원','16시~19시<br><span class="blue">차량탑승 15:30<br>하차 19:27</span>','aca'],
- [4,8,4,'청담어학원','16시~19시<br><span class="blue">차량탑승 15:30<br>하차 19:27</span>','aca'],
-],notes:['<b style="color:#0f6e80">1.8(금)~1.10(일) 스키캠프 · 하이원리조트</b>']},
+ [1,10,2,'KU영어학원','18:30~20:00','aca'],
+ [2,8,3,'KU영어학원','16:30~18:30','aca'],
+ [5,9,2,'KU영어학원','17:00~18:30','aca'],
+],days:['월','화','수','목','금','일'],notes:['<b style="color:#2f7fd1">KU영어학원 1.3(일)부터</b>','<b style="color:#0f6e80">1.8(금)~1.10(일) 스키캠프 · 하이원리조트</b>']},
 {name:'정예봄',grade:'3학년',c:'#8e5bb5',h:'#ece4f4',a:'#efe6f7',ac:'#6a3a92',ev:[
  [1,0,2,'코딩①(화)A','9:10~10:30<br>A동2층 컴퓨터실','as'],
  [1,2,2,'보드게임①(화)B','10:40~12:00<br>A동3층 방과후실2','as'],
@@ -118,6 +119,7 @@ const subj=t=>/English|영어|어학원/.test(t)?'영어':/국어·수학/.test(
 const TYPE={as:'방과후',aca:'학원',tk:'학원',jn:'재능',tu:'과외'};
 const root=document.getElementById('root');
 for(const k of kids){
+ const DAYS=k.days||DAYS0;
  const grid=ROWS.map(()=>DAYS.map(()=>null));
  for(const e of k.ev){const [d,r,s]=e;grid[r][d]={e,s};for(let i=1;i<s;i++)grid[r+i][d]='x';}
  let h=`<div class="page" style="--c:${k.c}"><div class="hd"><div><h1><i></i>${k.name} <span class="gr">${k.grade}</span></h1><div class="sub">2026학년도 겨울방학 시간표</div></div><div class="since"><b>2027. 1. 6</b> 부터</div></div><table><tr><th class="tm"></th>${DAYS.map(d=>`<th>${d}</th>`).join('')}</tr>`;
