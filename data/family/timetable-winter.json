@@ -1,7 +1,7 @@
 {
  "app": "onieum-timetable",
  "v": 1,
- "rev": 11,
+ "rev": 12,
  "tables": [
   {
    "id": "tw02027",
@@ -577,7 +577,7 @@
      "span": 1,
      "time": "",
      "title": "태권도",
-     "place": "",
+     "place": "18:00",
      "ink": "green",
      "bg": "none"
     },
@@ -630,6 +630,46 @@
      "place": "13:00~14:30\nB동 2층 컴퓨터실",
      "ink": "purple",
      "bg": "violet"
+    },
+    {
+     "day": "월",
+     "row": 10,
+     "span": 1,
+     "time": "",
+     "title": "태권도",
+     "place": "18:00",
+     "ink": "green",
+     "bg": "none"
+    },
+    {
+     "day": "화",
+     "row": 10,
+     "span": 1,
+     "time": "",
+     "title": "태권도",
+     "place": "18:00",
+     "ink": "green",
+     "bg": "none"
+    },
+    {
+     "day": "목",
+     "row": 7,
+     "span": 1,
+     "time": "",
+     "title": "태권도",
+     "place": "15:00",
+     "ink": "green",
+     "bg": "none"
+    },
+    {
+     "day": "금",
+     "row": 8,
+     "span": 1,
+     "time": "",
+     "title": "태권도",
+     "place": "16:00",
+     "ink": "green",
+     "bg": "none"
     }
    ]
   },
@@ -803,31 +843,31 @@
     },
     {
      "day": "월",
-     "row": 8,
+     "row": 7,
      "span": 1,
      "time": "",
      "title": "라엘음악학원",
-     "place": "16:00",
+     "place": "15:00",
      "ink": "black",
      "bg": "none"
     },
     {
      "day": "목",
-     "row": 8,
+     "row": 7,
      "span": 1,
      "time": "",
      "title": "라엘음악학원",
-     "place": "16:00\n🚗 17:00 돌봄선생님 픽업",
+     "place": "15:00",
      "ink": "black",
      "bg": "none"
     },
     {
      "day": "금",
-     "row": 8,
+     "row": 7,
      "span": 1,
      "time": "",
      "title": "라엘음악학원",
-     "place": "16:00",
+     "place": "15:00",
      "ink": "black",
      "bg": "none"
     },
@@ -837,17 +877,17 @@
      "span": 1,
      "time": "",
      "title": "태권도",
-     "place": "16시경\n🚗 17:00 돌봄선생님 픽업",
+     "place": "16:00\n🚗 17:00 돌봄선생님 픽업",
      "ink": "green",
      "bg": "none"
     },
     {
      "day": "월",
-     "row": 7,
+     "row": 8,
      "span": 1,
      "time": "",
      "title": "태권도",
-     "place": "15시경",
+     "place": "16:00",
      "ink": "green",
      "bg": "none"
     },
@@ -857,27 +897,27 @@
      "span": 1,
      "time": "",
      "title": "태권도",
-     "place": "16시경\n🚗 17:00 돌봄선생님 픽업",
+     "place": "16:00\n🚗 17:00 돌봄선생님 픽업",
      "ink": "green",
      "bg": "none"
     },
     {
      "day": "목",
-     "row": 7,
+     "row": 8,
      "span": 1,
      "time": "",
      "title": "태권도",
-     "place": "15시경",
+     "place": "16:00\n🚗 17:00 돌봄선생님 픽업",
      "ink": "green",
      "bg": "none"
     },
     {
      "day": "금",
-     "row": 7,
+     "row": 8,
      "span": 1,
      "time": "",
      "title": "태권도",
-     "place": "15시경",
+     "place": "16:00",
      "ink": "green",
      "bg": "none"
     }
