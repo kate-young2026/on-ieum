@@ -1,6 +1,36 @@
 {
  "items": [
   {
+   "date": "2027-01-01",
+   "title": "처음 보는 환경에서도 200개 작업 척척…샤오미, 범용 로봇 파운데이션 모델 공개",
+   "link": "https://www.aitimes.kr/news/articleView.html?idxno=43514",
+   "source": "인공지능신문",
+   "published": "2026-12-31T08:56:09.000Z",
+   "lines": [
+    "중국 샤오미(Xiaomi)가 학습 과정에서 경험하지 못한 새로운 환경에서도 사람의 자연어 지시를 이해하고 다양한 작업을 수행하는 범용 로봇 파운데이션 모델을 선보이며 피지컬 AI(Physical AI) 기술…"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "title": "AI 에이전트 ‘버드’ 키우는 네이버, 건당 6원에 웹사이트 조작하는 모델 공개",
+   "link": "https://biz.chosun.com/it-science/ict/2026/12/31/ZL2PPZV2ZJEYRB7OY2JF4QVALA/",
+   "source": "Chosunbiz",
+   "published": "2026-12-31T07:40:00.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "title": "서브쿼드래틱, 400만 토큰 다루는 저비용 추론 모델 공개했다",
+   "link": "https://startuprecipe.co.kr/archives/tech/5845978",
+   "source": "스타트업레시피",
+   "published": "2026-12-31T04:00:50.000Z",
+   "lines": [
+    "미국 인공지능(AI) 연구 기업 서브쿼드래틱(Subquadratic)이 현지시간 2026년 12월 21일 저비용 추론 모델 서브큐 서번트 1.5(SubQ Savant 1.5)를 발표했다."
+   ]
+  },
+  {
    "date": "2026-12-31",
    "title": "퍼펙트, YouCam for ChatGPT 플러그인 출시",
    "link": "https://www.cncnews.co.kr/news/article.html?no=11528",
@@ -174,38 +204,7 @@
     "오픈AI가 현지시간 21일 기업과 연구기관에 최신 인공지능(AI) 기능을 먼저 제공하는 협력 프로그램 '오픈AI 보이저(OpenAI Voyager)'를 공개하고, 첫 제공 모델로…",
     "보이저는 소수 기업과 연구기관이 오랫동안 풀지 못한 문제를 해결할 수 있도록 최전선 AI 역량을 제공하는 프로그램이다."
    ]
-  },
-  {
-   "date": "2026-12-27",
-   "title": "Open Maker: Claude 3D Builds의 오픈 소스 대안 공개",
-   "link": "https://3druck.com/ko/%ED%94%84%EB%A6%B0%ED%84%B0-%EB%B0%8F-%EC%A0%9C%ED%92%88/open-maker-open-source-alternative-zu-claude-3d-builds-veroeffentlicht-29168000/",
-   "source": "3Druck.com",
-   "published": "2026-12-25T16:27:29.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-26",
-   "title": "[2024~2026년 주요 AI 모델 총정리: 챗봇에서 자율 에이전트로] OpenAI, Google, Anthropic, Meta, DeepSeek의 발표는 이 분야가 얼마나 빠르게 넓어졌는지를 보여준다.",
-   "link": "http://www.ainet.link/30642",
-   "source": "AI넷",
-   "published": "2026-12-25T11:40:20.000Z",
-   "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "date": "2026-12-26",
-   "title": "Gemini Helium vs Kimi K4: Moonshot이 출시한 건 K4가 아닌 Flash",
-   "link": "https://www.orcarouter.ai/ko/blog/gemini-helium-vs-kimi-k4",
-   "source": "OrcaRouter",
-   "published": "2026-12-25T09:23:09.000Z",
-   "lines": [
-    "2026년 12월 25일 기준으로 Kimi K4는 모델 카드, API ID, 가격, 가중치가 모두 없습니다.",
-    "55점의 Gemini Helium은 43점의 Kimi K3.1 Pro와 맞붙으며, K3.2 Flash는 새로운 등급입니다."
-   ]
   }
  ],
- "updated": "2026-12-31"
+ "updated": "2027-01-01"
 }
