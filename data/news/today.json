@@ -1,9 +1,31 @@
 {
  "date": "2027-01-01",
- "generatedAt": "2026-12-31T21:19:30.902Z",
+ "generatedAt": "2027-01-01T03:05:44.492Z",
  "summary": "extract",
  "headline": "오늘 뉴스 10개가 도착했어요. AI 출시 3 · AI 1 · IT 1 · EDU 2 · 교육정책 2 · 개인정보위 1",
  "items": [
+  {
+   "cat": "출시",
+   "title": "스페이스XSI, AI 모델 ‘그록 5’ 베타 공개…테슬라·로켓 개발 시험서 경쟁 모델 앞서",
+   "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94718",
+   "source": "워크투데이",
+   "published": "2027-01-01T01:39:09.000Z",
+   "lines": [
+    "미국 스페이스X의 인공지능(AI) 사업 부문인 스페이스X 슈퍼 인텔리전스(SpaceX Super Intelligence·SpaceXSI)가 소프트웨어 개발과 엔지니어링 업무에 특화한 차세대 AI 모델…",
+    "테슬라 전기차와 휴머노이드 로봇, 재사용 로켓 개발과 관련된 기술 평가에서 오픈AI와 앤트로픽의 주요 모델을 앞섰다는 게 업체 측 설명이다.스페이스XSI는 지난해 12월 31일 공식 홈페이지를 통해 그록 5를…",
+    "이번 모델은 코딩과 엔지니어링"
+   ]
+  },
+  {
+   "cat": "출시",
+   "title": "SpaceX, 코딩과 엔지니어링용 AI Grok 5 베타 출시",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE53STA5RmlJbGtuU0hiV3BzY21wMm5BS3lKczdCOXhNWHlDTlFxOWVwZEQtOU1FZ2tvbUxhMGFreUFiQkRTbFZnRlhkaw?oc=5",
+   "source": "GeekNews",
+   "published": "2026-12-31T21:37:57.000Z",
+   "lines": [
+    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
+   ]
+  },
   {
    "cat": "출시",
    "title": "처음 보는 환경에서도 200개 작업 척척…샤오미, 범용 로봇 파운데이션 모델 공개",
@@ -15,66 +37,47 @@
    ]
   },
   {
-   "cat": "출시",
-   "title": "AI 에이전트 ‘버드’ 키우는 네이버, 건당 6원에 웹사이트 조작하는 모델 공개",
-   "link": "https://biz.chosun.com/it-science/ict/2026/12/31/ZL2PPZV2ZJEYRB7OY2JF4QVALA/",
-   "source": "Chosunbiz",
-   "published": "2026-12-31T07:40:00.000Z",
+   "cat": "정책",
+   "title": "[기고] AI 시대, 대입제도 혁신 머뭇거릴 시간이 없다",
+   "link": "https://www.segye.com/newsView/20270101504927",
+   "source": "세계일보",
+   "published": "2027-01-01T02:19:22.000Z",
    "lines": [
-    "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "cat": "출시",
-   "title": "서브쿼드래틱, 400만 토큰 다루는 저비용 추론 모델 공개했다",
-   "link": "https://startuprecipe.co.kr/archives/tech/5845978",
-   "source": "스타트업레시피",
-   "published": "2026-12-31T04:00:50.000Z",
-   "lines": [
-    "미국 인공지능(AI) 연구 기업 서브쿼드래틱(Subquadratic)이 현지시간 2026년 12월 21일 저비용 추론 모델 서브큐 서번트 1.5(SubQ Savant 1.5)를 발표했다."
+    "세상은 이미 저만치 앞서가고 있는데 대한민국의 대학입시 제도는 여전히 과거의 틀을 지키는 데 급급하다.",
+    "인공지능(AI)이 인간의 지적 활동 영역을 빠르게 확장하는 문명사적 전환기에 대입제도 혁신보다 더 시급한 교육 현안이 과연 있는가.",
+    "최근 국가교육위원회가 향후 10년간의 국가교육발전계획 시안을 발표했다."
    ]
   },
   {
    "cat": "정책",
-   "title": "대입 개편·AI 부정행위…새해 과제는?",
-   "link": "https://news.ebs.co.kr/ebsnews/menu1/newsAllView/60805811/H?eduNewsYn=N",
-   "source": "EBS",
-   "published": "2026-12-31T20:49:18.000Z",
+   "title": "전남공고 ‘반도체 마이스터고’ 전환 추진… 올해 2월 교육부 공모 참여",
+   "link": "https://www.ibabynews.com/news/articleView.html?idxno=159358",
+   "source": "베이비뉴스",
+   "published": "2027-01-01T01:46:00.000Z",
+   "lines": [
+    "전남광주통합특별시교육청(교육감 김대중)은 전남공업고등학교(이하 전남공고)를 반도체 분야 전문 기술인재 양성을 위한 ‘반도체 마이스터고’로 전환하기 위해 교육부 마이스터고 신규 지정 공모에 참여할 계획이라고 지난달…",
+    "교육청은 서남권 반도체 메가 프로젝트 등…"
+   ]
+  },
+  {
+   "cat": "EDU",
+   "title": "정근식 서울교육감 신년 메시지 “교육, 흔들림 없이 지켜내겠다\"",
+   "link": "https://www.edupress.kr/news/articleView.html?idxno=30810",
+   "source": "에듀프레스",
+   "published": "2027-01-01T08:37:41.000Z",
+   "lines": [
+    "에듀프레스 장재훈 기자 = 정근식 서울시교육감이 새해를 맞아 “우리 사회에 거센 물결이 휘몰아치고 교육재정 여건도 녹록지 않지만 아이들에게 꼭 필요한 교육만큼은 흔들림 없이 지켜내겠다”고 밝혔다.정 교육감은 1일…",
+    "앞날을 내다보기 어려울수록 교육의 기본을 더 깊이 생각하게 된다”고 말했다.그러면서 교육이 길러야"
+   ]
+  },
+  {
+   "cat": "EDU",
+   "title": "문이과 장벽 허무는 2028학년 수능…교과서에 답 있다",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBncUc3WExiMkVKZmdfQ2FmcXdWSzFWWTFXcTVXQ1N6Y2EzdFI4NUxQX3h3NFRiYmp4M0VzamdCQ3ZoT2NmOHhrZHBSOGN4VnhnOFHSAVNBVV95cUxNbm81MUJNWUtPZmRPMFpWWkJhT1l0ay03c0daQ0ZQTDhIU1JTREppeXcwNnZzV3VMR1M3NnRBblk0NU1yV3ZYMEYwLWxhaXBUamlRTQ?oc=5",
+   "source": "서울경제",
+   "published": "2026-12-31T21:00:05.000Z",
    "lines": [
     "요약할 설명문이 없는 기사예요. 제목을 눌러 원문에서 확인하세요."
-   ]
-  },
-  {
-   "cat": "정책",
-   "title": "[2027 신년사] 차정인 국가교육위원회 위원장 “아이들의 성장 돕는 수업·평가가 핵심… 국민들과 답 찾겠다”",
-   "link": "https://news.unn.net/news/articleView.html?idxno=603682",
-   "source": "한국대학신문",
-   "published": "2026-12-31T15:05:00.000Z",
-   "lines": [
-    "존경하는 국민 여러분, 2027년 정미년(丁未年) 새해가 밝았습니다.여러분의 가정에 건강과 행복이 가득하고, 우리 아이들이 배움의 기쁨을 누리며 저마다의 꿈을 키워 가는 한 해가 되기를 소망합니다.지난해…",
-    "한 해 동안 본위원회와 전문위원회, 12개 특별위원회에서 주요 교육 현안을 깊이 논의했고, 500명으로 구성된 국민참여위원회의 토론과 권역별 의견수렴 등 200여 차례의 논의에 1만 명이 넘는 국민과 전문가가…"
-   ]
-  },
-  {
-   "cat": "EDU",
-   "title": "[유튜브 좌담] 교육 평가의 변화 ②수능 변별력 떨구면 대안은?",
-   "link": "https://www.edpl.co.kr/news/articleView.html?idxno=22447",
-   "source": "교육플러스",
-   "published": "2026-12-31T16:25:10.000Z",
-   "lines": [
-    "[교육플러스=지성배 기자] “앞으로 대입에서는 교사의 학생 평가와 구술 면접이 중요해질 겁니다.”김수환 총신대 교수와 김훈호 국립공주대 교수는 대학수학능력시험(수능)을 서·논술형으로 전환할 경우, 교사의 학생…"
-   ]
-  },
-  {
-   "cat": "EDU",
-   "title": "[엄재민의 교단읽기] 담임이 비담임에게, 비담임이 담임에게",
-   "link": "https://www.edpl.co.kr/news/articleView.html?idxno=22451",
-   "source": "교육플러스",
-   "published": "2026-12-31T17:56:58.000Z",
-   "lines": [
-    "교사들이 다들 이구동성으로 말하는 게 있다.",
-    "일이 많아서 힘들다는 얘기다.",
-    "학교에 행정 업무를 하러 왔다가 잠깐 짬을 내서 수업에 들어가고, 다시 행정 업무에 매달린다는 것이다."
    ]
   },
   {
@@ -89,25 +92,26 @@
   },
   {
    "cat": "AI",
-   "title": "GPT-6.3, 재학습 없이 다른 AI '수리'...성능 손실 78% 복구",
-   "link": "https://www.aitimes.com/news/articleView.html?idxno=219065",
+   "title": "[신년사] 배충식 KAIST 총장 \"AI 교육 혁신, 창의성·판단력 인재 양성\"",
+   "link": "https://www.aitimes.com/news/articleView.html?idxno=219040",
    "source": "AI타임스",
-   "published": "2026-12-31T15:51:42.000Z",
+   "published": "2027-01-01T06:00:00.000Z",
    "lines": [
-    "오픈AI의 'GPT-6.3'이 추가 학습 없이 다른 AI 모델의 가중치를 직접 바꿔 특정 행동을 설정하고, 학습 도중 성능이 무너진 모델까지 복구하는 데 성공했다.",
-    "AI가 다른 AI의 내부를 직접 분석하고 수정해 모델의 학습 과정에 개입할 수 있음을 보여준 연구다.저장대학교와 상하이테크대학교, 맥스루프 AI 연구진은 28일 논문 '에이전트가 모델 가중치를 다시 쓸 수 있을…"
+    "배충식 한국과학기술원(KAIST) 총장은 2027년 신년사를 통해 \"기본이 강한 글로벌 혁신 선도대학\"을 비전으로 제시하고, AI 시대에 맞는 교육 혁신과 연구 성과의 사업화, 대학 운영 효율화 등을 추진하겠다고…",
+    "과학기술이 빠르게 변화할수록 탄탄한 기초과학과 공학 역량, 깊이 있는 사고와 도전하는 자세가 중요하다고 강조했다.특히 AI를 넘어 '모두의 AI'를 지향하겠다고 밝혔다.",
+    "기초과학과 교양 교육을"
    ]
   },
   {
    "cat": "IT",
-   "title": "카카오게임즈, 청각장애 학생 80명 뮤지컬 '레베카' 관람 지원",
-   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726734",
-   "source": "디지털투데이",
-   "published": "2026-12-31T11:19:34.000Z",
+   "title": "프랑스 국회 첫 화면에 \"해킹했다\" 낙서…공공망 연쇄 피격",
+   "link": "https://zdnet.co.kr/view/?no=20270101094029",
+   "source": "ZDNet Korea",
+   "published": "2027-01-01T00:40:29.000Z",
    "lines": [
-    "[디지털투데이 이호정 기자] 카카오게임즈는 청각장애인 학생 약 80명을 대상으로 뮤지컬 '레베카' 관람을 지원했다고 31일 밝혔다.이번 행사는 지난 30일 서울 중구 충무아트센터에서 국립서울농학교 학생들을…",
-    "카카오게임즈 임직원이 자발적으로 참여하는 사회공헌 캠페인 '다가치 나눔파티'의 열 번째 사업으로, 지난해에 이어 2년 연속 마련됐다.카카오게임즈는 임직원들이 조성한 기부금 약 3400만원을 활용해 공연 관람을…",
-    "임직원들이 봉사활동을 통해 직접 제작한 자막도 제공해 청각장애 학생들의 관람을 도왔다.공연장"
+    "[지디넷코리아]프랑스 검찰이 하원, 지적(地籍) 정보, 신분증 발급, 대학 입시 안내 사이트를 잇달아 공격한 배후로 같은 해커를 의심하고 이들 사건을 하나로 묶어 수사한다.",
+    "지적 정보 사이트에서는 데이터 유출이 공식 확인됐고, 범인을 자처하는 해커는 프랑스 주요 부처 두 곳에도 침투해 있다고 주장했다.BFMTV, 르피가로 등 여러 외신에 따르면 파리 검찰청은 31일(현지시간)…",
+    "두 건은 '0xRuby'라는 가명의 해커가 해킹 커뮤니티 폰포럼즈(PwnForums)와 틱톡(TikTok)에서 자신이 범행을 저질렀다고 주장한 사건이다.수사는 프랑스 국립경찰의 반사이버범죄국(Ofac)이 맡는다."
    ]
   }
  ],
@@ -152,7 +156,7 @@
    "name": "구글 뉴스 · AI 모델 출시",
    "cat": "출시",
    "ok": true,
-   "n": 67
+   "n": 66
   },
   {
    "name": "AI타임스",
@@ -176,7 +180,7 @@
    "name": "구글 뉴스 · 생성형 AI",
    "cat": "AI",
    "ok": true,
-   "n": 91
+   "n": 59
   },
   {
    "name": "ZDNet Korea",
@@ -187,8 +191,8 @@
   {
    "name": "전자신문",
    "cat": "IT",
-   "ok": true,
-   "n": 29
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "name": "블로터",
@@ -224,26 +228,26 @@
    "name": "구글 뉴스 · 에듀테크",
    "cat": "EDU",
    "ok": true,
-   "n": 19
+   "n": 14
   },
   {
    "name": "한국교육신문",
    "cat": "정책",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "n": 0
   },
   {
    "name": "구글 뉴스 · 교육부",
    "cat": "정책",
    "ok": true,
-   "n": 63
+   "n": 47
   },
   {
    "name": "구글 뉴스 · 개인정보보호위원회",
    "cat": "개인정보",
    "ok": true,
-   "n": 70
+   "n": 60
   }
  ],
- "described": 9
+ "described": 8
 }
